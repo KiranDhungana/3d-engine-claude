@@ -1,0 +1,393 @@
+{
+ "shots": {
+  "CH1": {
+   "set": "chapter",
+   "opts": {
+    "n": 1
+   }
+  },
+  "A1": {
+   "set": "classroom",
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "suit",
+     "pos": "left",
+     "act": "talk",
+     "at": 0,
+     "facing": "right"
+    },
+    {
+     "who": "mo",
+     "pos": "right",
+     "act": "idle",
+     "facing": "left",
+     "face": "happy"
+    }
+   ],
+   "move": "push"
+  },
+  "A2": {
+   "set": "classroom",
+   "cam": "medium",
+   "cast": [
+    {
+     "who": "mo",
+     "pos": "center",
+     "act": "wave",
+     "at": 17,
+     "face": "happy",
+     "facing": "left"
+    }
+   ],
+   "move": "push",
+   "on": 0,
+   "ui": [
+    {
+     "kind": "rings",
+     "on": 0,
+     "at": 26
+    }
+   ]
+  },
+  "A3": {
+   "set": "classroom",
+   "cam": "close",
+   "cast": [
+    {
+     "who": "mo",
+     "pos": "center",
+     "act": "talk",
+     "at": 0,
+     "face": "smug",
+     "facing": "left"
+    }
+   ],
+   "on": 0,
+   "props": [
+    {
+     "kind": "paper",
+     "pos": "hand",
+     "on": 0,
+     "at": 40
+    }
+   ],
+   "move": "push"
+  },
+  "A4": {
+   "set": "classroom",
+   "cam": "medium",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "look",
+     "facing": "right",
+     "faces": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       46,
+       "tired"
+      ]
+     ]
+    }
+   ],
+   "move": "push",
+   "on": 0,
+   "ui": [
+    {
+     "kind": "label",
+     "text": "...",
+     "pos": "top-right",
+     "at": 46
+    }
+   ]
+  },
+  "CH2": {
+   "set": "chapter",
+   "opts": {
+    "n": 2
+   }
+  },
+  "B1": {
+   "set": "classroom",
+   "cam": "medium",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "sleep",
+     "at": 0
+    }
+   ],
+   "move": "push",
+   "on": 0,
+   "opts": {
+    "desk": true
+   },
+   "ui": [
+    {
+     "kind": "float",
+     "text": "zZ",
+     "on": 0,
+     "at": 4
+    },
+    {
+     "kind": "float",
+     "text": "z",
+     "on": 0,
+     "at": 24
+    }
+   ]
+  },
+  "B1b": {
+   "set": "classroom",
+   "cam": "wide",
+   "move": "push",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "jump",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "props": [
+    {
+     "kind": "pizza",
+     "pos": "above",
+     "on": 0,
+     "at": 0,
+     "s": 1.2
+    }
+   ]
+  },
+  "B2": {
+   "set": "classroom",
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "cheer",
+     "at": 23,
+     "face": "happy"
+    }
+   ],
+   "move": "pan-r",
+   "props": [
+    {
+     "kind": "clock",
+     "pos": "right",
+     "text": "3:00",
+     "at": 23
+    }
+   ]
+  },
+  "B3": {
+   "set": "classroom",
+   "cam": "medium",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "shrug",
+     "at": 13,
+     "face": "tired"
+    }
+   ],
+   "on": 0,
+   "move": "push",
+   "ui": [
+    {
+     "kind": "label",
+     "text": "A",
+     "size": 150,
+     "color": "#7FE08A",
+     "pos": "top-right",
+     "at": 30
+    }
+   ]
+  },
+  "B4": {
+   "set": "classroom",
+   "cam": "medium",
+   "cast": [
+    {
+     "who": "suit",
+     "pos": "center",
+     "act": "shrug",
+     "at": 9
+    }
+   ],
+   "move": "push",
+   "on": 0,
+   "props": [
+    {
+     "kind": "question",
+     "pos": "above",
+     "on": 0,
+     "at": 21
+    }
+   ]
+  },
+  "CH3": {
+   "set": "chapter",
+   "opts": {
+    "n": 3
+   }
+  },
+  "C1": {
+   "set": "classroom",
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center-left",
+     "act": "cool",
+     "at": 0,
+     "facing": "right"
+    }
+   ],
+   "props": [
+    {
+     "kind": "sign",
+     "pos": "right",
+     "text": "PENCILS $2",
+     "at": 2
+    }
+   ],
+   "ui": [
+    {
+     "kind": "label",
+     "text": "$2 EACH",
+     "pos": "top",
+     "at": 2
+    }
+   ],
+   "move": "push"
+  },
+  "C2": {
+   "set": "schematic",
+   "ui": [
+    {
+     "kind": "versus",
+     "a": [
+      "$0.20",
+      "HE PAID"
+     ],
+     "b": [
+      "$2",
+      "HE CHARGES"
+     ],
+     "at": 0
+    }
+   ],
+   "move": "push"
+  },
+  "C3": {
+   "set": "classroom",
+   "cam": "medium",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "cool",
+     "at": 0,
+     "face": "cool"
+    }
+   ],
+   "on": 0,
+   "move": "push",
+   "props": [
+    {
+     "kind": "cash",
+     "pos": "left",
+     "n": 10,
+     "at": 11
+    }
+   ],
+   "ui": [
+    {
+     "kind": "label",
+     "text": "+$1.80",
+     "pos": "top-right",
+     "at": 11,
+     "color": "#FFE27A"
+    }
+   ]
+  },
+  "C4": {
+   "set": "stage",
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "mo",
+     "pos": "left",
+     "act": "wave",
+     "at": 5,
+     "facing": "front"
+    },
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "shrug",
+     "at": 11,
+     "facing": "front"
+    },
+    {
+     "who": "suit",
+     "pos": "right",
+     "act": "idle",
+     "facing": "front"
+    }
+   ],
+   "move": "pull",
+   "props": [
+    {
+     "kind": "question",
+     "pos": "above",
+     "on": 1,
+     "at": 21
+    }
+   ],
+   "ui": [
+    {
+     "kind": "label",
+     "text": "WHICH ONE ARE YOU?",
+     "pos": "top",
+     "font": "hand",
+     "at": 5
+    }
+   ]
+  }
+ },
+ "looks": {},
+ "chapters": [
+  {
+   "title": "The Tryhard",
+   "a": 0,
+   "b": 226,
+   "n": 1,
+   "of": 3
+  },
+  {
+   "title": "The Sleeper",
+   "a": 226,
+   "b": 405,
+   "n": 2,
+   "of": 3
+  },
+  {
+   "title": "The Hustler",
+   "a": 405,
+   "b": 604,
+   "n": 3,
+   "of": 3
+  }
+ ]
+}

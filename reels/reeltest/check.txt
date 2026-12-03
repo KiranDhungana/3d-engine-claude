@@ -1,0 +1,12 @@
+S1 t=0.20 luma 0.67 | (nothing tagged)
+S1 t=0.86 luma 0.67 | (nothing tagged)
+S1 t=1.52 luma 0.64 | (nothing tagged)
+S2 t=1.92 luma 0.63 | (nothing tagged)
+S2 t=3.96 luma 0.63 | (nothing tagged)
+S2 t=6.00 luma 0.63 | (nothing tagged)
+S3 t=6.40 luma 0.63 | (nothing tagged)
+S3 t=7.21 luma 0.63 | (nothing tagged)
+S3 t=8.02 luma 0.63 | (nothing tagged)
+transitions: 0 in 8 s (all cuts)
+hook: 2 picture changes in the first 3 s, first shot 1.72 s, biggest subject h0% (marked hook shot)
+9 frames checked, 0 problems

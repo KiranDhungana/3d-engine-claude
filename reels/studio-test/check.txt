@@ -1,0 +1,12 @@
+S1 t=0.20 luma 0.64 | hand1 92% h48% | coin1 90% h46%
+S1 t=1.40 luma 0.63 | hand1 46% h48% | coin1 48% h46%
+S1 t=2.60 luma 0.67 | hand1 14% h55% | coin1 17% h40%
+S2 t=3.00 luma 0.62 | person1 41% h87% head 100% | coin1 100% h12%
+S2 t=4.00 luma 0.60 | person1 36% h89% head 100% | coin1 100% h13%
+S2 t=5.00 luma 0.59 | person1 33% h90% head 100% | coin1 100% h13%
+S3 t=5.40 luma 0.62 | coin1 100% h16% | hand1 out
+S3 t=6.60 luma 0.59 | coin1 100% h17% | hand1 74% h35%
+S3 t=7.80 luma 0.59 | coin1 100% h18% | hand1 72% h36%
+transitions: 0 in 8 s (all cuts)
+hook: 3 picture changes in the first 3 s, first shot 2.8 s, biggest subject h46% (marked hook shot)
+9 frames checked, 0 problems

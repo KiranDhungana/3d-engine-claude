@@ -1,0 +1,24 @@
+# YOUR LONG SCRIPT (minutes long). Then double-click MAKE-LONG-VIDEO.bat
+# Lines starting with # are ignored. Your words are used EXACTLY as written.
+# "## Chapter title" starts a chapter (shown on screen, not spoken). Aim for 20-60 seconds per chapter.
+# Leave a blank line between beats. About 150 words = 1 minute; 7-8 minutes = about 1,100-1,200 words.
+# Tips (advice only): talk to "you" so the hero can act it out, short sentences, a joke or twist every ~25 s.
+
+## The Lemonade Stand
+You open a lemonade stand. You sell ten cups. Two dollars each.
+
+Twenty dollars! You're rich.
+
+## The Big Idea
+Then you get an idea. Why not sell cookies too?
+
+Your friend thinks it's genius. Your mum is not so sure.
+
+## The Catch
+You spend fifteen dollars on ingredients. You sell four cookies.
+
+Your profit? Twenty three dollars. Minus fifteen.
+
+Eight dollars. And a kitchen full of cookies.
+
+So, was it worth it?

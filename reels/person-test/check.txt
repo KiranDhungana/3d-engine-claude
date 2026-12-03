@@ -1,0 +1,19 @@
+S1 t=0.20 luma 0.48 | person1 20% h100% head 100%
+S1 t=1.35 luma 0.51 | person1 14% h100% head 100%
+S1 t=2.50 luma 0.49 | person1 17% h100% head 87%
+S2 t=2.90 luma 0.51 | person1 15% h100% head 100%
+S2 t=5.20 luma 0.51 | person1 15% h100% head 100%
+S2 t=7.50 luma 0.51 | person1 15% h100% head 100%
+S3 t=7.90 luma 0.63 | person1 100% h82% head 100%
+S3 t=10.20 luma 0.63 | person1 100% h83% head 100%
+S3 t=12.50 luma 0.63 | person1 100% h83% head 100%
+S4 t=12.90 luma 0.63 | person1 76% h46% head 100% | person2 100% h51% head 100% | person3 87% h43% head 100% | person4 100% h42% head 100% | person5 100% h41% head 100% | person6 100% h40% head 100%
+S4 t=13.70 luma 0.63 | person1 80% h46% head 100% | person2 100% h51% head 100% | person3 75% h39% head 100% | person4 100% h42% head 100% | person5 100% h41% head 100% | person6 100% h40% head 100%
+S4 t=14.50 luma 0.63 | person1 86% h47% head 100% | person2 100% h51% head 100% | person3 87% h39% head 100% | person4 100% h41% head 100% | person5 100% h40% head 100% | person6 100% h39% head 100%
+S5 t=14.90 luma 0.43 | person1 19% h100% head 100% | person2 out | person3 out | person4 out | person5 out | person6 out | person7 out
+S5 t=18.20 luma 0.52 | person1 out | person2 out | person3 out | person4 14% h100% head 100% | person5 out | person6 out | person7 out
+S5 t=21.50 luma 0.50 | person1 out | person2 out | person3 out | person4 out | person5 out | person6 out | person7 15% h100% head 100%
+transitions: 0 in 22 s (all cuts)
+hook: 3 picture changes in the first 3 s, first change at 0.93 s, person h100%, action 0.07, biggest subject h100% (marked hook shot)
+  note: no loop ending: end the last shot on the hook's subject and framing (the replay then feels seamless) and mark it loop: true
+15 frames checked, 0 problems

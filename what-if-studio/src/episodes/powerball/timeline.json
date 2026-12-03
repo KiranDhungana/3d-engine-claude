@@ -1,0 +1,327 @@
+{
+ "slug": "powerball",
+ "title": "WHAT IF YOU WON THE POWERBALL?",
+ "fps": 30,
+ "total": 1830,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 107,
+   "t0": 0,
+   "t1": 107,
+   "line": "POV: You just won the ONE BILLION DOLLAR Powerball jackpot."
+  },
+  {
+   "shot": "S2",
+   "a": 107,
+   "b": 192,
+   "t0": 0,
+   "t1": 85,
+   "line": "Yesterday, you had$ 14 in your bank account."
+  },
+  {
+   "shot": "S3",
+   "a": 192,
+   "b": 230,
+   "t0": 0,
+   "t1": 38,
+   "line": "Today? You're a BILLIONAIRE."
+  },
+  {
+   "shot": "S4",
+   "a": 230,
+   "b": 261,
+   "t0": 0,
+   "t1": 31,
+   "line": "Well… almost."
+  },
+  {
+   "shot": "S5",
+   "a": 261,
+   "b": 302,
+   "t0": 0,
+   "t1": 41,
+   "line": "You choose the lump sum."
+  },
+  {
+   "shot": "S6",
+   "a": 302,
+   "b": 356,
+   "t0": 0,
+   "t1": 54,
+   "line": "Suddenly, half your jackpot disappears."
+  },
+  {
+   "shot": "S7",
+   "a": 356,
+   "b": 387,
+   "t0": 0,
+   "t1": 31,
+   "line": "Then taxes arrive.",
+   "look": "tax"
+  },
+  {
+   "shot": "S8",
+   "a": 387,
+   "b": 452,
+   "t0": 0,
+   "t1": 65,
+   "line": "BRO, I HAVEN'T EVEN BOUGHT ANYTHING YET!",
+   "look": "tax"
+  },
+  {
+   "shot": "S9",
+   "a": 452,
+   "b": 510,
+   "t0": 0,
+   "t1": 58,
+   "line": "You immediately quit your job."
+  },
+  {
+   "shot": "S10",
+   "a": 510,
+   "b": 533,
+   "t0": 0,
+   "t1": 23,
+   "line": "Your boss says, \""
+  },
+  {
+   "shot": "S11",
+   "a": 533,
+   "b": 599,
+   "t0": 0,
+   "t1": 66,
+   "line": "Who's gonna replace you?\""
+  },
+  {
+   "shot": "S12",
+   "a": 599,
+   "b": 639,
+   "t0": 0,
+   "t1": 40,
+   "line": "You say, \" I DON'T"
+  },
+  {
+   "shot": "S13",
+   "a": 639,
+   "b": 674,
+   "t0": 0,
+   "t1": 35,
+   "line": "KNOW. BUY TWO OF ME!\""
+  },
+  {
+   "shot": "S14",
+   "a": 674,
+   "b": 746,
+   "t0": 0,
+   "t1": 72,
+   "line": "Suddenly, your ex texts, \" Hey stranger❤️\""
+  },
+  {
+   "shot": "S15",
+   "a": 746,
+   "b": 810,
+   "t0": 0,
+   "t1": 64,
+   "line": "Your cousin needs$ 50, 000."
+  },
+  {
+   "shot": "S16",
+   "a": 810,
+   "b": 889,
+   "t0": 0,
+   "t1": 79,
+   "line": "Your uncle has a genius business idea."
+  },
+  {
+   "shot": "S17",
+   "a": 889,
+   "b": 938,
+   "t0": 0,
+   "t1": 49,
+   "line": "It's a restaurant… that only sells"
+  },
+  {
+   "shot": "S18",
+   "a": 938,
+   "b": 961,
+   "t0": 0,
+   "t1": 23,
+   "line": "WATER."
+  },
+  {
+   "shot": "S19",
+   "a": 961,
+   "b": 998,
+   "t0": 0,
+   "t1": 37,
+   "line": "You buy a Lamborghini."
+  },
+  {
+   "shot": "S20",
+   "a": 998,
+   "b": 1036,
+   "t0": 0,
+   "t1": 38,
+   "line": "A private jet."
+  },
+  {
+   "shot": "S21",
+   "a": 1036,
+   "b": 1096,
+   "t0": 0,
+   "t1": 60,
+   "line": "A mansion with 27 bathrooms."
+  },
+  {
+   "shot": "S22",
+   "a": 1096,
+   "b": 1136,
+   "t0": 0,
+   "t1": 40,
+   "line": "BRO, YOU LIVE ALONE!"
+  },
+  {
+   "shot": "S23",
+   "a": 1136,
+   "b": 1170,
+   "t0": 0,
+   "t1": 34,
+   "line": "Three months later…"
+  },
+  {
+   "shot": "S24",
+   "a": 1170,
+   "b": 1230,
+   "t0": 0,
+   "t1": 60,
+   "line": "Your financial advisor calls. \""
+  },
+  {
+   "shot": "S25",
+   "a": 1230,
+   "b": 1294,
+   "t0": 0,
+   "t1": 64,
+   "line": "Sir, you've spent$ 80 million.\""
+  },
+  {
+   "shot": "S26",
+   "a": 1294,
+   "b": 1360,
+   "t0": 0,
+   "t1": 66,
+   "line": "You say, \" ON WHAT?!\""
+  },
+  {
+   "shot": "S27",
+   "a": 1360,
+   "b": 1413,
+   "t0": 0,
+   "t1": 53,
+   "line": "He says, \" Mostly"
+  },
+  {
+   "shot": "S28",
+   "a": 1413,
+   "b": 1444,
+   "t0": 0,
+   "t1": 31,
+   "line": "DOORDASH.\""
+  },
+  {
+   "shot": "S29",
+   "a": 1444,
+   "b": 1492,
+   "t0": 0,
+   "t1": 48,
+   "line": "One year later…"
+  },
+  {
+   "shot": "S30",
+   "a": 1492,
+   "b": 1560,
+   "t0": 0,
+   "t1": 68,
+   "line": "You're standing at a gas station."
+  },
+  {
+   "shot": "S31",
+   "a": 1560,
+   "b": 1628,
+   "t0": 0,
+   "t1": 68,
+   "line": "Buying another Powerball ticket."
+  },
+  {
+   "shot": "S32",
+   "a": 1628,
+   "b": 1672,
+   "t0": 0,
+   "t1": 44,
+   "line": "Because apparently…"
+  },
+  {
+   "shot": "S33",
+   "a": 1672,
+   "b": 1733,
+   "t0": 0,
+   "t1": 61,
+   "line": "ONE BILLION WASN'T ENOUGH. \""
+  },
+  {
+   "shot": "S34",
+   "a": 1733,
+   "b": 1830,
+   "t0": 0,
+   "t1": 97,
+   "line": "Would YOU survive winning the Powerball? 💀\""
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.3657,
+  "musicVol": 0.0782,
+  "voice": "powerball/voice.wav",
+  "sfx": "powerball/sfx.wav",
+  "music": "powerball/music.wav"
+ },
+ "shots": [
+  {"id": "S1", "size": "", "key": 80, "len": 107, "first": 0, "line": "POV: You just won the ONE BILLION DOLLAR Powerball jackpot.", "note": ""},
+  {"id": "S2", "size": "", "key": 63, "len": 85, "first": 107, "line": "Yesterday, you had$ 14 in your bank account.", "note": ""},
+  {"id": "S3", "size": "", "key": 28, "len": 38, "first": 192, "line": "Today? You're a BILLIONAIRE.", "note": ""},
+  {"id": "S4", "size": "", "key": 23, "len": 31, "first": 230, "line": "Well… almost.", "note": ""},
+  {"id": "S5", "size": "", "key": 30, "len": 41, "first": 261, "line": "You choose the lump sum.", "note": ""},
+  {"id": "S6", "size": "", "key": 40, "len": 54, "first": 302, "line": "Suddenly, half your jackpot disappears.", "note": ""},
+  {"id": "S7", "size": "", "key": 23, "len": 31, "first": 356, "line": "Then taxes arrive.", "note": ""},
+  {"id": "S8", "size": "", "key": 48, "len": 65, "first": 387, "line": "BRO, I HAVEN'T EVEN BOUGHT ANYTHING YET!", "note": ""},
+  {"id": "S9", "size": "", "key": 43, "len": 58, "first": 452, "line": "You immediately quit your job.", "note": ""},
+  {"id": "S10", "size": "", "key": 17, "len": 23, "first": 510, "line": "Your boss says, \"", "note": ""},
+  {"id": "S11", "size": "", "key": 49, "len": 66, "first": 533, "line": "Who's gonna replace you?\"", "note": ""},
+  {"id": "S12", "size": "", "key": 30, "len": 40, "first": 599, "line": "You say, \" I DON'T", "note": ""},
+  {"id": "S13", "size": "", "key": 26, "len": 35, "first": 639, "line": "KNOW. BUY TWO OF ME!\"", "note": ""},
+  {"id": "S14", "size": "", "key": 54, "len": 72, "first": 674, "line": "Suddenly, your ex texts, \" Hey stranger❤️\"", "note": ""},
+  {"id": "S15", "size": "", "key": 48, "len": 64, "first": 746, "line": "Your cousin needs$ 50, 000.", "note": ""},
+  {"id": "S16", "size": "", "key": 59, "len": 79, "first": 810, "line": "Your uncle has a genius business idea.", "note": ""},
+  {"id": "S17", "size": "", "key": 36, "len": 49, "first": 889, "line": "It's a restaurant… that only sells", "note": ""},
+  {"id": "S18", "size": "", "key": 17, "len": 23, "first": 938, "line": "WATER.", "note": ""},
+  {"id": "S19", "size": "", "key": 27, "len": 37, "first": 961, "line": "You buy a Lamborghini.", "note": ""},
+  {"id": "S20", "size": "", "key": 28, "len": 38, "first": 998, "line": "A private jet.", "note": ""},
+  {"id": "S21", "size": "", "key": 45, "len": 60, "first": 1036, "line": "A mansion with 27 bathrooms.", "note": ""},
+  {"id": "S22", "size": "", "key": 30, "len": 40, "first": 1096, "line": "BRO, YOU LIVE ALONE!", "note": ""},
+  {"id": "S23", "size": "", "key": 25, "len": 34, "first": 1136, "line": "Three months later…", "note": ""},
+  {"id": "S24", "size": "", "key": 45, "len": 60, "first": 1170, "line": "Your financial advisor calls. \"", "note": ""},
+  {"id": "S25", "size": "", "key": 48, "len": 64, "first": 1230, "line": "Sir, you've spent$ 80 million.\"", "note": ""},
+  {"id": "S26", "size": "", "key": 49, "len": 66, "first": 1294, "line": "You say, \" ON WHAT?!\"", "note": ""},
+  {"id": "S27", "size": "", "key": 39, "len": 53, "first": 1360, "line": "He says, \" Mostly", "note": ""},
+  {"id": "S28", "size": "", "key": 23, "len": 31, "first": 1413, "line": "DOORDASH.\"", "note": ""},
+  {"id": "S29", "size": "", "key": 36, "len": 48, "first": 1444, "line": "One year later…", "note": ""},
+  {"id": "S30", "size": "", "key": 51, "len": 68, "first": 1492, "line": "You're standing at a gas station.", "note": ""},
+  {"id": "S31", "size": "", "key": 51, "len": 68, "first": 1560, "line": "Buying another Powerball ticket.", "note": ""},
+  {"id": "S32", "size": "", "key": 33, "len": 44, "first": 1628, "line": "Because apparently…", "note": ""},
+  {"id": "S33", "size": "", "key": 45, "len": 61, "first": 1672, "line": "ONE BILLION WASN'T ENOUGH. \"", "note": ""},
+  {"id": "S34", "size": "", "key": 72, "len": 97, "first": 1733, "line": "Would YOU survive winning the Powerball? 💀\"", "note": ""}
+ ]
+}

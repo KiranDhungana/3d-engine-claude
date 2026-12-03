@@ -1,0 +1,16 @@
+macgregor_watson.jpg	File:George Watson Gregor MacGregor.jpg	George Watson (†1837)	circa 1804date QS:P,+1804-00-00T00:00:00	Public domain	https://commons.wikimedia.org/wiki/File:George_Watson_Gregor_MacGregor.jpg
+macgregor_reynolds.jpg	File:Gregor MacGregor.jpg	Samuel William Reynolds (1773–1835), after Simon Jacques Rochard (1788–1872)	between 1820 and 1835date QS:P,+1850-00-	Public domain	https://commons.wikimedia.org/wiki/File:Gregor_MacGregor.jpg
+black_river_1822.png	File:View of the Port of Black River in the Territory of Poyais.png	Thomas Strangeways (pseudonym)	1822	Public domain	https://commons.wikimedia.org/wiki/File:View_of_the_Port_of_Black_River_in_the_Territory_of_Poyais.png
+poyais_dollar.png	File:One “Hard dollar” Poyais banknote.png	Unknown authorUnknown author	early 1820s	Public domain	https://commons.wikimedia.org/wiki/File:One_%E2%80%9CHard_dollar%E2%80%9D_Poyais_banknote.png
+stock_1827.jpg	File:1827-07-02 Poyaisian-Stock-Certificate.jpg	Gregor MacGregor (1786-1845)	1827-07-02	Public domain	https://commons.wikimedia.org/wiki/File:1827-07-02_Poyaisian-Stock-Certificate.jpg
+sketch1822_p9.jpg	ia:sketchofmosquito00stra	Strangeways, Thomas	1822	public domain (date)	https://archive.org/details/sketchofmosquito00stra
+sketch1822_p29.jpg	ia:sketchofmosquito00stra	Strangeways, Thomas	1822	public domain (date)	https://archive.org/details/sketchofmosquito00stra
+sketch1822_p81.jpg	ia:sketchofmosquito00stra	Strangeways, Thomas	1822	public domain (date)	https://archive.org/details/sketchofmosquito00stra
+hastie1823_p13.jpg	ia:narrativeofvoyag00hast	Hastie, James	1823	public domain (date)	https://archive.org/details/narrativeofvoyag00hast
+hastie1823_p23.jpg	ia:narrativeofvoyag00hast	Hastie, James	1823	public domain (date)	https://archive.org/details/narrativeofvoyag00hast
+hastie1823_p24.jpg	ia:narrativeofvoyag00hast	Hastie, James	1823	public domain (date)	https://archive.org/details/narrativeofvoyag00hast
+hastie1823_p25.jpg	ia:narrativeofvoyag00hast	Hastie, James	1823	public domain (date)	https://archive.org/details/narrativeofvoyag00hast
+sketch1822_p8.jpg	ia:sketchofmosquito00stra	Strangeways, Thomas	1822	public domain (date)	https://archive.org/details/sketchofmosquito00stra
+sketch1822_p30.jpg	ia:sketchofmosquito00stra	Strangeways, Thomas	1822	public domain (date)	https://archive.org/details/sketchofmosquito00stra
+hastie1823_p8.jpg	ia:narrativeofvoyag00hast	Hastie, James	1823	public domain (date)	https://archive.org/details/narrativeofvoyag00hast
+hastie1823_p6.jpg	ia:narrativeofvoyag00hast	Hastie, James	1823	public domain (date)	https://archive.org/details/narrativeofvoyag00hast

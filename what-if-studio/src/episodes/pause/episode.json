@@ -1,0 +1,366 @@
+{
+ "id": "Pause",
+ "slug": "pause",
+ "topic": "What if you could pause everyone but you?",
+ "title": [
+  "WHAT IF YOU COULD",
+  "PAUSE EVERYONE BUT YOU?"
+ ],
+ "accent": "EVERYONE",
+ "power": {
+  "word": "Pause.",
+  "rule": "everyone and everything stops, except you",
+  "look": "the picture drains to a cold blue-grey, a blinking PAUSED chip; only Pip keeps moving"
+ },
+ "cast": [
+  "pipHood",
+  "mo"
+ ],
+ "script": [
+  {
+   "beat": "1 cold open, demo 1 (small and selfish)",
+   "text": "Last slice? Pause. Mine."
+  },
+  {
+   "beat": "1 cold open, demo 2 (useful)",
+   "text": "Paper ball? Pause. Dodge."
+  },
+  {
+   "beat": "1 cold open, demo 3 (a little uncanny)",
+   "text": "Friend sneezing? Pause. Gross."
+  },
+  {
+   "beat": "2 the premise (title card)",
+   "text": "What if you could pause everyone but you?"
+  },
+  {
+   "beat": "4 the turn: the cost, one real fact",
+   "text": "One catch: light pauses too. Three hundred thousand kilometres a second, down to zero."
+  },
+  {
+   "beat": "5-7 folded into a question",
+   "text": "So how will you see?"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Light travels about three hundred thousand kilometres a second.",
+   "working": "The speed of light in a vacuum is defined as exactly 299,792,458 m/s = 299,792.458 km/s, which rounds to about 300,000 km/s (air slows it by only about 0.03%).",
+   "source": "SI definition of the metre (BIPM, SI Brochure, 9th edition); NIST CODATA value of c"
+  },
+  {
+   "claim": "If light is paused too, none reaches your eyes, so you can't see.",
+   "working": "Sight works by light travelling from objects into the eye and hitting the retina. Light frozen in place (speed zero) never arrives, so the retina gets nothing. This is the premise's consequence, not a measured fact; the script only states the number as fact.",
+   "source": "basic optics of vision"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium two-shot",
+   "set": "kitchen",
+   "key": 10,
+   "note": "Mo reaches across the island for the last slice in an open pizza box; Pip beside him"
+  },
+  {
+   "id": "S2",
+   "size": "wide",
+   "set": "kitchen (paused)",
+   "key": 10,
+   "note": "everything freezes blue-grey; Mo stuck mid-reach; Pip lifts the slice out from under his hand"
+  },
+  {
+   "id": "S3",
+   "size": "close-up",
+   "set": "kitchen",
+   "key": 8,
+   "note": "Pip, smug, takes a bite of the slice"
+  },
+  {
+   "id": "S4",
+   "size": "over the shoulder",
+   "set": "classroom",
+   "key": 12,
+   "note": "a paper ball flies at Pip's head from a classmate across the room"
+  },
+  {
+   "id": "S5",
+   "size": "close-up, side",
+   "set": "classroom (paused)",
+   "key": 14,
+   "note": "the ball hangs in mid-air an inch from his face; he leans out of its path"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "set": "study",
+   "key": 10,
+   "note": "Mo, head thrown back, winding up for a huge sneeze"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "set": "study (paused)",
+   "key": 12,
+   "note": "the sneeze frozen as a cloud of droplets hanging in the air; Pip peers into it"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "set": "study (paused)",
+   "key": 8,
+   "note": "Pip, grossed out, droplets hanging in front of his face"
+  },
+  {
+   "id": "S9",
+   "size": "title, wide",
+   "set": "rooftop",
+   "key": 40,
+   "note": "the premise over the city at dusk; Pip alone on the roof"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "set": "rooftop",
+   "key": 40,
+   "note": "Pip's smile fades as the sun's glow stops moving and starts to dim"
+  },
+  {
+   "id": "S11",
+   "size": "schematic",
+   "set": "schematic",
+   "key": 60,
+   "note": "SPEED OF LIGHT: 299,792 km/s counting down to 0; a beam of light stops short of an eye"
+  },
+  {
+   "id": "S12",
+   "size": "wide, low angle",
+   "set": "rooftop",
+   "key": 40,
+   "note": "the world goes dark around Pip until only his eyes are left"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "Last"
+  },
+  {
+   "shot": "S2",
+   "at": "Pause",
+   "look": "pause"
+  },
+  {
+   "shot": "S3",
+   "at": "Mine"
+  },
+  {
+   "shot": "S4",
+   "at": "Paper"
+  },
+  {
+   "shot": "S5",
+   "at": "Pause",
+   "look": "pause"
+  },
+  {
+   "shot": "S6",
+   "at": "Friend"
+  },
+  {
+   "shot": "S7",
+   "at": "Pause",
+   "look": "pause"
+  },
+  {
+   "shot": "S8",
+   "at": "Gross",
+   "look": "pause"
+  },
+  {
+   "shot": "S9",
+   "at": "What"
+  },
+  {
+   "shot": "S10",
+   "at": "One"
+  },
+  {
+   "shot": "S11",
+   "at": "Three"
+  },
+  {
+   "shot": "S12",
+   "at": "So"
+  }
+ ],
+ "tail": 1.0,
+ "fx": [
+  {
+   "at": "S2",
+   "kind": "flash",
+   "color": "#CFE3FF",
+   "o": 0.4
+  },
+  {
+   "at": "S5",
+   "kind": "flash",
+   "color": "#CFE3FF",
+   "o": 0.4
+  },
+  {
+   "at": "S7",
+   "kind": "flash",
+   "color": "#CFE3FF",
+   "o": 0.4
+  },
+  {
+   "at": "S9",
+   "kind": "flash",
+   "color": "#FFF3DC",
+   "o": 0.35
+  },
+  {
+   "at": "S11",
+   "kind": "shake",
+   "len": 6,
+   "amp": 6
+  }
+ ],
+ "sound": {
+  "clips": {
+   "room_tone": "sfx/room_tone-",
+   "switch_off": "sfx/switch_off-",
+   "pop": "sfx/pop-",
+   "cookie_crunch": "sfx/cookie_crunch-",
+   "class_murmur": "sfx/class_murmur-",
+   "fall_whoosh": "sfx/fall_whoosh-",
+   "gasp": "sfx/gasp-",
+   "gulp": "sfx/gulp-",
+   "title_boom": "sfx/title_boom-",
+   "roof_wind": "sfx/roof_wind-",
+   "drone_hit": "sfx/drone_hit-",
+   "counter_tick": "sfx/counter_tick-",
+   "power_down": "sfx/power_down-",
+   "bulb_pop": "sfx/bulb_pop-",
+   "sparkle": "sfx/sparkle-",
+   "music": "sfx/music-"
+  },
+  "events": [
+   [
+    "S1",
+    "room_tone",
+    0.12,
+    "onset",
+    "S4"
+   ],
+   [
+    "S2",
+    "switch_off",
+    0.42
+   ],
+   [
+    "S2+7",
+    "pop",
+    0.3
+   ],
+   [
+    "S3+6",
+    "cookie_crunch",
+    0.4
+   ],
+   [
+    "S4",
+    "class_murmur",
+    0.14,
+    "onset",
+    "S5"
+   ],
+   [
+    "S4+4",
+    "fall_whoosh",
+    0.22,
+    "peak"
+   ],
+   [
+    "S5",
+    "switch_off",
+    0.42
+   ],
+   [
+    "S5+10",
+    "fall_whoosh",
+    0.22,
+    "peak"
+   ],
+   [
+    "S5+14",
+    "sparkle",
+    0.2
+   ],
+   [
+    "S6",
+    "room_tone",
+    0.12,
+    "onset",
+    "S9"
+   ],
+   [
+    "S6+4",
+    "gasp",
+    0.14
+   ],
+   [
+    "S7",
+    "switch_off",
+    0.42
+   ],
+   [
+    "S9",
+    "title_boom",
+    0.3,
+    "peak"
+   ],
+   [
+    "S9",
+    "roof_wind",
+    0.16,
+    "onset",
+    "S11"
+   ],
+   [
+    "S10+16",
+    "drone_hit",
+    0.12
+   ],
+   [
+    "S11",
+    "counter_tick",
+    0.06
+   ],
+   [
+    "S11+48",
+    "power_down",
+    0.14
+   ],
+   [
+    "S12+6",
+    "bulb_pop",
+    0.35
+   ],
+   [
+    "S12+24",
+    "switch_off",
+    0.42
+   ]
+  ],
+  "music": {
+   "clip": "music",
+   "until": "S10"
+  },
+  "levels": {
+   "sfx_lu": -2.5,
+   "music_lu": -10.5
+  }
+ }
+}

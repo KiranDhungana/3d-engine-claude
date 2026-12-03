@@ -1,0 +1,1912 @@
+{
+ "_about": "Place recipes for the ledger set \"place\" (opts.kind). Each: words that mean it in a script (draft.py), wall colour variants, floor, how dark between lights (veil), what stands in front of the cast (near: counter|desk|table|cloth|labbench|checkout|reception|none), ambience clip, and the items (back wall first, then floor items by depth w). \"p\" = kept with that chance per seed, \"alt\" = one of these. Add a new place by adding a recipe here.",
+ "office": {
+  "name": "office",
+  "words": [
+   "office",
+   "offices",
+   "boss",
+   "manager",
+   "meeting",
+   "meetings",
+   "coworker",
+   "coworkers",
+   "colleague",
+   "colleagues",
+   "cubicle",
+   "deadline",
+   "deadlines",
+   "email",
+   "emails",
+   "spreadsheet",
+   "presentation",
+   "job",
+   "jobs",
+   "workplace",
+   "salary",
+   "promotion",
+   "intern",
+   "hr",
+   "zoom call"
+  ],
+  "walls": [
+   [
+    "#3E4650",
+    "#323941"
+   ],
+   [
+    "#46424C",
+    "#38343E"
+   ],
+   [
+    "#3A4844",
+    "#2E3A37"
+   ]
+  ],
+  "floor": "tiles",
+  "floorC": "#2A2E34",
+  "lines": "#24272C",
+  "veil": 0.3,
+  "near": "desk",
+  "nearItems": [
+   "laptop",
+   "papers",
+   "mug"
+  ],
+  "amb": "room_tone",
+  "items": [
+   {
+    "k": "panels",
+    "us": [
+     0.25,
+     0.75
+    ],
+    "ws": [
+     0.15,
+     0.5
+    ]
+   },
+   {
+    "k": "win",
+    "u": [
+     0.04,
+     0.42
+    ],
+    "v": [
+     0.12,
+     0.62
+    ],
+    "cols": 3,
+    "blinds": true,
+    "open": 0.5
+   },
+   {
+    "k": "board",
+    "kind": "white",
+    "u": [
+     0.5,
+     0.76
+    ],
+    "v": [
+     0.16,
+     0.5
+    ]
+   },
+   {
+    "k": "clock",
+    "u": 0.62,
+    "v": 0.07,
+    "r": 24
+   },
+   {
+    "k": "door",
+    "u": 0.89,
+    "wd": 0.11,
+    "kind": "glass",
+    "label": "MEETING ROOM",
+    "p": 0.8
+   },
+   {
+    "k": "sideShelf",
+    "side": "L",
+    "w": [
+     0.08,
+     0.36
+    ],
+    "v": [
+     0.35,
+     1
+    ],
+    "fill": "files",
+    "rows": 4,
+    "c": "#4A4E56",
+    "dark": "#3A3E46",
+    "top": "#6A7078"
+   },
+   {
+    "k": "sideBoard",
+    "side": "R",
+    "w": [
+     0.12,
+     0.3
+    ],
+    "v": [
+     0.25,
+     0.5
+    ],
+    "kind": "notice"
+   },
+   {
+    "k": "desk",
+    "u": 0.22,
+    "w": 0.16,
+    "partition": "#5A6A7A"
+   },
+   {
+    "k": "desk",
+    "u": 0.74,
+    "w": 0.16,
+    "partition": "#5A6A7A",
+    "p": 0.85
+   },
+   {
+    "k": "cooler",
+    "u": 0.94,
+    "w": 0.3,
+    "p": 0.7
+   },
+   {
+    "k": "plant",
+    "u": 0.05,
+    "w": 0.55,
+    "size": 0.9
+   },
+   {
+    "k": "extra",
+    "u": 0.5,
+    "w": 0.08,
+    "pose": "walk",
+    "prop": "cup",
+    "speed": 0.0012,
+    "p": 0.6
+   }
+  ]
+ },
+ "cafe": {
+  "name": "cafe",
+  "words": [
+   "cafe",
+   "café",
+   "coffee shop",
+   "barista",
+   "latte",
+   "cappuccino",
+   "espresso",
+   "starbucks"
+  ],
+  "walls": [
+   [
+    "#4A3A36",
+    "#3A2E2C"
+   ],
+   [
+    "#3E4440",
+    "#323834"
+   ],
+   [
+    "#4C4038",
+    "#3C322C"
+   ]
+  ],
+  "floor": "boards",
+  "floorC": "#2E2420",
+  "lines": "#22181A",
+  "veil": 0.45,
+  "near": "table",
+  "nearItems": [
+   "cup",
+   "plate"
+  ],
+  "amb": "class_murmur",
+  "items": [
+   {
+    "k": "board",
+    "kind": "brick",
+    "u": [
+     0,
+     1
+    ],
+    "v": [
+     0,
+     1
+    ],
+    "c": "#5A3A32",
+    "p": 0.6
+   },
+   {
+    "k": "win",
+    "u": [
+     0.04,
+     0.36
+    ],
+    "v": [
+     0.12,
+     0.66
+    ],
+    "cols": 2,
+    "curtains": false
+   },
+   {
+    "k": "board",
+    "kind": "menu",
+    "u": [
+     0.5,
+     0.92
+    ],
+    "v": [
+     0.1,
+     0.42
+    ],
+    "text": "MENU"
+   },
+   {
+    "k": "sign",
+    "u": 0.21,
+    "v": 0.075,
+    "text": "COFFEE",
+    "neon": true,
+    "c": "#FF9A5A",
+    "font": "hand",
+    "size": 46
+   },
+   {
+    "k": "counter",
+    "u": [
+     0.46,
+     0.97
+    ],
+    "top": 0.7,
+    "d": 0.12,
+    "c": "#5A4038",
+    "dark": "#3A2826",
+    "on": [
+     "cakes",
+     "register",
+     "coffee"
+    ]
+   },
+   {
+    "k": "shelf",
+    "u": [
+     0.4,
+     0.46
+    ],
+    "v": [
+     0.2,
+     0.68
+    ],
+    "rows": 3,
+    "fill": "mugs",
+    "p": 0.5
+   },
+   {
+    "k": "string",
+    "u": [
+     0.02,
+     0.98
+    ],
+    "v": 0.03,
+    "n": 16,
+    "sag": 30,
+    "p": 0.7
+   },
+   {
+    "k": "pendants",
+    "us": [
+     0.6,
+     0.84
+    ],
+    "w": 0.12,
+    "v": 0.2
+   },
+   {
+    "k": "extra",
+    "u": 0.72,
+    "w": 0.04,
+    "pose": "stand",
+    "top": "#3A3030",
+    "prop": "coat"
+   },
+   {
+    "k": "extra",
+    "u": 0.14,
+    "w": 0.2,
+    "pose": "sit",
+    "seat": 0.84,
+    "prop": "cup",
+    "p": 0.8
+   },
+   {
+    "k": "table",
+    "u": 0.14,
+    "w": 0.24,
+    "round": true,
+    "top": 0.8,
+    "on": [
+     "cup"
+    ],
+    "chairs": true
+   },
+   {
+    "k": "extra",
+    "u": 0.32,
+    "w": 0.22,
+    "pose": "sit",
+    "seat": 0.84,
+    "p": 0.5
+   },
+   {
+    "k": "plant",
+    "u": 0.95,
+    "w": 0.6,
+    "size": 0.85,
+    "p": 0.7
+   }
+  ]
+ },
+ "hospital": {
+  "name": "hospital",
+  "words": [
+   "hospital",
+   "doctor",
+   "doctors",
+   "nurse",
+   "nurses",
+   "patient",
+   "patients",
+   "surgery",
+   "ward",
+   "clinic",
+   "emergency room",
+   "injection",
+   "x-ray",
+   "medicine"
+  ],
+  "walls": [
+   [
+    "#566A6C",
+    "#46585A"
+   ],
+   [
+    "#5C6660",
+    "#4A544E"
+   ],
+   [
+    "#5A6470",
+    "#4A5460"
+   ]
+  ],
+  "floor": "tiles",
+  "floorC": "#3A4446",
+  "lines": "#2E3638",
+  "ceiling": "#2A3234",
+  "veil": 0.22,
+  "near": "none",
+  "amb": "room_tone",
+  "items": [
+   {
+    "k": "panels",
+    "us": [
+     0.3,
+     0.7
+    ],
+    "ws": [
+     0.15,
+     0.5
+    ]
+   },
+   {
+    "k": "win",
+    "u": [
+     0.06,
+     0.36
+    ],
+    "v": [
+     0.14,
+     0.56
+    ],
+    "cols": 2,
+    "blinds": "#D9DEDE",
+    "open": 0.45
+   },
+   {
+    "k": "sign",
+    "u": 0.5,
+    "v": 0.075,
+    "text": "WARD 3",
+    "bg": "#2A6A7A",
+    "size": 34
+   },
+   {
+    "k": "board",
+    "kind": "notice",
+    "u": [
+     0.42,
+     0.56
+    ],
+    "v": [
+     0.2,
+     0.42
+    ],
+    "p": 0.7
+   },
+   {
+    "k": "door",
+    "u": 0.9,
+    "wd": 0.12,
+    "kind": "metal",
+    "label": "X-RAY",
+    "labelBg": "#A8323E"
+   },
+   {
+    "k": "curtain",
+    "u": 0.6,
+    "w": [
+     0.02,
+     0.24
+    ],
+    "c": "#7AA0A8",
+    "p": 0.8
+   },
+   {
+    "k": "bed",
+    "u": [
+     0.64,
+     0.84
+    ],
+    "w": [
+     0.04,
+     0.3
+    ],
+    "c": "#6A9AB0"
+   },
+   {
+    "k": "ward",
+    "u": 0.6,
+    "w": 0.06,
+    "drip": true
+   },
+   {
+    "k": "extra",
+    "u": 0.25,
+    "w": 0.14,
+    "pose": "stand",
+    "top": "#5A9AA0",
+    "prop": "coat"
+   },
+   {
+    "k": "seats",
+    "u": [
+     0.08,
+     0.3
+    ],
+    "w": 0.03,
+    "n": 3,
+    "c": "#4A7A8A",
+    "p": 0.5
+   },
+   {
+    "k": "plant",
+    "u": 0.04,
+    "w": 0.55,
+    "size": 0.8,
+    "p": 0.6
+   }
+  ]
+ },
+ "shop": {
+  "name": "shop",
+  "words": [
+   "shop",
+   "shops",
+   "store",
+   "stores",
+   "supermarket",
+   "grocery",
+   "groceries",
+   "mall",
+   "shopping",
+   "cashier",
+   "checkout",
+   "aisle",
+   "discount",
+   "customer",
+   "customers",
+   "receipt"
+  ],
+  "walls": [
+   [
+    "#48504A",
+    "#3A423C"
+   ],
+   [
+    "#4C4A54",
+    "#3E3C46"
+   ]
+  ],
+  "floor": "tiles",
+  "floorC": "#3A3E40",
+  "lines": "#2E3234",
+  "veil": 0.22,
+  "near": "checkout",
+  "nearItems": [
+   "groceries",
+   "scanner"
+  ],
+  "amb": "class_murmur",
+  "items": [
+   {
+    "k": "panels",
+    "us": [
+     0.3,
+     0.7
+    ],
+    "ws": [
+     0.12,
+     0.45
+    ],
+    "size": 0.08
+   },
+   {
+    "k": "chiller",
+    "u": [
+     0.22,
+     0.78
+    ],
+    "c": "#3A6AA0"
+   },
+   {
+    "k": "sign",
+    "u": 0.5,
+    "v": 0.075,
+    "text": "FRESH & COLD",
+    "bg": "#3A6AA0",
+    "size": 32
+   },
+   {
+    "k": "aisle",
+    "u": [
+     0.0,
+     0.12
+    ],
+    "w": [
+     0.06,
+     0.42
+    ],
+    "sign": "SNACKS"
+   },
+   {
+    "k": "aisle",
+    "u": [
+     0.88,
+     1.0
+    ],
+    "w": [
+     0.06,
+     0.42
+    ],
+    "sign": "DRINKS"
+   },
+   {
+    "k": "extra",
+    "u": 0.4,
+    "w": 0.1,
+    "pose": "walk",
+    "speed": 0.0014,
+    "p": 0.8
+   },
+   {
+    "k": "cart",
+    "u": 0.62,
+    "w": 0.18,
+    "p": 0.7
+   },
+   {
+    "k": "extra",
+    "u": 0.66,
+    "w": 0.16,
+    "pose": "stand",
+    "p": 0.6
+   }
+  ]
+ },
+ "gym": {
+  "name": "gym",
+  "words": [
+   "gym",
+   "workout",
+   "workouts",
+   "exercise",
+   "lift",
+   "lifting",
+   "weights",
+   "treadmill",
+   "fitness",
+   "trainer",
+   "muscle",
+   "muscles",
+   "gains",
+   "cardio",
+   "push-ups",
+   "pushups",
+   "squat",
+   "squats"
+  ],
+  "walls": [
+   [
+    "#383C48",
+    "#2C303A"
+   ],
+   [
+    "#3E3A3A",
+    "#302C2C"
+   ]
+  ],
+  "floor": "tiles",
+  "floorC": "#202226",
+  "lines": "#18191C",
+  "ceiling": "#18161C",
+  "veil": 0.45,
+  "near": "none",
+  "amb": "room_tone",
+  "items": [
+   {
+    "k": "spots",
+    "us": [
+     0.15,
+     0.38,
+     0.62,
+     0.85
+    ],
+    "w": 0.06,
+    "cone": 0.2
+   },
+   {
+    "k": "board",
+    "kind": "mirror",
+    "u": [
+     0.04,
+     0.6
+    ],
+    "v": [
+     0.12,
+     0.8
+    ]
+   },
+   {
+    "k": "sign",
+    "u": 0.8,
+    "v": 0.06,
+    "text": "NO EXCUSES",
+    "neon": true,
+    "c": "#6AE0FF",
+    "size": 40
+   },
+   {
+    "k": "shelf",
+    "u": [
+     0.66,
+     0.96
+    ],
+    "v": [
+     0.56,
+     1
+    ],
+    "rows": 2,
+    "fill": "weights",
+    "c": "#3A3E48",
+    "top": "#5A5E68",
+    "dark": "#24262C",
+    "d": 0.07
+   },
+   {
+    "k": "mat",
+    "u": [
+     0.08,
+     0.3
+    ],
+    "w": [
+     0.3,
+     0.46
+    ],
+    "c": "#2A5A7A"
+   },
+   {
+    "k": "treadmill",
+    "u": 0.2,
+    "w": 0.2
+   },
+   {
+    "k": "extra",
+    "u": 0.2,
+    "w": 0.15,
+    "pose": "run",
+    "top": "#A8323E",
+    "p": 0.85
+   },
+   {
+    "k": "treadmill",
+    "u": 0.36,
+    "w": 0.2,
+    "p": 0.6
+   },
+   {
+    "k": "weightbench",
+    "u": 0.76,
+    "w": 0.24
+   }
+  ]
+ },
+ "living": {
+  "name": "living room",
+  "words": [
+   "living room",
+   "sofa",
+   "couch",
+   "tv",
+   "television",
+   "netflix",
+   "lounge",
+   "remote"
+  ],
+  "walls": [
+   [
+    "#4E4048",
+    "#3E323A"
+   ],
+   [
+    "#46483E",
+    "#383A30"
+   ],
+   [
+    "#3E4652",
+    "#323844"
+   ]
+  ],
+  "floor": "boards",
+  "floorC": "#2E2228",
+  "lines": "#22181D",
+  "veil": 0.45,
+  "near": "none",
+  "amb": "room_tone",
+  "items": [
+   {
+    "k": "win",
+    "u": [
+     0.04,
+     0.3
+    ],
+    "v": [
+     0.12,
+     0.62
+    ],
+    "cols": 2,
+    "curtains": true
+   },
+   {
+    "k": "tvunit",
+    "u": [
+     0.38,
+     0.66
+    ]
+   },
+   {
+    "k": "frames",
+    "u": [
+     0.7,
+     0.96
+    ],
+    "v": 0.3,
+    "n": 2
+   },
+   {
+    "k": "shelf",
+    "u": [
+     0.72,
+     0.95
+    ],
+    "v": [
+     0.5,
+     0.86
+    ],
+    "rows": 2,
+    "fill": "books",
+    "p": 0.6
+   },
+   {
+    "k": "lamps",
+    "at": [
+     [
+      1,
+      0.4,
+      0.62
+     ]
+    ]
+   },
+   {
+    "k": "rug",
+    "u": [
+     0.2,
+     0.8
+    ],
+    "w": [
+     0.3,
+     0.6
+    ],
+    "c": "#6A3E4A"
+   },
+   {
+    "k": "sofa",
+    "u": [
+     0.04,
+     0.3
+    ],
+    "w": 0.18,
+    "c": "#6A4A5A",
+    "alt": [
+     {
+      "k": "sofa",
+      "u": [
+       0.04,
+       0.3
+      ],
+      "w": 0.18,
+      "c": "#4A6A6A"
+     },
+     {
+      "k": "sofa",
+      "u": [
+       0.04,
+       0.3
+      ],
+      "w": 0.18,
+      "c": "#7A5A3A"
+     }
+    ]
+   },
+   {
+    "k": "floorlamp",
+    "u": 0.95,
+    "w": 0.3
+   },
+   {
+    "k": "plant",
+    "u": 0.04,
+    "w": 0.6,
+    "size": 0.9,
+    "p": 0.6
+   }
+  ]
+ },
+ "library": {
+  "name": "library",
+  "words": [
+   "library",
+   "librarian",
+   "novel",
+   "revision",
+   "revise"
+  ],
+  "walls": [
+   [
+    "#3E3A44",
+    "#302C36"
+   ],
+   [
+    "#3A4038",
+    "#2E342C"
+   ]
+  ],
+  "floor": "boards",
+  "floorC": "#2A2024",
+  "lines": "#1E161A",
+  "veil": 0.45,
+  "near": "desk",
+  "nearItems": [
+   "books",
+   "lamp"
+  ],
+  "amb": "room_tone",
+  "items": [
+   {
+    "k": "shelf",
+    "u": [
+     0.02,
+     0.36
+    ],
+    "v": [
+     0.08,
+     1
+    ],
+    "rows": 6,
+    "fill": "books"
+   },
+   {
+    "k": "win",
+    "u": [
+     0.42,
+     0.58
+    ],
+    "v": [
+     0.1,
+     0.62
+    ],
+    "cols": 1
+   },
+   {
+    "k": "shelf",
+    "u": [
+     0.64,
+     0.98
+    ],
+    "v": [
+     0.08,
+     1
+    ],
+    "rows": 6,
+    "fill": "books",
+    "sd": 7
+   },
+   {
+    "k": "sign",
+    "u": 0.5,
+    "v": 0.075,
+    "text": "QUIET PLEASE",
+    "bg": "#2A3A30",
+    "size": 28,
+    "font": "ui"
+   },
+   {
+    "k": "sideShelf",
+    "side": "L",
+    "w": [
+     0.06,
+     0.4
+    ],
+    "v": [
+     0.08,
+     1
+    ],
+    "rows": 6
+   },
+   {
+    "k": "sideShelf",
+    "side": "R",
+    "w": [
+     0.06,
+     0.4
+    ],
+    "v": [
+     0.08,
+     1
+    ],
+    "rows": 6,
+    "p": 0.7
+   },
+   {
+    "k": "pendants",
+    "us": [
+     0.35,
+     0.65
+    ],
+    "w": 0.2,
+    "v": 0.2
+   },
+   {
+    "k": "extra",
+    "u": 0.3,
+    "w": 0.2,
+    "pose": "sit",
+    "seat": 0.86,
+    "p": 0.8
+   },
+   {
+    "k": "table",
+    "u": 0.36,
+    "w": 0.24,
+    "wd": 0.14,
+    "top": 0.8,
+    "on": [
+     "books",
+     "lamp",
+     "books"
+    ]
+   },
+   {
+    "k": "extra",
+    "u": 0.62,
+    "w": 0.06,
+    "pose": "back",
+    "p": 0.6
+   }
+  ]
+ },
+ "restaurant": {
+  "name": "restaurant",
+  "words": [
+   "restaurant",
+   "restaurants",
+   "waiter",
+   "waitress",
+   "dinner date",
+   "chef",
+   "reservation",
+   "steak",
+   "dining"
+  ],
+  "walls": [
+   [
+    "#4A3236",
+    "#3A262A"
+   ],
+   [
+    "#3A3A4A",
+    "#2E2E3C"
+   ],
+   [
+    "#44403A",
+    "#36322E"
+   ]
+  ],
+  "floor": "boards",
+  "floorC": "#2A1E20",
+  "lines": "#1E1416",
+  "veil": 0.55,
+  "near": "cloth",
+  "nearItems": [
+   "plate",
+   "candle"
+  ],
+  "amb": "class_murmur",
+  "items": [
+   {
+    "k": "win",
+    "u": [
+     0.06,
+     0.32
+    ],
+    "v": [
+     0.12,
+     0.6
+    ],
+    "cols": 2,
+    "curtains": true
+   },
+   {
+    "k": "shelf",
+    "u": [
+     0.4,
+     0.62
+    ],
+    "v": [
+     0.12,
+     0.62
+    ],
+    "rows": 4,
+    "fill": "bottles"
+   },
+   {
+    "k": "frames",
+    "u": [
+     0.68,
+     0.96
+    ],
+    "v": 0.3,
+    "n": 2
+   },
+   {
+    "k": "lamps",
+    "at": [
+     [
+      0,
+      0.4,
+      0.5
+     ],
+     [
+      1,
+      0.4,
+      0.5
+     ]
+    ]
+   },
+   {
+    "k": "pendants",
+    "us": [
+     0.25,
+     0.75
+    ],
+    "w": 0.18,
+    "v": 0.22
+   },
+   {
+    "k": "extra",
+    "u": 0.22,
+    "w": 0.18,
+    "pose": "sit",
+    "seat": 0.84,
+    "p": 0.8
+   },
+   {
+    "k": "extra",
+    "u": 0.31,
+    "w": 0.18,
+    "pose": "sit",
+    "seat": 0.84,
+    "dir": -1,
+    "p": 0.6
+   },
+   {
+    "k": "table",
+    "u": 0.265,
+    "w": 0.22,
+    "wd": 0.07,
+    "cloth": "#E6E0D4",
+    "on": [
+     "plate",
+     "candle",
+     "plate"
+    ]
+   },
+   {
+    "k": "table",
+    "u": 0.8,
+    "w": 0.22,
+    "wd": 0.07,
+    "cloth": "#E6E0D4",
+    "on": [
+     "candle"
+    ],
+    "p": 0.7
+   },
+   {
+    "k": "extra",
+    "u": 0.6,
+    "w": 0.08,
+    "pose": "walk",
+    "top": "#1E1E24",
+    "speed": -0.001,
+    "p": 0.6
+   }
+  ]
+ },
+ "bank": {
+  "name": "bank",
+  "words": [
+   "bank",
+   "banks",
+   "loan",
+   "loans",
+   "account",
+   "teller",
+   "atm",
+   "mortgage",
+   "savings",
+   "deposit",
+   "withdraw",
+   "credit card",
+   "debt",
+   "interest rate"
+  ],
+  "walls": [
+   [
+    "#48504E",
+    "#3A4240"
+   ],
+   [
+    "#4C4840",
+    "#3E3A32"
+   ]
+  ],
+  "floor": "tiles",
+  "floorC": "#3A3C40",
+  "lines": "#2C2E32",
+  "veil": 0.28,
+  "near": "none",
+  "amb": "room_tone",
+  "items": [
+   {
+    "k": "panels",
+    "us": [
+     0.3,
+     0.7
+    ],
+    "ws": [
+     0.15,
+     0.48
+    ]
+   },
+   {
+    "k": "sign",
+    "u": 0.5,
+    "v": 0.075,
+    "text": "CITY BANK",
+    "bg": "#1E3A5A",
+    "c": "#E9C46A",
+    "size": 38
+   },
+   {
+    "k": "clock",
+    "u": 0.86,
+    "v": 0.08,
+    "r": 26
+   },
+   {
+    "k": "extra",
+    "u": 0.3,
+    "w": 0.0,
+    "pose": "stand",
+    "top": "#2B2F3A",
+    "p": 0.9
+   },
+   {
+    "k": "extra",
+    "u": 0.7,
+    "w": 0.0,
+    "pose": "stand",
+    "top": "#4A5A7A",
+    "p": 0.5
+   },
+   {
+    "k": "counter",
+    "u": [
+     0.08,
+     0.92
+    ],
+    "top": 0.62,
+    "d": 0.1,
+    "c": "#5A5048",
+    "dark": "#40382F",
+    "topC": "#C9C0B0",
+    "glass": true,
+    "windows": 3
+   },
+   {
+    "k": "rope",
+    "u": [
+     0.15,
+     0.45
+    ],
+    "w": 0.32,
+    "n": 3
+   },
+   {
+    "k": "extra",
+    "u": 0.62,
+    "w": 0.24,
+    "pose": "back",
+    "p": 0.7
+   },
+   {
+    "k": "plant",
+    "u": 0.96,
+    "w": 0.5,
+    "size": 0.9
+   }
+  ]
+ },
+ "waiting": {
+  "name": "waiting room",
+  "words": [
+   "waiting room",
+   "queue",
+   "appointment",
+   "dentist",
+   "reception",
+   "receptionist"
+  ],
+  "walls": [
+   [
+    "#4C5258",
+    "#3E444A"
+   ],
+   [
+    "#52504A",
+    "#44423C"
+   ]
+  ],
+  "floor": "tiles",
+  "floorC": "#34363A",
+  "lines": "#2A2C30",
+  "veil": 0.26,
+  "near": "none",
+  "amb": "room_tone",
+  "items": [
+   {
+    "k": "panels",
+    "us": [
+     0.3,
+     0.7
+    ],
+    "ws": [
+     0.15,
+     0.5
+    ]
+   },
+   {
+    "k": "board",
+    "kind": "screen",
+    "show": "number",
+    "u": [
+     0.36,
+     0.56
+    ],
+    "v": [
+     0.17,
+     0.38
+    ],
+    "label": "NOW SERVING",
+    "bg": "#141E28"
+   },
+   {
+    "k": "board",
+    "kind": "notice",
+    "u": [
+     0.08,
+     0.28
+    ],
+    "v": [
+     0.16,
+     0.42
+    ]
+   },
+   {
+    "k": "clock",
+    "u": 0.64,
+    "v": 0.16,
+    "r": 26
+   },
+   {
+    "k": "counter",
+    "u": [
+     0.72,
+     0.98
+    ],
+    "top": 0.62,
+    "d": 0.1,
+    "c": "#4A5A6A",
+    "dark": "#3A4A5A",
+    "glass": true,
+    "windows": 1,
+    "on": [
+     "bell"
+    ]
+   },
+   {
+    "k": "extra",
+    "u": 0.85,
+    "w": 0.0,
+    "pose": "stand",
+    "top": "#5A9AA0",
+    "p": 0.8
+   },
+   {
+    "k": "extra",
+    "u": 0.16,
+    "w": 0.02,
+    "pose": "sit",
+    "seat": 0.84,
+    "prop": "phone"
+   },
+   {
+    "k": "extra",
+    "u": 0.47,
+    "w": 0.02,
+    "pose": "sit",
+    "seat": 0.84,
+    "p": 0.6
+   },
+   {
+    "k": "seats",
+    "u": [
+     0.06,
+     0.62
+    ],
+    "w": 0.03,
+    "n": 6,
+    "c": "#3A6A8A"
+   },
+   {
+    "k": "cooler",
+    "u": 0.04,
+    "w": 0.4,
+    "p": 0.6
+   },
+   {
+    "k": "plant",
+    "u": 0.96,
+    "w": 0.55,
+    "size": 0.8
+   }
+  ]
+ },
+ "lab": {
+  "name": "lab",
+  "words": [
+   "lab",
+   "laboratory",
+   "scientist",
+   "scientists",
+   "experiment",
+   "experiments",
+   "chemistry",
+   "chemical",
+   "chemicals",
+   "microscope",
+   "test tube",
+   "formula",
+   "invention",
+   "invent"
+  ],
+  "walls": [
+   [
+    "#3E4A52",
+    "#323C44"
+   ],
+   [
+    "#40484A",
+    "#343C3E"
+   ]
+  ],
+  "floor": "tiles",
+  "floorC": "#2C3236",
+  "lines": "#22282C",
+  "veil": 0.32,
+  "near": "labbench",
+  "nearItems": [
+   "flasks",
+   "papers"
+  ],
+  "amb": "room_tone",
+  "items": [
+   {
+    "k": "panels",
+    "us": [
+     0.3,
+     0.7
+    ],
+    "ws": [
+     0.15,
+     0.5
+    ]
+   },
+   {
+    "k": "shelf",
+    "u": [
+     0.04,
+     0.34
+    ],
+    "v": [
+     0.12,
+     0.6
+    ],
+    "rows": 3,
+    "fill": "flasks",
+    "c": "#8A9298",
+    "top": "#B9C0C4",
+    "dark": "#6A7278"
+   },
+   {
+    "k": "hood",
+    "u": [
+     0.4,
+     0.66
+    ]
+   },
+   {
+    "k": "board",
+    "kind": "white",
+    "u": [
+     0.72,
+     0.96
+    ],
+    "v": [
+     0.14,
+     0.46
+    ]
+   },
+   {
+    "k": "sign",
+    "u": 0.19,
+    "v": 0.075,
+    "text": "LAB 2",
+    "bg": "#E9C46A",
+    "c": "#1E1824",
+    "size": 28
+   },
+   {
+    "k": "counter",
+    "u": [
+     0.02,
+     0.36
+    ],
+    "top": 0.72,
+    "d": 0.1,
+    "c": "#B9C0C4",
+    "dark": "#8A9298",
+    "topC": "#2A2E34",
+    "edge": "#20242A",
+    "on": [
+     "screen",
+     "papers"
+    ]
+   },
+   {
+    "k": "extra",
+    "u": 0.8,
+    "w": 0.12,
+    "pose": "stand",
+    "top": "#E6EEF0",
+    "p": 0.8
+   }
+  ]
+ },
+ "cinema": {
+  "name": "cinema",
+  "words": [
+   "cinema",
+   "movie",
+   "movies",
+   "film",
+   "films",
+   "theatre",
+   "theater",
+   "popcorn",
+   "ticket",
+   "tickets",
+   "premiere"
+  ],
+  "walls": [
+   [
+    "#2E2438",
+    "#241C2E"
+   ],
+   [
+    "#2A2E3E",
+    "#202432"
+   ]
+  ],
+  "floor": "tiles",
+  "floorC": "#3A1E2A",
+  "lines": "#2A1620",
+  "ceiling": "#120E18",
+  "veil": 0.5,
+  "near": "none",
+  "amb": "class_murmur",
+  "items": [
+   {
+    "k": "spots",
+    "us": [
+     0.12,
+     0.27,
+     0.42
+    ],
+    "w": 0.05,
+    "cone": 0.25
+   },
+   {
+    "k": "board",
+    "kind": "film",
+    "u": [
+     0.04,
+     0.16
+    ],
+    "v": [
+     0.16,
+     0.58
+    ],
+    "sd": 1
+   },
+   {
+    "k": "board",
+    "kind": "film",
+    "u": [
+     0.19,
+     0.31
+    ],
+    "v": [
+     0.16,
+     0.58
+    ],
+    "sd": 2
+   },
+   {
+    "k": "board",
+    "kind": "film",
+    "u": [
+     0.34,
+     0.46
+    ],
+    "v": [
+     0.16,
+     0.58
+    ],
+    "sd": 3,
+    "p": 0.8
+   },
+   {
+    "k": "sign",
+    "u": 0.74,
+    "v": 0.075,
+    "text": "NOW SHOWING",
+    "neon": true,
+    "c": "#FF6A9A",
+    "size": 40
+   },
+   {
+    "k": "board",
+    "kind": "screen",
+    "show": "film",
+    "u": [
+     0.56,
+     0.92
+    ],
+    "v": [
+     0.18,
+     0.42
+    ],
+    "bg": "#14101E"
+   },
+   {
+    "k": "counter",
+    "u": [
+     0.54,
+     0.96
+    ],
+    "top": 0.68,
+    "d": 0.12,
+    "c": "#7A2430",
+    "dark": "#5A1A24",
+    "topC": "#C9B48A",
+    "on": [
+     "register",
+     "register"
+    ]
+   },
+   {
+    "k": "extra",
+    "u": 0.75,
+    "w": 0.04,
+    "pose": "stand",
+    "top": "#A8323E"
+   },
+   {
+    "k": "popcorn",
+    "u": 0.5,
+    "w": 0.04,
+    "p": 0.7
+   },
+   {
+    "k": "rope",
+    "u": [
+     0.06,
+     0.36
+    ],
+    "w": 0.3,
+    "n": 3,
+    "c": "#C9A04A"
+   },
+   {
+    "k": "extra",
+    "u": 0.2,
+    "w": 0.22,
+    "pose": "back",
+    "p": 0.7
+   },
+   {
+    "k": "extra",
+    "u": 0.28,
+    "w": 0.26,
+    "pose": "stand",
+    "prop": "phone",
+    "p": 0.5
+   }
+  ]
+ },
+ "spaceship": {
+  "name": "spaceship",
+  "words": [
+   "spaceship",
+   "spaceships",
+   "space station",
+   "starship",
+   "spacecraft",
+   "cockpit",
+   "mission control",
+   "space shuttle"
+  ],
+  "walls": [
+   [
+    "#2A3448",
+    "#1E2636"
+   ],
+   [
+    "#30303E",
+    "#24242E"
+   ]
+  ],
+  "floor": "tiles",
+  "floorC": "#1A2030",
+  "lines": "#12161E",
+  "veil": 0.35,
+  "night": true,
+  "near": "desk",
+  "nearItems": [
+   "laptop"
+  ],
+  "amb": "room_tone",
+  "items": [
+   {
+    "k": "panels",
+    "us": [
+     0.25,
+     0.75
+    ],
+    "ws": [
+     0.15,
+     0.5
+    ]
+   },
+   {
+    "k": "win",
+    "u": [
+     0.18,
+     0.82
+    ],
+    "v": [
+     0.12,
+     0.62
+    ],
+    "cols": 3
+   },
+   {
+    "k": "sign",
+    "u": 0.5,
+    "v": 0.075,
+    "text": "BRIDGE",
+    "bg": "#1E2428",
+    "c": "#8AE0FF",
+    "size": 34
+   },
+   {
+    "k": "sideBoard",
+    "side": "L",
+    "w": [
+     0.1,
+     0.34
+    ],
+    "v": [
+     0.25,
+     0.55
+    ],
+    "kind": "screen"
+   },
+   {
+    "k": "sideBoard",
+    "side": "R",
+    "w": [
+     0.1,
+     0.34
+    ],
+    "v": [
+     0.25,
+     0.55
+    ],
+    "kind": "screen"
+   },
+   {
+    "k": "door",
+    "u": 0.92,
+    "wd": 0.1,
+    "kind": "glass",
+    "p": 0.7
+   },
+   {
+    "k": "extra",
+    "u": 0.08,
+    "w": 0.2,
+    "pose": "stand",
+    "top": "#3E5A8A",
+    "p": 0.7
+   }
+  ]
+ },
+ "generic": {
+  "name": "room",
+  "words": [],
+  "walls": [
+   [
+    "#443A4B",
+    "#362E3E"
+   ],
+   [
+    "#3E4650",
+    "#323941"
+   ],
+   [
+    "#4A4440",
+    "#3C3632"
+   ]
+  ],
+  "floor": "boards",
+  "floorC": "#2E2228",
+  "lines": "#22181D",
+  "veil": 0.4,
+  "near": "none",
+  "amb": "room_tone",
+  "items": [
+   {
+    "k": "pendants",
+    "us": [
+     0.3,
+     0.7
+    ],
+    "w": 0.25,
+    "v": 0.22
+   },
+   {
+    "k": "win",
+    "u": [
+     0.06,
+     0.3
+    ],
+    "v": [
+     0.14,
+     0.6
+    ],
+    "cols": 2,
+    "curtains": true
+   },
+   {
+    "k": "sign",
+    "u": 0.5,
+    "v": 0.075,
+    "text": "",
+    "bg": "#1E2428",
+    "size": 38
+   },
+   {
+    "k": "door",
+    "u": 0.84,
+    "wd": 0.12,
+    "kind": "wood"
+   },
+   {
+    "k": "frames",
+    "u": [
+     0.4,
+     0.66
+    ],
+    "v": 0.36,
+    "n": 2,
+    "p": 0.7
+   },
+   {
+    "k": "seats",
+    "u": [
+     0.36,
+     0.7
+    ],
+    "w": 0.03,
+    "n": 4,
+    "c": "#5A4A6A",
+    "p": 0.5
+   },
+   {
+    "k": "plant",
+    "u": 0.04,
+    "w": 0.55,
+    "size": 0.9
+   }
+  ]
+ }
+}

@@ -1,0 +1,2 @@
+// word timings of the voiceover: [start, end, word] (made by wordsjs.py)
+export const WORDS = [[0.16,0.72,"Honey"],[0.72,0.96,"never"],[0.96,1.84,"spoils."],[1.84,2.8,"Archaeologists"],[2.8,3.52,"found"],[3.52,4.24,"3,000-year-old"],[4.24,4.56,"honey"],[4.56,4.72,"in"],[4.72,5.28,"Egyptian"],[5.28,6.32,"tombs."],[6.32,6.56,"And"],[6.56,6.72,"it"],[6.72,6.88,"was"],[6.88,7.04,"still"],[7.04,7.72,"edible."]];

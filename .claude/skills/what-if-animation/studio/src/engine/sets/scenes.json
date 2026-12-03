@@ -1,0 +1,2717 @@
+{
+  "_about": "Outdoor scene recipes for the ledger set \"scene\" (opts.kind). Each: words that mean it in a script (draft.py), time (day | dusk | night; dusk is the house look), ambience clip, clouds, layers on the horizon far to near (hills | mountains | treeline | skyline | roofs; c colour, h height, seed, pine, snow), ground bands back to front (grass | dirt | sand | road | lot | pave | field | water; d0..d1 in depth, c colour; road cross = a crosswalk at u), and items at u across (0..1, the frame is about 0.12..0.88) and d in depth (0 the horizon, 1 the frame bottom; the cast stands at 0.55, deeper items are drawn in front of them but never over them). \"p\" = kept with that chance per seed, \"alt\" = one of these, a list for c = one colour per seed, text \"\" = the episode's sign (opts.sign). Items: tree pine bush flowers rock log bench lamp car (v = drives) house shop (text, awning) fence (u: [from, to]) swing slide hoop goal parasol towel sandcastle ball lifeguard boat barn silo hay tractor cone hydrant bin mailbox trafficlight busstop sign tent campfire extra (pose stand | walk | run | sit | talk, prop). Add a new outdoor place by adding a recipe here.",
+  "park": {
+    "name": "park",
+    "words": [
+      "park",
+      "parks",
+      "picnic",
+      "garden",
+      "gardens",
+      "meadow",
+      "pond",
+      "jogging",
+      "dog walk"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 4,
+    "layers": [
+      {
+        "k": "hills",
+        "c": "#4A6A50",
+        "h": 90,
+        "seed": 3
+      },
+      {
+        "k": "treeline",
+        "c": "#3A5A44",
+        "h": 120,
+        "seed": 5
+      }
+    ],
+    "ground": [
+      {
+        "k": "grass",
+        "d0": 0,
+        "d1": 0.38,
+        "c": "#4E7A44"
+      },
+      {
+        "k": "dirt",
+        "d0": 0.38,
+        "d1": 0.48,
+        "c": "#9A8466"
+      },
+      {
+        "k": "grass",
+        "d0": 0.48,
+        "d1": 1,
+        "c": "#4E7A44"
+      }
+    ],
+    "items": [
+      {
+        "k": "tree",
+        "u": 0.36,
+        "d": 0.05,
+        "c": [
+          "#4E7350",
+          "#5A7A48"
+        ]
+      },
+      {
+        "alt": [
+          {
+            "k": "tree",
+            "u": 0.82,
+            "d": 0.12,
+            "blossom": "#F2B8C6"
+          },
+          {
+            "k": "pine",
+            "u": 0.82,
+            "d": 0.12
+          }
+        ]
+      },
+      {
+        "k": "tree",
+        "u": 0.1,
+        "d": 0.2,
+        "c": [
+          "#4E7350",
+          "#5E7A3E",
+          "#46684A"
+        ]
+      },
+      {
+        "k": "flowers",
+        "u": 0.68,
+        "d": 0.28,
+        "p": 0.6
+      },
+      {
+        "k": "extra",
+        "u": 0.22,
+        "d": 0.26,
+        "pose": "run",
+        "p": 0.5
+      },
+      {
+        "k": "sign",
+        "u": 0.74,
+        "d": 0.3,
+        "text": ""
+      },
+      {
+        "k": "bench",
+        "u": 0.45,
+        "d": 0.33
+      },
+      {
+        "k": "bush",
+        "u": 0.2,
+        "d": 0.35,
+        "flowers": "#F2C94C",
+        "p": 0.7
+      },
+      {
+        "k": "lamp",
+        "u": 0.6,
+        "d": 0.37
+      },
+      {
+        "k": "bin",
+        "u": 0.55,
+        "d": 0.38,
+        "p": 0.5
+      },
+      {
+        "k": "extra",
+        "u": 0.5,
+        "d": 0.43,
+        "pose": "walk",
+        "p": 0.7
+      },
+      {
+        "k": "extra",
+        "u": 0.3,
+        "d": 0.44,
+        "pose": "walk",
+        "dir": -1,
+        "p": 0.4,
+        "prop": "phone"
+      },
+      {
+        "k": "tree",
+        "u": 0.03,
+        "d": 0.86
+      },
+      {
+        "k": "bush",
+        "u": 0.97,
+        "d": 0.8,
+        "p": 0.7
+      }
+    ]
+  },
+  "street": {
+    "name": "street",
+    "words": [
+      "street",
+      "streets",
+      "road",
+      "sidewalk",
+      "pavement",
+      "crosswalk",
+      "zebra crossing",
+      "traffic",
+      "bus stop",
+      "neighbourhood",
+      "neighborhood"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 3,
+    "layers": [
+      {
+        "k": "skyline",
+        "c": "#3A2A55",
+        "h": 280,
+        "seed": 3
+      },
+      {
+        "k": "skyline",
+        "c": "#2E2348",
+        "h": 200,
+        "seed": 7
+      }
+    ],
+    "ground": [
+      {
+        "k": "pave",
+        "d0": 0,
+        "d1": 0.3,
+        "c": "#6A6070"
+      },
+      {
+        "k": "road",
+        "d0": 0.3,
+        "d1": 0.5,
+        "c": "#3A3640",
+        "cross": 0.55
+      },
+      {
+        "k": "pave",
+        "d0": 0.5,
+        "d1": 1,
+        "c": "#6E6474"
+      }
+    ],
+    "items": [
+      {
+        "alt": [
+          {
+            "k": "shop",
+            "u": 0.28,
+            "d": 0.27,
+            "text": "BAKERY"
+          },
+          {
+            "k": "shop",
+            "u": 0.28,
+            "d": 0.27,
+            "text": "BOOKS",
+            "awning": "#3E5A8A"
+          },
+          {
+            "k": "shop",
+            "u": 0.28,
+            "d": 0.27,
+            "text": "PIZZA",
+            "awning": "#4A9A7A"
+          }
+        ],
+        "c": [
+          "#8A6A5A",
+          "#6A5A7A",
+          "#7A6A50"
+        ],
+        "d": 0.27,
+        "s": 1.6
+      },
+      {
+        "k": "house",
+        "u": 0.6,
+        "d": 0.27,
+        "c": [
+          "#B07A5A",
+          "#8A7A9A",
+          "#A88A5A"
+        ],
+        "s": 1.6
+      },
+      {
+        "alt": [
+          {
+            "k": "shop",
+            "u": 0.9,
+            "d": 0.27,
+            "text": "MARKET"
+          },
+          {
+            "k": "shop",
+            "u": 0.9,
+            "d": 0.27,
+            "text": "CAFE",
+            "awning": "#E9C46A"
+          }
+        ],
+        "c": [
+          "#6A5A7A",
+          "#8A6A5A"
+        ],
+        "d": 0.27,
+        "s": 1.6
+      },
+      {
+        "k": "car",
+        "u": 0.2,
+        "d": 0.36,
+        "v": 2.6
+      },
+      {
+        "k": "car",
+        "u": 0.75,
+        "d": 0.45,
+        "v": 3.2,
+        "dir": -1,
+        "p": 0.8
+      },
+      {
+        "k": "tree",
+        "u": 0.05,
+        "d": 0.52,
+        "p": 0.6
+      },
+      {
+        "k": "lamp",
+        "u": 0.15,
+        "d": 0.52
+      },
+      {
+        "k": "bin",
+        "u": 0.4,
+        "d": 0.52,
+        "p": 0.6
+      },
+      {
+        "k": "hydrant",
+        "u": 0.58,
+        "d": 0.52,
+        "p": 0.7
+      },
+      {
+        "k": "busstop",
+        "u": 0.7,
+        "d": 0.52,
+        "p": 0.5
+      },
+      {
+        "k": "lamp",
+        "u": 0.85,
+        "d": 0.52
+      },
+      {
+        "k": "trafficlight",
+        "u": 0.95,
+        "d": 0.52
+      },
+      {
+        "k": "extra",
+        "u": 0.45,
+        "d": 0.53,
+        "pose": "walk",
+        "p": 0.7
+      },
+      {
+        "k": "extra",
+        "u": 0.62,
+        "d": 0.53,
+        "pose": "walk",
+        "dir": -1,
+        "p": 0.4
+      },
+      {
+        "k": "cone",
+        "u": 0.96,
+        "d": 0.8,
+        "p": 0.5
+      },
+      {
+        "k": "mailbox",
+        "u": 0.03,
+        "d": 0.82,
+        "p": 0.6
+      }
+    ]
+  },
+  "schoolyard": {
+    "name": "schoolyard",
+    "words": [
+      "playground",
+      "schoolyard",
+      "school yard",
+      "recess",
+      "break time",
+      "basketball",
+      "soccer",
+      "football",
+      "sports day",
+      "playing field"
+    ],
+    "time": "dusk",
+    "amb": "class_murmur",
+    "clouds": 4,
+    "layers": [
+      {
+        "k": "roofs",
+        "c": "#5A4A6A",
+        "h": 110,
+        "seed": 4
+      },
+      {
+        "k": "treeline",
+        "c": "#3E5A48",
+        "h": 90,
+        "seed": 9
+      }
+    ],
+    "ground": [
+      {
+        "k": "grass",
+        "d0": 0,
+        "d1": 0.24,
+        "c": "#4E7A44",
+        "stripes": true
+      },
+      {
+        "k": "pave",
+        "d0": 0.24,
+        "d1": 1,
+        "c": "#6A6070"
+      }
+    ],
+    "items": [
+      {
+        "k": "shop",
+        "u": 0.5,
+        "d": 0.1,
+        "text": "SCHOOL",
+        "c": [
+          "#A86A50",
+          "#8A6A5A"
+        ],
+        "awning": "#3E5A8A",
+        "s": 3
+      },
+      {
+        "k": "goal",
+        "u": 0.8,
+        "d": 0.12
+      },
+      {
+        "k": "fence",
+        "u": [
+          0,
+          1
+        ],
+        "d": 0.22,
+        "c": "#9A9AA4"
+      },
+      {
+        "k": "tree",
+        "u": 0.96,
+        "d": 0.22
+      },
+      {
+        "k": "extra",
+        "u": 0.6,
+        "d": 0.26,
+        "pose": "run",
+        "dir": -1,
+        "p": 0.7
+      },
+      {
+        "alt": [
+          {
+            "k": "swing",
+            "u": 0.66,
+            "d": 0.3
+          },
+          {
+            "k": "slide",
+            "u": 0.66,
+            "d": 0.3
+          }
+        ],
+        "p": 0.7
+      },
+      {
+        "k": "extra",
+        "u": 0.4,
+        "d": 0.3,
+        "pose": "run",
+        "p": 0.8
+      },
+      {
+        "k": "hoop",
+        "u": 0.15,
+        "d": 0.35
+      },
+      {
+        "k": "ball",
+        "u": 0.32,
+        "d": 0.46,
+        "c": "#E2703A",
+        "p": 0.7
+      },
+      {
+        "k": "bin",
+        "u": 0.03,
+        "d": 0.8,
+        "p": 0.6
+      },
+      {
+        "k": "bench",
+        "u": 0.97,
+        "d": 0.84,
+        "p": 0.5
+      }
+    ]
+  },
+  "underwater": {
+    "name": "underwater",
+    "words": [
+      "underwater",
+      "under the sea",
+      "ocean floor",
+      "seabed",
+      "scuba",
+      "diving",
+      "diver",
+      "coral",
+      "reef",
+      "submarine",
+      "shark",
+      "sharks",
+      "fish",
+      "mermaid",
+      "shipwreck",
+      "treasure"
+    ],
+    "sky": "underwater",
+    "amb": "room_tone",
+    "clouds": 0,
+    "layers": [
+      {
+        "k": "hills",
+        "c": "#1E5A6A",
+        "h": 120,
+        "seed": 4
+      },
+      {
+        "k": "hills",
+        "c": "#2A6A70",
+        "h": 60,
+        "seed": 8
+      }
+    ],
+    "ground": [
+      {
+        "k": "sand",
+        "d0": 0,
+        "d1": 1,
+        "c": "#C8B080"
+      }
+    ],
+    "items": [
+      {
+        "k": "coral",
+        "u": 0.3,
+        "d": 0.1,
+        "s": 2
+      },
+      {
+        "k": "seaweed",
+        "u": 0.55,
+        "d": 0.1,
+        "s": 2
+      },
+      {
+        "k": "rock",
+        "u": 0.8,
+        "d": 0.14,
+        "c": "#4A6A70",
+        "s": 2
+      },
+      {
+        "k": "fish",
+        "u": 0.2,
+        "d": 0.2,
+        "h": 900,
+        "n": 6,
+        "v": 1.2,
+        "s": 2
+      },
+      {
+        "k": "seaweed",
+        "u": 0.1,
+        "d": 0.26,
+        "s": 1.6
+      },
+      {
+        "k": "coral",
+        "u": 0.68,
+        "d": 0.28,
+        "s": 1.5,
+        "c": "#F2A65A"
+      },
+      {
+        "k": "fish",
+        "u": 0.7,
+        "d": 0.34,
+        "h": 500,
+        "dir": -1,
+        "v": 1.8,
+        "s": 1.6,
+        "n": 2
+      },
+      {
+        "k": "coral",
+        "u": 0.18,
+        "d": 0.4,
+        "s": 1.3,
+        "c": "#B07AD0"
+      },
+      {
+        "k": "chest",
+        "u": 0.78,
+        "d": 0.42,
+        "p": 0.6
+      },
+      {
+        "k": "seaweed",
+        "u": 0.9,
+        "d": 0.38,
+        "s": 1.4
+      },
+      {
+        "k": "shell",
+        "u": 0.42,
+        "d": 0.48
+      },
+      {
+        "k": "rock",
+        "u": 0.58,
+        "d": 0.45,
+        "c": "#4A6A70",
+        "p": 0.5
+      },
+      {
+        "k": "seaweed",
+        "u": 0.02,
+        "d": 0.84,
+        "s": 1.3
+      },
+      {
+        "k": "coral",
+        "u": 0.98,
+        "d": 0.86,
+        "s": 1.2
+      }
+    ]
+  },
+  "beach": {
+    "name": "beach",
+    "words": [
+      "beach",
+      "beaches",
+      "seaside",
+      "ocean",
+      "sea",
+      "shore",
+      "coast",
+      "waves",
+      "surf",
+      "surfing",
+      "sunbathing",
+      "sandcastle"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 3,
+    "layers": [
+      {
+        "k": "hills",
+        "c": "#5A5068",
+        "h": 60,
+        "seed": 2
+      }
+    ],
+    "ground": [
+      {
+        "k": "water",
+        "d0": 0,
+        "d1": 0.3,
+        "c": "#3A6A8A"
+      },
+      {
+        "k": "sand",
+        "d0": 0.3,
+        "d1": 1,
+        "c": "#D8B878"
+      }
+    ],
+    "items": [
+      {
+        "k": "boat",
+        "u": 0.7,
+        "d": 0.08,
+        "p": 0.7
+      },
+      {
+        "k": "lifeguard",
+        "u": 0.06,
+        "d": 0.3,
+        "p": 0.6
+      },
+      {
+        "k": "extra",
+        "u": 0.9,
+        "d": 0.32,
+        "pose": "stand",
+        "p": 0.5
+      },
+      {
+        "k": "parasol",
+        "u": 0.84,
+        "d": 0.34,
+        "p": 0.8
+      },
+      {
+        "k": "extra",
+        "u": 0.52,
+        "d": 0.35,
+        "pose": "walk",
+        "p": 0.6
+      },
+      {
+        "k": "parasol",
+        "u": 0.2,
+        "d": 0.38
+      },
+      {
+        "k": "towel",
+        "u": 0.8,
+        "d": 0.4,
+        "p": 0.7
+      },
+      {
+        "k": "ball",
+        "u": 0.44,
+        "d": 0.42,
+        "c": "#E9C46A",
+        "p": 0.6
+      },
+      {
+        "k": "towel",
+        "u": 0.3,
+        "d": 0.44
+      },
+      {
+        "k": "sandcastle",
+        "u": 0.63,
+        "d": 0.47,
+        "p": 0.7
+      },
+      {
+        "k": "parasol",
+        "u": 0.98,
+        "d": 0.82,
+        "p": 0.5
+      },
+      {
+        "k": "rock",
+        "u": 0.02,
+        "d": 0.88,
+        "c": "#7A6A60",
+        "p": 0.5
+      }
+    ]
+  },
+  "forest": {
+    "name": "forest",
+    "words": [
+      "forest",
+      "forests",
+      "woods",
+      "camping",
+      "campfire",
+      "campsite",
+      "hike",
+      "hiking",
+      "trail",
+      "wilderness",
+      "tent"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 3,
+    "layers": [
+      {
+        "k": "mountains",
+        "c": "#4A5468",
+        "h": 280,
+        "seed": 6,
+        "snow": true
+      },
+      {
+        "k": "treeline",
+        "c": "#2E4A3E",
+        "h": 150,
+        "seed": 8,
+        "pine": true
+      }
+    ],
+    "ground": [
+      {
+        "k": "grass",
+        "d0": 0,
+        "d1": 0.42,
+        "c": "#3E5A3A"
+      },
+      {
+        "k": "dirt",
+        "d0": 0.42,
+        "d1": 0.62,
+        "c": "#7A6248"
+      },
+      {
+        "k": "grass",
+        "d0": 0.62,
+        "d1": 1,
+        "c": "#3E5A3A"
+      }
+    ],
+    "items": [
+      {
+        "k": "tree",
+        "u": 0.6,
+        "d": 0.05,
+        "p": 0.7,
+        "c": "#46684A"
+      },
+      {
+        "k": "pine",
+        "u": 0.3,
+        "d": 0.1
+      },
+      {
+        "k": "pine",
+        "u": 0.82,
+        "d": 0.18
+      },
+      {
+        "k": "pine",
+        "u": 0.08,
+        "d": 0.25
+      },
+      {
+        "k": "flowers",
+        "u": 0.15,
+        "d": 0.3,
+        "c": "#F2F0E6",
+        "p": 0.5
+      },
+      {
+        "k": "pine",
+        "u": 0.95,
+        "d": 0.34
+      },
+      {
+        "k": "tent",
+        "u": 0.7,
+        "d": 0.38,
+        "p": 0.6
+      },
+      {
+        "k": "rock",
+        "u": 0.22,
+        "d": 0.4
+      },
+      {
+        "k": "bush",
+        "u": 0.88,
+        "d": 0.44
+      },
+      {
+        "k": "log",
+        "u": 0.56,
+        "d": 0.47,
+        "p": 0.5
+      },
+      {
+        "k": "campfire",
+        "u": 0.38,
+        "d": 0.48,
+        "p": 0.5
+      },
+      {
+        "k": "pine",
+        "u": 0.01,
+        "d": 0.9
+      },
+      {
+        "k": "bush",
+        "u": 0.97,
+        "d": 0.85
+      }
+    ]
+  },
+  "farm": {
+    "name": "farm",
+    "words": [
+      "farm",
+      "farms",
+      "farmer",
+      "barn",
+      "tractor",
+      "cows",
+      "crops",
+      "harvest",
+      "countryside",
+      "village",
+      "field",
+      "fields"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 4,
+    "layers": [
+      {
+        "k": "hills",
+        "c": "#5A7A4A",
+        "h": 110,
+        "seed": 4
+      },
+      {
+        "k": "treeline",
+        "c": "#3E5A3A",
+        "h": 70,
+        "seed": 2
+      }
+    ],
+    "ground": [
+      {
+        "k": "field",
+        "d0": 0,
+        "d1": 0.36,
+        "c": "#9A8A3E"
+      },
+      {
+        "k": "grass",
+        "d0": 0.36,
+        "d1": 1,
+        "c": "#5A7A40"
+      }
+    ],
+    "items": [
+      {
+        "k": "silo",
+        "u": 0.46,
+        "d": 0.07,
+        "s": 1.8
+      },
+      {
+        "k": "barn",
+        "u": 0.3,
+        "d": 0.1,
+        "s": 1.8
+      },
+      {
+        "k": "tree",
+        "u": 0.8,
+        "d": 0.15
+      },
+      {
+        "k": "hay",
+        "u": 0.62,
+        "d": 0.3
+      },
+      {
+        "k": "sign",
+        "u": 0.9,
+        "d": 0.3,
+        "text": ""
+      },
+      {
+        "k": "tractor",
+        "u": 0.22,
+        "d": 0.34,
+        "p": 0.7,
+        "c": [
+          "#4A9A4A",
+          "#C9443E"
+        ]
+      },
+      {
+        "k": "hay",
+        "u": 0.7,
+        "d": 0.36,
+        "p": 0.6
+      },
+      {
+        "k": "fence",
+        "u": [
+          0,
+          1
+        ],
+        "d": 0.4,
+        "c": "#C8B89A"
+      },
+      {
+        "k": "hay",
+        "u": 0.97,
+        "d": 0.8,
+        "p": 0.5
+      },
+      {
+        "k": "flowers",
+        "u": 0.03,
+        "d": 0.84,
+        "p": 0.6
+      }
+    ]
+  },
+  "parking": {
+    "name": "parking lot",
+    "words": [
+      "parking lot",
+      "car park",
+      "parking",
+      "parked",
+      "supermarket car park",
+      "drive-thru",
+      "drive through"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 3,
+    "layers": [
+      {
+        "k": "skyline",
+        "c": "#3A2A55",
+        "h": 220,
+        "seed": 5
+      }
+    ],
+    "ground": [
+      {
+        "k": "lot",
+        "d0": 0,
+        "d1": 1,
+        "c": "#4A4652",
+        "rows": [
+          0.26
+        ]
+      }
+    ],
+    "items": [
+      {
+        "alt": [
+          {
+            "k": "shop",
+            "u": 0.5,
+            "d": 0.14,
+            "text": "MALL"
+          },
+          {
+            "k": "shop",
+            "u": 0.5,
+            "d": 0.14,
+            "text": "MARKET"
+          },
+          {
+            "k": "shop",
+            "u": 0.5,
+            "d": 0.14,
+            "text": "STORE"
+          }
+        ],
+        "c": [
+          "#7A6A8A",
+          "#6A7A8A"
+        ],
+        "s": 2.2
+      },
+      {
+        "k": "car",
+        "u": 0.1,
+        "d": 0.3
+      },
+      {
+        "k": "car",
+        "u": 0.3,
+        "d": 0.3,
+        "p": 0.8
+      },
+      {
+        "k": "car",
+        "u": 0.72,
+        "d": 0.3,
+        "dir": -1,
+        "p": 0.8
+      },
+      {
+        "k": "car",
+        "u": 0.92,
+        "d": 0.3,
+        "dir": -1
+      },
+      {
+        "k": "extra",
+        "u": 0.5,
+        "d": 0.42,
+        "pose": "walk",
+        "p": 0.7,
+        "prop": "phone"
+      },
+      {
+        "k": "lamp",
+        "u": 0.2,
+        "d": 0.48
+      },
+      {
+        "k": "bin",
+        "u": 0.42,
+        "d": 0.48,
+        "p": 0.5
+      },
+      {
+        "k": "lamp",
+        "u": 0.8,
+        "d": 0.48,
+        "dir": -1
+      },
+      {
+        "k": "cone",
+        "u": 0.6,
+        "d": 0.48,
+        "p": 0.6
+      },
+      {
+        "k": "cone",
+        "u": 0.65,
+        "d": 0.48,
+        "p": 0.5
+      },
+      {
+        "k": "car",
+        "u": 0.0,
+        "d": 0.86
+      }
+    ]
+  },
+  "airfield": {
+    "name": "airfield",
+    "words": [
+      "airport",
+      "airfield",
+      "runway",
+      "private jet",
+      "jet",
+      "jets",
+      "plane",
+      "planes",
+      "airplane",
+      "flight",
+      "flights",
+      "pilot",
+      "hangar",
+      "fly to"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 4,
+    "layers": [
+      {
+        "k": "hills",
+        "c": "#4A5A60",
+        "h": 70,
+        "seed": 3
+      },
+      {
+        "k": "treeline",
+        "c": "#3A5048",
+        "h": 60,
+        "seed": 6
+      }
+    ],
+    "ground": [
+      {
+        "k": "grass",
+        "d0": 0,
+        "d1": 0.14,
+        "c": "#4E6A44"
+      },
+      {
+        "k": "lot",
+        "d0": 0.14,
+        "d1": 0.62,
+        "c": "#4A4652",
+        "rows": []
+      },
+      {
+        "k": "grass",
+        "d0": 0.62,
+        "d1": 1,
+        "c": "#4E6A44"
+      }
+    ],
+    "items": [
+      {
+        "k": "hangar",
+        "u": 0.28,
+        "d": 0.08,
+        "s": 1.6
+      },
+      {
+        "k": "controltower",
+        "u": 0.78,
+        "d": 0.1,
+        "s": 1.2
+      },
+      {
+        "k": "jet",
+        "u": 0.55,
+        "d": 0.3,
+        "dir": -1
+      },
+      {
+        "k": "cone",
+        "u": 0.3,
+        "d": 0.44,
+        "p": 0.7
+      },
+      {
+        "k": "cone",
+        "u": 0.72,
+        "d": 0.46,
+        "p": 0.6
+      },
+      {
+        "k": "extra",
+        "u": 0.66,
+        "d": 0.4,
+        "pose": "stand",
+        "top": "#2E3A5A",
+        "p": 0.6
+      },
+      {
+        "k": "lamp",
+        "u": 0.04,
+        "d": 0.84,
+        "p": 0.5
+      }
+    ]
+  },
+  "estate": {
+    "name": "mansion",
+    "words": [
+      "mansion",
+      "mansions",
+      "estate",
+      "villa",
+      "palace",
+      "dream house",
+      "big house",
+      "rich neighbourhood",
+      "rich neighborhood"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 3,
+    "layers": [
+      {
+        "k": "hills",
+        "c": "#4A6A50",
+        "h": 90,
+        "seed": 4
+      },
+      {
+        "k": "treeline",
+        "c": "#3A5A44",
+        "h": 110,
+        "seed": 7
+      }
+    ],
+    "ground": [
+      {
+        "k": "grass",
+        "d0": 0,
+        "d1": 0.3,
+        "c": "#4E7A44",
+        "stripes": true
+      },
+      {
+        "k": "pave",
+        "d0": 0.3,
+        "d1": 0.62,
+        "c": "#B8AC98"
+      },
+      {
+        "k": "grass",
+        "d0": 0.62,
+        "d1": 1,
+        "c": "#4E7A44",
+        "stripes": true
+      }
+    ],
+    "items": [
+      {
+        "k": "mansion",
+        "u": 0.5,
+        "d": 0.12,
+        "s": 1.5
+      },
+      {
+        "k": "pine",
+        "u": 0.12,
+        "d": 0.16
+      },
+      {
+        "k": "pine",
+        "u": 0.88,
+        "d": 0.16
+      },
+      {
+        "k": "fountain",
+        "u": 0.5,
+        "d": 0.3
+      },
+      {
+        "k": "bush",
+        "u": 0.26,
+        "d": 0.32,
+        "flowers": "#F2C94C"
+      },
+      {
+        "k": "bush",
+        "u": 0.74,
+        "d": 0.32,
+        "flowers": "#E26A6A"
+      },
+      {
+        "k": "sportscar",
+        "u": 0.74,
+        "d": 0.4,
+        "p": 0.5,
+        "c": [
+          "#E2443E",
+          "#F2B92E",
+          "#2E2A36"
+        ]
+      },
+      {
+        "k": "lamp",
+        "u": 0.36,
+        "d": 0.42
+      },
+      {
+        "k": "lamp",
+        "u": 0.64,
+        "d": 0.42,
+        "dir": -1
+      },
+      {
+        "k": "bush",
+        "u": 0.02,
+        "d": 0.84
+      },
+      {
+        "k": "bush",
+        "u": 0.98,
+        "d": 0.86
+      }
+    ]
+  },
+  "marina": {
+    "name": "marina",
+    "words": [
+      "yacht",
+      "yachts",
+      "marina",
+      "harbor",
+      "harbour",
+      "boat trip",
+      "cruise",
+      "sail",
+      "sailing"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 3,
+    "layers": [
+      {
+        "k": "hills",
+        "c": "#5A5068",
+        "h": 80,
+        "seed": 5
+      },
+      {
+        "k": "skyline",
+        "c": "#4A3A60",
+        "h": 140,
+        "seed": 9
+      }
+    ],
+    "ground": [
+      {
+        "k": "water",
+        "d0": 0,
+        "d1": 0.42,
+        "c": "#3A6A8A"
+      },
+      {
+        "k": "pave",
+        "d0": 0.42,
+        "d1": 1,
+        "c": "#8A7A6A"
+      }
+    ],
+    "items": [
+      {
+        "k": "boat",
+        "u": 0.15,
+        "d": 0.08,
+        "p": 0.7
+      },
+      {
+        "k": "yacht",
+        "u": 0.55,
+        "d": 0.24
+      },
+      {
+        "k": "boat",
+        "u": 0.9,
+        "d": 0.16,
+        "p": 0.6
+      },
+      {
+        "k": "lamp",
+        "u": 0.2,
+        "d": 0.46
+      },
+      {
+        "k": "bench",
+        "u": 0.8,
+        "d": 0.46,
+        "p": 0.6
+      },
+      {
+        "k": "extra",
+        "u": 0.4,
+        "d": 0.48,
+        "pose": "walk",
+        "p": 0.5
+      },
+      {
+        "k": "bin",
+        "u": 0.03,
+        "d": 0.84,
+        "p": 0.5
+      }
+    ]
+  },
+  "mountains": {
+    "name": "mountains",
+    "words": [
+      "mountain",
+      "mountains",
+      "summit",
+      "peak",
+      "climb",
+      "climbing",
+      "climber",
+      "cliff",
+      "everest",
+      "alps",
+      "valley"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 3,
+    "layers": [
+      {
+        "k": "mountains",
+        "c": "#5A6080",
+        "h": 420,
+        "seed": 2,
+        "snow": true
+      },
+      {
+        "k": "mountains",
+        "c": "#3E4660",
+        "h": 240,
+        "seed": 9,
+        "snow": true
+      },
+      {
+        "k": "treeline",
+        "c": "#2E4A3E",
+        "h": 90,
+        "seed": 4,
+        "pine": true
+      }
+    ],
+    "ground": [
+      {
+        "k": "grass",
+        "d0": 0,
+        "d1": 0.4,
+        "c": "#4A6A44"
+      },
+      {
+        "k": "rock",
+        "d0": 0.4,
+        "d1": 1,
+        "c": "#6A6472"
+      }
+    ],
+    "items": [
+      {
+        "k": "pine",
+        "u": 0.25,
+        "d": 0.12,
+        "snow": true
+      },
+      {
+        "k": "pine",
+        "u": 0.78,
+        "d": 0.2
+      },
+      {
+        "k": "cabin",
+        "u": 0.66,
+        "d": 0.24,
+        "p": 0.5
+      },
+      {
+        "k": "rock",
+        "u": 0.12,
+        "d": 0.4,
+        "c": "#7A7480"
+      },
+      {
+        "k": "flag",
+        "u": 0.85,
+        "d": 0.42,
+        "p": 0.6
+      },
+      {
+        "k": "rock",
+        "u": 0.42,
+        "d": 0.46,
+        "p": 0.6,
+        "c": "#7A7480"
+      },
+      {
+        "k": "extra",
+        "u": 0.55,
+        "d": 0.35,
+        "pose": "walk",
+        "p": 0.4
+      },
+      {
+        "k": "rock",
+        "u": 0.02,
+        "d": 0.88,
+        "c": "#5A5462"
+      },
+      {
+        "k": "pine",
+        "u": 0.98,
+        "d": 0.9
+      }
+    ]
+  },
+  "snow": {
+    "name": "snow",
+    "words": [
+      "snow",
+      "snowy",
+      "snowing",
+      "snowman",
+      "snowball",
+      "snowballs",
+      "winter",
+      "ski",
+      "skiing",
+      "sledding",
+      "sled",
+      "blizzard",
+      "arctic",
+      "north pole",
+      "frozen",
+      "igloo"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 3,
+    "weather": "snow",
+    "layers": [
+      {
+        "k": "mountains",
+        "c": "#8A90B0",
+        "h": 300,
+        "seed": 5,
+        "snow": true
+      },
+      {
+        "k": "treeline",
+        "c": "#3A5048",
+        "h": 110,
+        "seed": 6,
+        "pine": true
+      }
+    ],
+    "ground": [
+      {
+        "k": "snow",
+        "d0": 0,
+        "d1": 1,
+        "c": "#DCE4F2"
+      }
+    ],
+    "items": [
+      {
+        "k": "pine",
+        "u": 0.2,
+        "d": 0.1,
+        "snow": true
+      },
+      {
+        "k": "cabin",
+        "u": 0.7,
+        "d": 0.16,
+        "snow": true
+      },
+      {
+        "k": "pine",
+        "u": 0.9,
+        "d": 0.22,
+        "snow": true
+      },
+      {
+        "k": "pine",
+        "u": 0.08,
+        "d": 0.3,
+        "snow": true
+      },
+      {
+        "k": "snowman",
+        "u": 0.32,
+        "d": 0.42
+      },
+      {
+        "k": "sled",
+        "u": 0.62,
+        "d": 0.46,
+        "p": 0.7
+      },
+      {
+        "k": "extra",
+        "u": 0.48,
+        "d": 0.3,
+        "pose": "walk",
+        "p": 0.5,
+        "top": "#C9443E"
+      },
+      {
+        "k": "pine",
+        "u": 0.02,
+        "d": 0.88,
+        "snow": true
+      },
+      {
+        "k": "snowman",
+        "u": 0.97,
+        "d": 0.8,
+        "p": 0.4
+      }
+    ]
+  },
+  "desert": {
+    "name": "desert",
+    "words": [
+      "desert",
+      "deserts",
+      "sahara",
+      "cactus",
+      "cacti",
+      "dunes",
+      "sand dunes",
+      "camel",
+      "oasis",
+      "wasteland",
+      "drought"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 1,
+    "layers": [
+      {
+        "k": "mountains",
+        "c": "#9A6A5A",
+        "h": 160,
+        "seed": 3
+      },
+      {
+        "k": "dunes",
+        "c": "#C88A58",
+        "h": 120,
+        "seed": 5
+      },
+      {
+        "k": "dunes",
+        "c": "#D89A62",
+        "h": 70,
+        "seed": 8
+      }
+    ],
+    "ground": [
+      {
+        "k": "sand",
+        "d0": 0,
+        "d1": 1,
+        "c": "#DCA868"
+      }
+    ],
+    "items": [
+      {
+        "k": "cactus",
+        "u": 0.3,
+        "d": 0.1
+      },
+      {
+        "alt": [
+          {
+            "k": "palm",
+            "u": 0.75,
+            "d": 0.14
+          },
+          {
+            "k": "cactus",
+            "u": 0.75,
+            "d": 0.14
+          }
+        ]
+      },
+      {
+        "k": "rock",
+        "u": 0.62,
+        "d": 0.3,
+        "c": "#A87A5A"
+      },
+      {
+        "k": "cactus",
+        "u": 0.15,
+        "d": 0.36
+      },
+      {
+        "k": "sign",
+        "u": 0.85,
+        "d": 0.36,
+        "text": "",
+        "c": "#7A5A40"
+      },
+      {
+        "k": "tumbleweed",
+        "u": 0.4,
+        "d": 0.44,
+        "v": 1.6
+      },
+      {
+        "k": "cactus",
+        "u": 0.97,
+        "d": 0.84,
+        "p": 0.6
+      },
+      {
+        "k": "rock",
+        "u": 0.02,
+        "d": 0.86,
+        "c": "#A87A5A"
+      },
+      {
+        "k": "cactus",
+        "u": 0.72,
+        "d": 0.42,
+        "p": 0.7
+      }
+    ]
+  },
+  "jungle": {
+    "name": "jungle",
+    "words": [
+      "jungle",
+      "jungles",
+      "rainforest",
+      "rain forest",
+      "tropical",
+      "amazon",
+      "monkey",
+      "monkeys",
+      "vines",
+      "explorer",
+      "expedition",
+      "parrot"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 2,
+    "layers": [
+      {
+        "k": "mountains",
+        "c": "#3E5A50",
+        "h": 220,
+        "seed": 7
+      },
+      {
+        "k": "treeline",
+        "c": "#22402C",
+        "h": 300,
+        "seed": 3
+      }
+    ],
+    "ground": [
+      {
+        "k": "grass",
+        "d0": 0,
+        "d1": 0.42,
+        "c": "#2E5A32"
+      },
+      {
+        "k": "dirt",
+        "d0": 0.42,
+        "d1": 0.6,
+        "c": "#6A5038"
+      },
+      {
+        "k": "grass",
+        "d0": 0.6,
+        "d1": 1,
+        "c": "#2E5A32"
+      }
+    ],
+    "items": [
+      {
+        "k": "tree",
+        "u": 0.5,
+        "d": 0.05,
+        "c": "#2E5A3A",
+        "s": 1.8
+      },
+      {
+        "k": "palm",
+        "u": 0.32,
+        "d": 0.1,
+        "s": 1.4
+      },
+      {
+        "k": "tree",
+        "u": 0.82,
+        "d": 0.12,
+        "c": "#2E5A3A",
+        "s": 1.6
+      },
+      {
+        "k": "tree",
+        "u": 0.08,
+        "d": 0.22,
+        "c": "#2A5034",
+        "s": 1.3
+      },
+      {
+        "k": "palm",
+        "u": 0.66,
+        "d": 0.24,
+        "lean": -1,
+        "s": 1.2
+      },
+      {
+        "k": "fern",
+        "u": 0.18,
+        "d": 0.36,
+        "s": 1.3
+      },
+      {
+        "k": "flowers",
+        "u": 0.38,
+        "d": 0.38,
+        "c": "#E2443E"
+      },
+      {
+        "k": "fern",
+        "u": 0.86,
+        "d": 0.4,
+        "s": 1.3
+      },
+      {
+        "k": "rock",
+        "u": 0.56,
+        "d": 0.44,
+        "c": "#5A6050",
+        "p": 0.5
+      },
+      {
+        "k": "fern",
+        "u": 0.7,
+        "d": 0.48
+      },
+      {
+        "k": "vines",
+        "u": 0.16,
+        "d": 0.5,
+        "h": 420
+      },
+      {
+        "k": "vines",
+        "u": 0.84,
+        "d": 0.5,
+        "h": 340
+      },
+      {
+        "k": "vines",
+        "u": 0.5,
+        "d": 0.5,
+        "h": 120,
+        "p": 0.6
+      },
+      {
+        "k": "fern",
+        "u": 0.02,
+        "d": 0.86,
+        "s": 1.3
+      },
+      {
+        "k": "fern",
+        "u": 0.98,
+        "d": 0.9,
+        "s": 1.3
+      }
+    ]
+  },
+  "volcano": {
+    "name": "volcano",
+    "words": [
+      "volcano",
+      "volcanoes",
+      "volcanic",
+      "lava",
+      "magma",
+      "eruption",
+      "erupt",
+      "erupts",
+      "erupted"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 2,
+    "weather": "ash",
+    "layers": [
+      {
+        "k": "mountains",
+        "c": "#3A3040",
+        "h": 180,
+        "seed": 4
+      },
+      {
+        "k": "volcano",
+        "c": "#2E2430",
+        "h": 380
+      }
+    ],
+    "ground": [
+      {
+        "k": "rock",
+        "d0": 0,
+        "d1": 1,
+        "c": "#4A3E44"
+      }
+    ],
+    "items": [
+      {
+        "k": "rock",
+        "u": 0.25,
+        "d": 0.15,
+        "c": "#3A3036"
+      },
+      {
+        "k": "rock",
+        "u": 0.8,
+        "d": 0.25,
+        "c": "#3A3036"
+      },
+      {
+        "k": "sign",
+        "u": 0.68,
+        "d": 0.36,
+        "text": "",
+        "c": "#7A2A20"
+      },
+      {
+        "k": "rock",
+        "u": 0.12,
+        "d": 0.4,
+        "c": "#3A3036"
+      },
+      {
+        "k": "log",
+        "u": 0.4,
+        "d": 0.46,
+        "p": 0.4
+      },
+      {
+        "k": "rock",
+        "u": 0.02,
+        "d": 0.86,
+        "c": "#2E262C"
+      }
+    ]
+  },
+  "moon": {
+    "name": "moon",
+    "words": [
+      "lunar",
+      "astronaut",
+      "astronauts",
+      "outer space",
+      "nasa",
+      "rocket",
+      "rockets",
+      "spacewalk",
+      "moon landing",
+      "on the moon",
+      "to the moon",
+      "in space",
+      "into space"
+    ],
+    "sky": "space",
+    "planet": "earth",
+    "amb": "room_tone",
+    "clouds": 0,
+    "layers": [
+      {
+        "k": "hills",
+        "c": "#4A4A58",
+        "h": 110,
+        "seed": 6
+      },
+      {
+        "k": "hills",
+        "c": "#5E5E6A",
+        "h": 50,
+        "seed": 2
+      }
+    ],
+    "ground": [
+      {
+        "k": "moon",
+        "d0": 0,
+        "d1": 1,
+        "c": "#8A8A96"
+      }
+    ],
+    "items": [
+      {
+        "k": "rocket",
+        "u": 0.72,
+        "d": 0.2,
+        "s": 1.4
+      },
+      {
+        "k": "rock",
+        "u": 0.25,
+        "d": 0.18,
+        "c": "#6A6A76"
+      },
+      {
+        "k": "rover",
+        "u": 0.15,
+        "d": 0.36,
+        "p": 0.7
+      },
+      {
+        "k": "flag",
+        "u": 0.42,
+        "d": 0.42,
+        "c": "#D9534F"
+      },
+      {
+        "k": "rock",
+        "u": 0.88,
+        "d": 0.44,
+        "c": "#6A6A76",
+        "p": 0.6
+      },
+      {
+        "k": "rock",
+        "u": 0.02,
+        "d": 0.86,
+        "c": "#5A5A66"
+      }
+    ]
+  },
+  "deepspace": {
+    "name": "deep space",
+    "words": [
+      "deep space",
+      "the void",
+      "floating in space",
+      "the universe",
+      "drifting",
+      "black hole"
+    ],
+    "sky": "space",
+    "planet": "none",
+    "amb": "room_tone",
+    "clouds": 0,
+    "layers": [],
+    "ground": [],
+    "items": []
+  },
+  "mars": {
+    "name": "mars",
+    "words": [
+      "mars",
+      "martian",
+      "martians",
+      "red planet",
+      "rover",
+      "colony on mars"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 1,
+    "weather": "ash",
+    "layers": [
+      {
+        "k": "mountains",
+        "c": "#8A3E2A",
+        "h": 240,
+        "seed": 4
+      },
+      {
+        "k": "dunes",
+        "c": "#B05A3A",
+        "h": 90,
+        "seed": 2
+      }
+    ],
+    "ground": [
+      {
+        "k": "sand",
+        "d0": 0,
+        "d1": 0.5,
+        "c": "#C0603E"
+      },
+      {
+        "k": "rock",
+        "d0": 0.5,
+        "d1": 1,
+        "c": "#A8523A"
+      }
+    ],
+    "items": [
+      {
+        "k": "rocket",
+        "u": 0.3,
+        "d": 0.12,
+        "s": 1.4,
+        "p": 0.6
+      },
+      {
+        "k": "rock",
+        "u": 0.75,
+        "d": 0.2,
+        "c": "#7A3A2A",
+        "s": 1.5
+      },
+      {
+        "k": "rover",
+        "u": 0.62,
+        "d": 0.36
+      },
+      {
+        "k": "flag",
+        "u": 0.18,
+        "d": 0.4,
+        "c": "#3E5A8A"
+      },
+      {
+        "k": "rock",
+        "u": 0.9,
+        "d": 0.42,
+        "c": "#7A3A2A"
+      },
+      {
+        "k": "rock",
+        "u": 0.98,
+        "d": 0.86,
+        "c": "#6A3226"
+      }
+    ]
+  },
+  "alien": {
+    "name": "alien planet",
+    "words": [
+      "alien",
+      "aliens",
+      "ufo",
+      "ufos",
+      "another planet",
+      "alien planet",
+      "other planets",
+      "galaxy",
+      "extraterrestrial",
+      "abducted"
+    ],
+    "sky": "alien",
+    "amb": "room_tone",
+    "clouds": 3,
+    "layers": [
+      {
+        "k": "mountains",
+        "c": "#3A1E5A",
+        "h": 300,
+        "seed": 5
+      },
+      {
+        "k": "hills",
+        "c": "#2A4A5A",
+        "h": 90,
+        "seed": 3
+      }
+    ],
+    "ground": [
+      {
+        "k": "dirt",
+        "d0": 0,
+        "d1": 0.45,
+        "c": "#4A2A6A"
+      },
+      {
+        "k": "sand",
+        "d0": 0.45,
+        "d1": 1,
+        "c": "#5A3A7A"
+      }
+    ],
+    "items": [
+      {
+        "k": "ufo",
+        "u": 0.7,
+        "d": 0.22,
+        "h": 800,
+        "beam": true,
+        "s": 1.3
+      },
+      {
+        "k": "mushroom",
+        "u": 0.25,
+        "d": 0.15,
+        "s": 1.6
+      },
+      {
+        "k": "crystal",
+        "u": 0.12,
+        "d": 0.34
+      },
+      {
+        "k": "mushroom",
+        "u": 0.86,
+        "d": 0.36,
+        "c": "#8AE0FF"
+      },
+      {
+        "k": "crystal",
+        "u": 0.42,
+        "d": 0.46,
+        "c": "#8AFFC8",
+        "p": 0.6
+      },
+      {
+        "k": "mushroom",
+        "u": 0.02,
+        "d": 0.84,
+        "c": "#C88AFF"
+      },
+      {
+        "k": "crystal",
+        "u": 0.98,
+        "d": 0.88
+      }
+    ]
+  },
+  "castle": {
+    "name": "castle",
+    "words": [
+      "castle",
+      "castles",
+      "kingdom",
+      "king",
+      "queen",
+      "princess",
+      "prince",
+      "knight",
+      "knights",
+      "medieval",
+      "dragon",
+      "dragons",
+      "royal",
+      "fairy tale"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 4,
+    "layers": [
+      {
+        "k": "hills",
+        "c": "#4A6A50",
+        "h": 110,
+        "seed": 5
+      },
+      {
+        "k": "treeline",
+        "c": "#3A5A44",
+        "h": 80,
+        "seed": 2
+      }
+    ],
+    "ground": [
+      {
+        "k": "grass",
+        "d0": 0,
+        "d1": 0.36,
+        "c": "#4E7A44"
+      },
+      {
+        "k": "pave",
+        "d0": 0.36,
+        "d1": 0.62,
+        "c": "#8A7E78"
+      },
+      {
+        "k": "grass",
+        "d0": 0.62,
+        "d1": 1,
+        "c": "#4E7A44"
+      }
+    ],
+    "items": [
+      {
+        "k": "castle",
+        "u": 0.5,
+        "d": 0.15,
+        "s": 2.2,
+        "c": [
+          "#8A8494",
+          "#9A8A7A"
+        ],
+        "roof": [
+          "#3E4A8A",
+          "#8A3E3E"
+        ]
+      },
+      {
+        "k": "dragon",
+        "u": 0.2,
+        "d": 0.3,
+        "h": 1000,
+        "v": 1.4,
+        "p": 0.6,
+        "c": [
+          "#4A9A5A",
+          "#9A3E3A"
+        ]
+      },
+      {
+        "k": "tree",
+        "u": 0.08,
+        "d": 0.2
+      },
+      {
+        "k": "tree",
+        "u": 0.94,
+        "d": 0.26
+      },
+      {
+        "k": "torch",
+        "u": 0.3,
+        "d": 0.4
+      },
+      {
+        "k": "torch",
+        "u": 0.7,
+        "d": 0.4
+      },
+      {
+        "k": "extra",
+        "u": 0.6,
+        "d": 0.42,
+        "pose": "walk",
+        "top": "#8A8A94",
+        "p": 0.6
+      },
+      {
+        "k": "flag",
+        "u": 0.02,
+        "d": 0.84,
+        "c": "#3E4A8A"
+      },
+      {
+        "k": "bush",
+        "u": 0.98,
+        "d": 0.86
+      }
+    ]
+  },
+  "enchanted": {
+    "name": "enchanted forest",
+    "words": [
+      "magic",
+      "magical",
+      "wizard",
+      "wizards",
+      "witch",
+      "witches",
+      "fairy",
+      "fairies",
+      "enchanted",
+      "spell",
+      "spells",
+      "potion",
+      "unicorn",
+      "elf",
+      "elves"
+    ],
+    "time": "night",
+    "amb": "roof_wind",
+    "clouds": 2,
+    "weather": "fireflies",
+    "layers": [
+      {
+        "k": "mountains",
+        "c": "#3A3060",
+        "h": 220,
+        "seed": 8
+      },
+      {
+        "k": "treeline",
+        "c": "#2A2E4A",
+        "h": 160,
+        "seed": 4
+      }
+    ],
+    "ground": [
+      {
+        "k": "grass",
+        "d0": 0,
+        "d1": 0.44,
+        "c": "#2E4A4A"
+      },
+      {
+        "k": "dirt",
+        "d0": 0.44,
+        "d1": 0.6,
+        "c": "#5A4A5A"
+      },
+      {
+        "k": "grass",
+        "d0": 0.6,
+        "d1": 1,
+        "c": "#2E4A4A"
+      }
+    ],
+    "items": [
+      {
+        "k": "tree",
+        "u": 0.3,
+        "d": 0.08,
+        "c": "#3A4A6A",
+        "blossom": "#C88AFF",
+        "s": 1.4
+      },
+      {
+        "k": "tree",
+        "u": 0.78,
+        "d": 0.14,
+        "c": "#2E4A5A",
+        "blossom": "#8AE0FF",
+        "s": 1.3
+      },
+      {
+        "k": "mushroom",
+        "u": 0.15,
+        "d": 0.32
+      },
+      {
+        "k": "crystal",
+        "u": 0.62,
+        "d": 0.34,
+        "c": "#C88AFF",
+        "p": 0.7
+      },
+      {
+        "k": "mushroom",
+        "u": 0.88,
+        "d": 0.38,
+        "c": "#8AE0FF"
+      },
+      {
+        "k": "flowers",
+        "u": 0.4,
+        "d": 0.4,
+        "c": "#C88AFF"
+      },
+      {
+        "k": "mushroom",
+        "u": 0.52,
+        "d": 0.46,
+        "s": 0.6,
+        "c": "#FF6A8A"
+      },
+      {
+        "k": "mushroom",
+        "u": 0.02,
+        "d": 0.86,
+        "c": "#C88AFF"
+      },
+      {
+        "k": "fern",
+        "u": 0.98,
+        "d": 0.88,
+        "c": "#2E5A5A"
+      }
+    ]
+  },
+  "prehistoric": {
+    "name": "prehistoric",
+    "words": [
+      "dinosaur",
+      "dinosaurs",
+      "dino",
+      "dinos",
+      "prehistoric",
+      "caveman",
+      "cavemen",
+      "cave",
+      "stone age",
+      "jurassic",
+      "t-rex",
+      "fossil",
+      "fossils"
+    ],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 3,
+    "layers": [
+      {
+        "k": "volcano",
+        "c": "#3E3440",
+        "h": 300,
+        "x": -420
+      },
+      {
+        "k": "mountains",
+        "c": "#4A5040",
+        "h": 160,
+        "seed": 6
+      },
+      {
+        "k": "treeline",
+        "c": "#2E4A30",
+        "h": 120,
+        "seed": 5
+      }
+    ],
+    "ground": [
+      {
+        "k": "grass",
+        "d0": 0,
+        "d1": 0.42,
+        "c": "#4A6A34"
+      },
+      {
+        "k": "dirt",
+        "d0": 0.42,
+        "d1": 1,
+        "c": "#7A6040"
+      }
+    ],
+    "items": [
+      {
+        "k": "dino",
+        "u": 0.62,
+        "d": 0.16,
+        "v": 0.5,
+        "s": 1.6
+      },
+      {
+        "k": "dragon",
+        "u": 0.3,
+        "d": 0.25,
+        "h": 1000,
+        "v": 1,
+        "c": "#8A6A4A",
+        "p": 0.6
+      },
+      {
+        "k": "palm",
+        "u": 0.15,
+        "d": 0.2,
+        "s": 1.2
+      },
+      {
+        "k": "cave",
+        "u": 0.85,
+        "d": 0.26,
+        "s": 1.2
+      },
+      {
+        "k": "fern",
+        "u": 0.3,
+        "d": 0.38
+      },
+      {
+        "k": "campfire",
+        "u": 0.72,
+        "d": 0.44,
+        "p": 0.6
+      },
+      {
+        "k": "rock",
+        "u": 0.45,
+        "d": 0.46,
+        "c": "#6A6458"
+      },
+      {
+        "k": "fern",
+        "u": 0.02,
+        "d": 0.86,
+        "s": 1.3
+      },
+      {
+        "k": "palm",
+        "u": 0.98,
+        "d": 0.9
+      }
+    ]
+  },
+  "outdoor": {
+    "name": "outdoors",
+    "words": [],
+    "time": "dusk",
+    "amb": "roof_wind",
+    "clouds": 4,
+    "layers": [
+      {
+        "k": "hills",
+        "c": "#4A6A50",
+        "h": 100,
+        "seed": 7
+      },
+      {
+        "k": "treeline",
+        "c": "#3A5A44",
+        "h": 90,
+        "seed": 3
+      }
+    ],
+    "ground": [
+      {
+        "k": "grass",
+        "d0": 0,
+        "d1": 0.4,
+        "c": "#4E7A44"
+      },
+      {
+        "k": "dirt",
+        "d0": 0.4,
+        "d1": 0.5,
+        "c": "#9A8466"
+      },
+      {
+        "k": "grass",
+        "d0": 0.5,
+        "d1": 1,
+        "c": "#4E7A44"
+      }
+    ],
+    "items": [
+      {
+        "k": "tree",
+        "u": 0.2,
+        "d": 0.12
+      },
+      {
+        "k": "tree",
+        "u": 0.86,
+        "d": 0.2,
+        "p": 0.7
+      },
+      {
+        "k": "fence",
+        "u": [
+          0.3,
+          0.6
+        ],
+        "d": 0.3,
+        "c": "#C8B89A",
+        "p": 0.6
+      },
+      {
+        "k": "sign",
+        "u": 0.72,
+        "d": 0.32,
+        "text": ""
+      },
+      {
+        "k": "bush",
+        "u": 0.1,
+        "d": 0.4
+      },
+      {
+        "k": "lamp",
+        "u": 0.6,
+        "d": 0.4,
+        "p": 0.6
+      },
+      {
+        "k": "extra",
+        "u": 0.4,
+        "d": 0.36,
+        "pose": "walk",
+        "p": 0.5
+      },
+      {
+        "k": "bush",
+        "u": 0.97,
+        "d": 0.84
+      }
+    ]
+  }
+}

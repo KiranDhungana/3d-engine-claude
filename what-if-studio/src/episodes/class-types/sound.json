@@ -1,0 +1,250 @@
+{
+ "clips": {
+  "room_tone": "sfx/room_tone-",
+  "class_murmur": "sfx/class_murmur-",
+  "roof_wind": "sfx/roof_wind-",
+  "fall_whoosh": "sfx/fall_whoosh-",
+  "pop": "sfx/pop-",
+  "sparkle": "sfx/sparkle-",
+  "gasp": "sfx/gasp-",
+  "land": "sfx/land-",
+  "step": "sfx/step-",
+  "dizzy": "sfx/dizzy-",
+  "shades": "sfx/shades-",
+  "ding": "sfx/ding-",
+  "title_boom": "sfx/title_boom-",
+  "counter_tick": "sfx/counter_tick-",
+  "select_draw": "sfx/select_draw-",
+  "switch_off": "sfx/switch_off-",
+  "rewind_start": "sfx/rewind_start-",
+  "glitch": "sfx/glitch-",
+  "drone_hit": "sfx/drone_hit-",
+  "paper_land": "sfx/paper_land-",
+  "clink": "sfx/clink-",
+  "music": "sfx/music-"
+ },
+ "events": [
+  [
+   "f:0",
+   "title_boom",
+   0.3,
+   "peak"
+  ],
+  [
+   "f:35",
+   "fall_whoosh",
+   0.12,
+   "peak"
+  ],
+  [
+   "f:35",
+   "class_murmur",
+   0.1,
+   "onset",
+   "f:228"
+  ],
+  [
+   "f:90",
+   "pop",
+   0.1,
+   "onset"
+  ],
+  [
+   "f:94",
+   "sparkle",
+   0.15,
+   "onset"
+  ],
+  [
+   "f:150",
+   "pop",
+   0.2,
+   "onset"
+  ],
+  [
+   "f:210",
+   "pop",
+   0.22,
+   "onset"
+  ],
+  [
+   "f:228",
+   "title_boom",
+   0.3,
+   "peak"
+  ],
+  [
+   "f:255",
+   "fall_whoosh",
+   0.12,
+   "peak"
+  ],
+  [
+   "f:255",
+   "class_murmur",
+   0.1,
+   "onset",
+   "f:407"
+  ],
+  [
+   "f:259",
+   "pop",
+   0.16,
+   "onset"
+  ],
+  [
+   "f:279",
+   "pop",
+   0.16,
+   "onset"
+  ],
+  [
+   "f:294",
+   "pop",
+   0.2,
+   "onset"
+  ],
+  [
+   "f:305",
+   "land",
+   0.3,
+   "onset"
+  ],
+  [
+   "f:325",
+   "pop",
+   0.2,
+   "onset"
+  ],
+  [
+   "f:333",
+   "sparkle",
+   0.22,
+   "onset"
+  ],
+  [
+   "f:368",
+   "pop",
+   0.22,
+   "onset"
+  ],
+  [
+   "f:392",
+   "pop",
+   0.2,
+   "onset"
+  ],
+  [
+   "f:407",
+   "title_boom",
+   0.3,
+   "peak"
+  ],
+  [
+   "f:448",
+   "fall_whoosh",
+   0.12,
+   "peak"
+  ],
+  [
+   "f:448",
+   "class_murmur",
+   0.1,
+   "onset",
+   "f:478"
+  ],
+  [
+   "f:450",
+   "pop",
+   0.2,
+   "onset"
+  ],
+  [
+   "f:450",
+   "pop",
+   0.22,
+   "onset"
+  ],
+  [
+   "f:452",
+   "shades",
+   0.3,
+   "onset"
+  ],
+  [
+   "f:478",
+   "fall_whoosh",
+   0.12,
+   "peak"
+  ],
+  [
+   "f:478",
+   "title_boom",
+   0.2,
+   "peak"
+  ],
+  [
+   "f:515",
+   "fall_whoosh",
+   0.12,
+   "peak"
+  ],
+  [
+   "f:515",
+   "class_murmur",
+   0.1,
+   "onset",
+   "f:542"
+  ],
+  [
+   "f:519",
+   "shades",
+   0.3,
+   "onset"
+  ],
+  [
+   "f:526",
+   "pop",
+   0.2,
+   "onset"
+  ],
+  [
+   "f:526",
+   "pop",
+   0.22,
+   "onset"
+  ],
+  [
+   "f:542",
+   "fall_whoosh",
+   0.12,
+   "peak"
+  ],
+  [
+   "f:547",
+   "pop",
+   0.22,
+   "onset"
+  ],
+  [
+   "f:552",
+   "pop",
+   0.1,
+   "onset"
+  ],
+  [
+   "f:563",
+   "pop",
+   0.2,
+   "onset"
+  ]
+ ],
+ "music": {
+  "clip": "music",
+  "loop": true
+ },
+ "levels": {
+  "sfx_lu": -4.0,
+  "music_lu": -12.0
+ }
+}

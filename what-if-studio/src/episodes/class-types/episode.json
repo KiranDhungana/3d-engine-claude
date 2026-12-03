@@ -1,0 +1,74 @@
+{
+ "id": "ClassTypes",
+ "slug": "class-types",
+ "topic": "TYPES OF PEOPLE IN CLASS",
+ "title": [
+  "TYPES OF PEOPLE",
+  "IN CLASS"
+ ],
+ "verbatim": true,
+ "source": "user-script",
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "The teacher hasn't even finished the question. His hand is already up."
+  },
+  {
+   "beat": "line 2",
+   "text": "Miss, you forgot to give us homework.",
+   "who": "mo"
+  },
+  {
+   "beat": "line 3",
+   "text": "Everyone turns around. Slowly."
+  },
+  {
+   "beat": "line 4",
+   "text": "He wakes up for exactly two things. Lunch. And the bell. Somehow, he still gets an A. Nobody knows how."
+  },
+  {
+   "beat": "line 5",
+   "text": "He sells pencils for two dollars each. He bought them for twenty cents. Business is booming."
+  },
+  {
+   "beat": "line 6",
+   "text": "So, which one are you?"
+  }
+ ],
+ "science": [],
+ "chapters": [
+  {
+   "title": "The Tryhard",
+   "beat": 0
+  },
+  {
+   "title": "The Sleeper",
+   "beat": 3
+  },
+  {
+   "title": "The Hustler",
+   "beat": 4
+  }
+ ],
+ "mode": "long",
+ "looks": {},
+ "tail": 1.2,
+ "shots": [
+  {"id": "CH1", "set": "chapter", "opts": {"n": 1}},
+  {"id": "A1", "line": "The teacher hasn't even finished the question.", "at": "finished", "set": "classroom", "cam": "wide", "cast": [{"who": "suit", "pos": "left", "act": "talk", "at": 0, "facing": "right"}, {"who": "mo", "pos": "right", "act": "idle", "facing": "left", "face": "happy"}], "move": "push"},
+  {"id": "A2", "line": "His hand is already up.", "at": "His", "set": "classroom", "cam": "medium", "cast": [{"who": "mo", "pos": "center", "act": "wave", "at": "already", "face": "happy", "facing": "left"}], "move": "push", "on": 0, "ui": [{"kind": "rings", "on": 0, "at": "up"}]},
+  {"id": "A3", "line": "Miss, you forgot to give us homework.", "at": "Miss", "set": "classroom", "cam": "close", "cast": [{"who": "mo", "pos": "center", "act": "talk", "at": 0, "face": "smug", "facing": "left"}], "on": 0, "props": [{"kind": "paper", "pos": "hand", "on": 0, "at": "homework"}], "move": "push"},
+  {"id": "A4", "line": "Everyone turns around. Slowly.", "at": "Everyone", "set": "classroom", "cam": "medium", "cast": [{"who": "pip", "pos": "center", "act": "look", "facing": "right", "faces": [[0, "neutral"], ["Slowly", "tired"]]}], "move": "push", "on": 0, "ui": [{"kind": "label", "text": "...", "pos": "top-right", "at": "Slowly"}]},
+  {"id": "CH2", "at": "He", "set": "chapter", "opts": {"n": 2}},
+  {"id": "B1", "line": "He wakes up for exactly two things.", "at": "exactly", "set": "classroom", "cam": "medium", "cast": [{"who": "pip", "pos": "center", "act": "sleep", "at": 0}], "move": "push", "on": 0, "opts": {"desk": true}, "ui": [{"kind": "float", "text": "zZ", "on": 0, "at": "+4"}, {"kind": "float", "text": "z", "on": 0, "at": "+24"}]},
+  {"id": "B1b", "at": "Lunch", "line": "Lunch.", "set": "classroom", "cam": "wide", "move": "push", "cast": [{"who": "pip", "pos": "center", "act": "jump", "at": 0, "face": "happy"}], "props": [{"kind": "pizza", "pos": "above", "on": 0, "at": 0, "s": 1.2}]},
+  {"id": "B2", "line": "And the bell.", "at": "And", "set": "classroom", "cam": "wide", "cast": [{"who": "pip", "pos": "center", "act": "cheer", "at": "bell", "face": "happy"}], "move": "pan-r", "props": [{"kind": "clock", "pos": "right", "text": "3:00", "at": "bell"}]},
+  {"id": "B3", "line": "Somehow, he still gets an A.", "at": "Somehow", "set": "classroom", "cam": "medium", "cast": [{"who": "pip", "pos": "center", "act": "shrug", "at": "still", "face": "tired"}], "on": 0, "move": "push", "ui": [{"kind": "label", "text": "A", "size": 150, "color": "#7FE08A", "pos": "top-right", "at": "A"}]},
+  {"id": "B4", "line": "Nobody knows how.", "at": "Nobody", "set": "classroom", "cam": "medium", "cast": [{"who": "suit", "pos": "center", "act": "shrug", "at": "knows"}], "move": "push", "on": 0, "props": [{"kind": "question", "pos": "above", "on": 0, "at": "how"}]},
+  {"id": "CH3", "at": "He", "set": "chapter", "opts": {"n": 3}},
+  {"id": "C1", "line": "He sells pencils for two dollars each.", "at": "two", "set": "classroom", "cam": "wide", "cast": [{"who": "pip", "pos": "center-left", "act": "cool", "at": 0, "facing": "right"}], "props": [{"kind": "sign", "pos": "right", "text": "PENCILS $2", "at": "two"}], "ui": [{"kind": "label", "text": "$2 EACH", "pos": "top", "at": "two"}], "move": "push"},
+  {"id": "C2", "line": "He bought them for twenty cents.", "at": "He", "set": "schematic", "ui": [{"kind": "versus", "a": ["$0.20", "HE PAID"], "b": ["$2", "HE CHARGES"], "at": 0}], "move": "push"},
+  {"id": "C3", "line": "Business is booming.", "at": "Business", "set": "classroom", "cam": "medium", "cast": [{"who": "pip", "pos": "center", "act": "cool", "at": 0, "face": "cool"}], "on": 0, "move": "push", "props": [{"kind": "cash", "pos": "left", "n": 10, "at": "booming"}], "ui": [{"kind": "label", "text": "+$1.80", "pos": "top-right", "at": "booming", "color": "#FFE27A"}]},
+  {"id": "C4", "line": "So, which one are you?", "at": "So", "set": "stage", "cam": "wide", "cast": [{"who": "mo", "pos": "left", "act": "wave", "at": "which", "facing": "front"}, {"who": "pip", "pos": "center", "act": "shrug", "at": "one", "facing": "front"}, {"who": "suit", "pos": "right", "act": "idle", "facing": "front"}], "move": "pull", "props": [{"kind": "question", "pos": "above", "on": 1, "at": "you"}], "ui": [{"kind": "label", "text": "WHICH ONE ARE YOU?", "pos": "top", "font": "hand", "at": "which"}]}
+ ]
+}

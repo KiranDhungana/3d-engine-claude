@@ -1,0 +1,19 @@
+From https://github.com/artemnovitckii/claude-animation-skills (MIT), commit 5dbea55 (2026-11-01).
+Installed by hand for Windows: skills in .claude/skills/, kit here. Changes: anim.py finds npx.cmd and reads files as UTF-8; setup.sh falls back to python.
+Also for Windows: setup.sh and stick-figure make.sh find the venv Python in .venv/Scripts; make.sh sets PYTHONUTF8=1 and writes the shot list with relative names; render.js opens the page with a proper file URL.
+zach-d-films render.mjs: finds its folder with fileURLToPath and accepts CHROME (an executable path) like stick-figure does.
+zach-d-films lighting (added here): GTAO ambient occlusion pass, makeStage light/sky/fog options, a per-shot colour grade (tint, lift, saturation, contrast, vignette) and props.js lightShaft beams.
+zach-d-films token savers (added here): engine/src/lib.js (shared props, people, looks), engine/sound.py driven by audio/cues.json, engine/sheet.py contact sheets.
+zach-d-films stick figure (added here): engine/src/stick.js, makeStick on the makeHuman skeleton, with faces, talk, blink, walkPose and POSES.
+zach-d-films city kit (added here): engine/src/city.js, a 1900s street, a bursting tank, liquid waves and floods, townsfolk, horse, wagon.
+zach-d-films edit layer (added here): main.js fxPass (whip/zoom/flash/glitch transitions, impact frames), SHOTS ramp/speed/impacts, anim.js moves + move().
+zach-d-films frame check (added here): render.mjs check + window.checkAt in main.js, people/horse/tank tags, anim.js frameOn.
+zach-d-films acting (added here): stick.js faces/outfits/hair/act()/speechAt, wordsjs.py, anim.js moves.talk/ots/topDown/descent, props.js clouds, qaIgnore.
+zach-d-films things kit (added here): engine/src/things.js; check measures faces as spheres; qaIgnore applies to every flag.
+zach-d-films transitions (added here): EDGE rules in main.js (4.5 s gap, 3 whips max, force), subtler whips, transition report in render.mjs check.
+zach-d-films voice (added here): .claude/kit/tts_gemini.py (Gemini TTS, voice by script mood), .claude/kit/retime.py (lines, captions, words.js, warps a reel onto a new voice).
+zach-d-films hook/macro/studio (added here): src/hands.js (jointed hands, makeHand), stick hands + act hands, anim.js moves.macro/reframe + HOOK_ANGLES, lib.js studio LOOKS + studioFloor, hook test in render.mjs check.
+zach-d-films accessories (added here): engine/src/accessories.js (accessorize), stick root.userData.outfit.
+zach-d-films dressing (added here): engine/src/dressing.js (dressRoom, dressDesk, dressOutdoor, extras, dust, embers, smoke, birds, leaves), scene.userData.ticks run by main.js.
+zach-d-films motion blur (added here): window.renderAtBlur in main.js, render.mjs video uses MB (6) and SHUTTER (0.4).
+zach-d-films driver (added here): engine/reel.py (new voice plan check stills sound render), SKILL.md shortened, reference moved to API.md; retime warps once.

@@ -1,0 +1,187 @@
+{
+ "id": "Immortal",
+ "slug": "immortal",
+ "topic": "WHAT IF YOU COULDN'T DIE?",
+ "title": [
+  "WHAT IF YOU",
+  "COULDN'T DIE?"
+ ],
+ "verbatim": true,
+ "source": "user-script",
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "Imagine you wake up tomorrow… and discover you CAN'T DIE."
+  },
+  {
+   "beat": "line 2",
+   "text": "Sounds like the ultimate superpower, right?"
+  },
+  {
+   "beat": "line 3",
+   "text": "You jump off a skyscraper. Survive."
+  },
+  {
+   "beat": "line 4",
+   "text": "Get hit by a truck. Survive."
+  },
+  {
+   "beat": "line 5",
+   "text": "Eat gas station sushi. Somehow… survive."
+  },
+  {
+   "beat": "line 6",
+   "text": "You're basically a superhero. Without the cool outfit."
+  },
+  {
+   "beat": "line 7",
+   "text": "Your friends are gone."
+  },
+  {
+   "beat": "line 8",
+   "text": "Your family is gone."
+  },
+  {
+   "beat": "line 9",
+   "text": "But your Netflix subscription? STILL ACTIVE."
+  },
+  {
+   "beat": "line 10",
+   "text": "And somehow, you're STILL paying taxes."
+  },
+  {
+   "beat": "line 11",
+   "text": "Humans are living on Mars."
+  },
+  {
+   "beat": "line 12",
+   "text": "Flying cars are everywhere."
+  },
+  {
+   "beat": "line 13",
+   "text": "And your great-great-great-grandchildren are asking you for money."
+  },
+  {
+   "beat": "line 14",
+   "text": "Bro, I DON'T EVEN KNOW YOUR NAME!",
+   "who": "pip"
+  },
+  {
+   "beat": "line 15",
+   "text": "Then, billions of years pass."
+  },
+  {
+   "beat": "line 16",
+   "text": "The Sun dies."
+  },
+  {
+   "beat": "line 17",
+   "text": "Earth disappears."
+  },
+  {
+   "beat": "line 18",
+   "text": "The universe goes dark."
+  },
+  {
+   "beat": "line 19",
+   "text": "But YOU?"
+  },
+  {
+   "beat": "line 20",
+   "text": "You're still floating in space."
+  },
+  {
+   "beat": "line 21",
+   "text": "Alone."
+  },
+  {
+   "beat": "line 22",
+   "text": "Forever."
+  },
+  {
+   "beat": "line 23",
+   "text": "Congratulations."
+  },
+  {
+   "beat": "line 24",
+   "text": "You've officially completed life…"
+  },
+  {
+   "beat": "line 25",
+   "text": "And there's NO EXIT BUTTON."
+  },
+  {
+   "beat": "line 26",
+   "text": "So… would you still choose immortality?"
+  }
+ ],
+ "science": [
+  {
+   "claim": "5 BILLION YEARS (on-screen count, for \"billions of years pass. The Sun dies.\")",
+   "working": "The Sun is about 4.6 billion years old and has roughly 5 billion years of hydrogen left in its core; it then swells into a red giant and ends as a white dwarf.",
+   "source": "NASA, \"Our Sun: Facts\" (science.nasa.gov/sun/facts); ESA, \"The Sun's life cycle\""
+  },
+  {
+   "claim": "Humans on Mars, flying cars, Netflix, taxes, sushi",
+   "working": "Comedy beats of the story, not real-world claims.",
+   "source": "the person's script"
+  }
+ ],
+ "mode": "long",
+ "format": "portrait",
+ "captions": true,
+ "gaps": {
+  "word": 99,
+  "comma": 99,
+  "sentence": 99,
+  "question": 99
+ },
+ "tail": 1.2,
+ "textIgnore": [
+  [
+   "A9",
+   "the gas station sign sits just above the close-up: only the board edge shows, its lettering is out of frame (same layout as powerball S33, checked there on frames)"
+  ],
+  [
+   "A31",
+   "the title card: its two lines text boxes touch, the letters do not (checked on the powerball end title still)"
+  ]
+ ],
+ "levels": {
+  "sfx_lu": -13,
+  "music_lu": -16
+ },
+ "shots": [
+  {"id": "A1", "set": "bedroom", "opts": {"lamp": 1, "clock": "7:00"}, "cam": "medium", "move": "push", "cast": [{"who": "pip", "pos": "center", "act": "cheer", "at": "wake", "faces": [[0, "tired"], ["wake", "happy"]]}]},
+  {"id": "A2", "at": "CAN'T", "set": "bedroom", "opts": {"lamp": 1, "clock": "7:00"}, "cam": "close", "move": "crash", "moveAt": "CAN'T", "on": 0, "cast": [{"who": "pip", "pos": "center", "act": "shock", "at": 0, "glint": 1}]},
+  {"id": "A3", "at": "Sounds", "trans": "whip", "set": "rooftop", "opts": {"red": 0}, "cam": "medium", "move": "tilt-down", "cast": [{"who": "pip", "pos": "center", "act": "cool", "at": "superpower"}], "fx": [{"kind": "sparkles", "on": 0, "w": 500, "h": 420, "at": "superpower"}]},
+  {"id": "A4", "at": "You", "set": "rooftop", "opts": {"red": 0}, "cam": "wide", "move": "push", "cast": [{"who": "pip", "pos": "center", "act": "point", "at": "jump", "face": "smug"}]},
+  {"id": "A5", "at": "Survive", "trans": {"kind": "push", "dir": "up"}, "set": "scene", "opts": {"kind": "street", "seed": 6, "time": "day"}, "cam": "medium", "move": "still", "cast": [{"who": "pip", "pos": "center", "act": "dizzy", "at": 0}], "fx": [{"kind": "flash", "at": 0}, {"kind": "shock", "on": 0, "at": 0}], "ui": [{"kind": "stars", "on": 0, "at": 2}]},
+  {"id": "A6", "at": "Get", "trans": "whip", "set": "scene", "opts": {"kind": "street", "seed": 6, "time": "day", "add": [{"k": "truck", "u": 0.0, "d": 0.5, "v": 22}]}, "cam": "wide", "move": "push", "cast": [{"who": "pip", "pos": "center", "act": "shock", "at": "truck"}]},
+  {"id": "A7", "at": "Survive", "set": "scene", "opts": {"kind": "street", "seed": 6, "time": "day"}, "cam": "medium", "move": "still", "cast": [{"who": "pip", "pos": "center", "act": "dizzy", "at": 0, "face": "dizzy"}], "fx": [{"kind": "shock", "on": 0, "at": 0}], "ui": [{"kind": "stars", "on": 0, "at": 2}]},
+  {"id": "A8", "at": "Eat", "trans": {"kind": "wipe", "shape": "circle"}, "set": "place", "opts": {"kind": "shop", "seed": 8, "sign": "GAS STATION", "night": true}, "cam": "medium", "move": "push", "cast": [{"who": "pip", "pos": "center", "act": "hold", "at": "sushi", "face": "worried"}], "props": [{"kind": "plate", "pos": "hand", "on": 0, "at": "sushi"}]},
+  {"id": "A9", "at": "Somehow", "set": "place", "opts": {"kind": "shop", "seed": 8, "sign": "GAS STATION", "night": true}, "cam": "close", "move": "push", "cast": [{"who": "pip", "pos": "center", "act": "dizzy", "at": "survive", "faces": [[0, "worried"], ["survive", "oops"]]}]},
+  {"id": "A10", "at": "You're", "trans": "whip", "set": "rooftop", "opts": {"red": 0}, "cam": "medium", "move": "zoom-in", "cast": [{"who": "pip", "pos": "center", "act": "point", "at": "superhero", "face": "smug"}], "fx": [{"kind": "sparkles", "on": 0, "w": 500, "h": 420, "at": "superhero"}]},
+  {"id": "A11", "at": "Without", "set": "rooftop", "opts": {"red": 0}, "cam": "close", "move": "still", "cast": [{"who": "pip", "pos": "center", "act": "shrug", "at": "cool", "face": "oops"}]},
+  {"id": "A12", "at": "Your", "trans": "zoom", "set": "scene", "opts": {"kind": "park", "seed": 12}, "cam": "wide", "move": "zoom-out", "cast": [{"who": "pip", "pos": "left", "act": "sad", "at": "gone"}, {"who": "mo", "pos": "far-right", "act": "walk", "from": "center", "at": 0, "until": "gone"}], "ui": [{"kind": "label", "text": "100 YEARS LATER", "pos": "top", "at": 0, "font": "hand", "size": 64}]},
+  {"id": "A13", "at": "Your", "set": "scene", "opts": {"kind": "park", "seed": 12}, "cam": "medium", "move": "pull", "cast": [{"who": "pip", "pos": "left", "act": "sad", "at": 0}, {"who": "mom", "pos": "far-right", "act": "walk", "from": "center", "at": 0, "until": "gone"}]},
+  {"id": "A14", "at": "But", "trans": "push", "set": "place", "opts": {"kind": "living", "seed": 5, "night": true}, "cam": "medium", "move": "crash", "moveAt": "STILL", "on": 0, "cast": [{"who": "pip", "pos": "center", "act": "shock", "at": "STILL", "face": "tired"}], "ui": [{"kind": "tag", "text": "SUBSCRIBED", "mark": "check", "pos": "top", "at": "STILL"}]},
+  {"id": "A15", "at": "And", "trans": "push", "set": "place", "opts": {"kind": "bank", "seed": 7}, "cam": "medium", "move": "push", "cast": [{"who": "pip", "pos": "center", "act": "facepalm", "at": "paying"}], "fx": [{"kind": "rain", "what": "bills", "at": "taxes"}]},
+  {"id": "A16", "at": "Humans", "trans": "zoom", "set": "scene", "opts": {"kind": "mars", "seed": 2}, "cam": "wide", "move": "tilt-down", "cast": [{"who": "pip", "pos": "center", "act": "look", "at": "Mars", "face": "shock"}], "ui": [{"kind": "label", "text": "1,000 YEARS LATER", "pos": "top", "at": 0, "font": "hand", "size": 64}]},
+  {"id": "A17", "at": "Flying", "trans": "push", "set": "scene", "opts": {"kind": "street", "seed": 9, "night": true, "add": [{"k": "car", "fly": true, "h": 520, "v": 3, "u": 0.2, "d": 0.34, "c": "#E2443E"}, {"k": "car", "fly": true, "h": 760, "v": 4, "dir": -1, "u": 0.7, "d": 0.24, "c": "#4AB0D8"}, {"k": "car", "fly": true, "h": 380, "v": 2.4, "u": 0.45, "d": 0.44, "c": "#F2B92E"}, {"k": "car", "fly": true, "h": 950, "v": 5, "u": 0.9, "d": 0.18, "c": "#9A5AA0"}]}, "cam": "wide", "move": "tilt-up", "cast": [{"who": "pip", "pos": "center", "act": "shock", "at": "everywhere", "look": 0.5}]},
+  {"id": "A18", "at": "And", "trans": {"kind": "wipe", "shape": "diagonal"}, "set": "scene", "opts": {"kind": "mars", "seed": 2}, "cam": "medium", "move": "push", "cast": [{"who": "sis", "pos": "left", "s": 0.7, "act": "hold", "at": "asking"}, {"who": "pip", "pos": "right", "act": "shock", "at": "money"}], "ui": [{"kind": "float", "text": "$$$?", "on": 0, "at": "money"}]},
+  {"id": "A19", "at": "Bro", "set": "scene", "opts": {"kind": "mars", "seed": 2}, "cam": "close", "move": "crash", "moveAt": "DON'T", "on": 1, "cast": [{"who": "sis", "pos": "left", "s": 0.7, "act": "idle"}, {"who": "pip", "pos": "right", "act": "talk", "at": 0, "face": "shock"}]},
+  {"id": "A20", "at": "Then", "trans": "zoom", "set": "schematic", "move": "zoom-in", "ui": [{"kind": "count", "to": 5, "dur": 36, "suffix": " BILLION YEARS", "size": 110, "at": "billions"}]},
+  {"id": "A21", "at": "The", "trans": {"kind": "push", "dir": "up"}, "set": "rooftop", "opts": {"red": 1, "sunY": 560}, "cam": "wide", "move": "push", "cast": [{"who": "pip", "pos": "center", "act": "shock", "at": "dies"}], "fx": [{"kind": "flash", "color": "#FF6A4A", "at": "dies"}]},
+  {"id": "A22", "at": "Earth", "trans": "push", "set": "scene", "opts": {"kind": "moon", "seed": 4}, "cam": "wide", "move": "tilt-down", "cast": [{"who": "pip", "pos": "center", "act": "shock", "at": "disappears", "look": 0.5}], "fx": [{"kind": "flash", "at": "disappears"}, {"kind": "shock", "pos": [540, 420], "at": "disappears"}]},
+  {"id": "A23", "at": "The", "trans": "zoom", "set": "scene", "opts": {"kind": "deepspace", "seed": 3}, "cam": "wide", "move": "zoom-out", "dim": 0.35, "cast": [{"who": "pip", "pos": "center", "act": "float", "at": 0}]},
+  {"id": "A24", "at": "But", "set": "scene", "opts": {"kind": "deepspace", "seed": 3}, "cam": "close", "move": "crash", "moveAt": "YOU", "on": 0, "cast": [{"who": "pip", "pos": "center", "act": "float", "at": 0, "face": "shock"}]},
+  {"id": "A25", "at": "You're", "set": "scene", "opts": {"kind": "deepspace", "seed": 3}, "cam": "wide", "move": "zoom-out", "cast": [{"who": "pip", "pos": "center", "act": "float", "at": 0}]},
+  {"id": "A26", "at": "Alone", "set": "scene", "opts": {"kind": "deepspace", "seed": 3}, "cam": "close", "move": "push", "dim": 0.2, "cast": [{"who": "pip", "pos": "center", "act": "float", "at": 0, "face": "worried"}], "on": 0},
+  {"id": "A27", "at": "Forever", "set": "scene", "opts": {"kind": "deepspace", "seed": 3}, "cam": "wide", "move": "pull", "dim": 0.4, "cast": [{"who": "pip", "pos": "center", "act": "float", "at": 0, "face": "tired", "s": 0.45}]},
+  {"id": "A28", "at": "Congratulations", "trans": {"kind": "wipe", "shape": "star"}, "set": "stage", "opts": {"hue": "#3A2A5A"}, "cam": "medium", "move": "push", "cast": [{"who": "pip", "pos": "center", "act": "shrug", "at": 0, "face": "tired"}], "props": [{"kind": "trophy", "pos": "above", "on": 0, "at": 0}], "fx": [{"kind": "rain", "what": "confetti", "at": 0}]},
+  {"id": "A29", "at": "You've", "set": "stage", "opts": {"hue": "#3A2A5A"}, "cam": "medium", "move": "push", "cast": [{"who": "pip", "pos": "center", "act": "idle", "face": "tired"}], "ui": [{"kind": "gauge", "text": "LIFE", "p": 1, "pos": "top", "at": "completed"}]},
+  {"id": "A30", "at": "And", "set": "stage", "opts": {"hue": "#3A2A5A"}, "cam": "close", "move": "crash", "moveAt": "NO", "on": 0, "cast": [{"who": "pip", "pos": "center", "act": "shock", "at": "NO"}], "ui": [{"kind": "tag", "text": "EXIT", "mark": "x", "pos": [540, 250], "at": "EXIT"}]},
+  {"id": "A31", "at": "So", "trans": {"kind": "wipe", "shape": "circle"}, "set": "stage", "opts": {"hue": "#3A2A5A"}, "cam": "wide", "move": "tilt-down", "cast": [{"who": "mo", "pos": "left", "act": "think", "at": "would"}, {"who": "pip", "pos": "center", "act": "float", "at": 0}, {"who": "sis", "pos": "right", "s": 0.7, "act": "shrug", "at": "choose"}], "ui": [{"kind": "title", "line1": "WOULD YOU STILL CHOOSE", "line2": "IMMORTALITY?", "accent": "IMMORTALITY", "size": 96, "at": 0}]}
+ ]
+}

@@ -1,0 +1,19 @@
+S1 t=0.20 luma 0.82 | person1 100% h1% blocked 100% | person2 100% h1% blocked 100%
+  ! S1 t=0.20 person1 hidden behind sphere 22.9x16.0x22.9 at -1.4,66.5,10.8
+  ! S1 t=0.20 person2 hidden behind sphere 22.9x16.0x22.9 at -1.4,66.5,10.8
+S1 t=1.75 luma 0.41 | person1 out | person2 out
+  ! S1 t=1.75 no tagged subject in view
+S1 t=3.30 luma 0.47 | person1 100% h22% | person2 100% h23%
+S2 t=3.70 luma 0.32 | person1 26% h99% | person2 3% h100%
+S2 t=5.00 luma 0.32 | person1 32% h100% | person2 out
+S2 t=6.30 luma 0.33 | person1 26% h100% | person2 out
+S3 t=6.70 luma 0.31 | person1 10% h100% | person2 42% h88%
+S3 t=7.75 luma 0.34 | person1 9% h100% | person2 45% h86%
+S3 t=8.80 luma 0.31 | person1 8% h100% | person2 38% h90%
+S4 t=9.20 luma 0.31 | person1 100% h12% | person2 100% h15% | person3 100% h16%
+S4 t=10.00 luma 0.31 | person1 100% h13% | person2 100% h16% | person3 100% h18%
+S4 t=10.80 luma 0.31 | person1 100% h15% | person2 100% h18% | person3 100% h19%
+S5 t=11.20 luma 0.39 | person1 100% h37% | person2 100% h39% | person3 100% h33%
+S5 t=12.50 luma 0.38 | person1 100% h38% | person2 100% h40% | person3 100% h34%
+S5 t=13.80 luma 0.37 | person1 100% h41% | person2 100% h44% | person3 100% h37%
+15 frames checked, 3 problems

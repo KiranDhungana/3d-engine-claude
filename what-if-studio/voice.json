@@ -1,0 +1,12 @@
+{
+ "engine": "kokoro",
+ "narrator": "af_heart",
+ "speed": 1.0,
+ "cast": {
+  "pip": "am_puck",
+  "mo": "am_fenrir",
+  "sis": "af_nicole",
+  "mom": "af_bella",
+  "suit": "bm_george"
+ }
+}

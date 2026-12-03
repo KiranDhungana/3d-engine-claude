@@ -1,0 +1,93 @@
+# Track only what a fresh machine needs to run the studio.
+# SETUP.bat, KOKORO-SETUP.bat, and the fetch scripts recreate everything below.
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+credentials.json
+
+# Installed dependencies
+node_modules/
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Remotion / build caches
+.remotion/
+*.tsbuildinfo
+npm-debug.log*
+yarn-error.log*
+
+# Rendered episodes, voice tests, QA frames
+what-if-studio/out/
+what-if-studio/library/missing-places.txt
+what-if-studio/library/missing-things.txt
+
+# Reel outputs (source such as reel.py and script.json stays)
+reels/.work/
+reels/**/audio/
+reels/**/stills/
+reels/**/seg/
+reels/**/web/
+reels/**/blender/
+reels/**/people/
+reels/**/models/
+reels/**/*.mp4
+reels/**/*.sheet.jpg
+
+# Old skill snapshots (the live skill is .claude/skills/<name>)
+backup-before-*/
+
+# Kokoro / speech models (first voice run downloads ~330 MB)
+.claude/kit/models/
+.claude/kit/downloads/
+.claude/kit/people/build/
+.claude/kit/people/downloads/
+.claude/kit/people/out/
+
+# Poly Haven models (re-download with library/polyhaven/fetch.py)
+library/polyhaven/*
+!library/polyhaven/fetch.py
+
+# Mixkit documentary sounds (do not redistribute; re-fetch from SOURCES.txt)
+library/sfx-doc/*
+!library/sfx-doc/fetch.py
+!library/sfx-doc/SOURCES.txt
+!library/sfx-doc/mixkit_titles.json
+
+# Third-party mocap pack, not used by the Remotion studio
+/Universal Animation Library 2\[Standard\]/
+/Universal Animation Library 2\[Standard\].zip
+
+# Local backups, patch archives, generated graphs
+/_incoming/
+/graphify-out/
+
+# Generated media and archives anywhere else
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.onnx
+*.zip
+*.7z
+*.rar
+*.txz
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.log

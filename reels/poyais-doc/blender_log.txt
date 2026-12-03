@@ -1,0 +1,1 @@
+SHOT s57 173 frames in 728 s | SHOT s59 108 frames in 576 s | SHOT s60 100 frames in 96 s | SHOT s63 151 frames in 144 s | SHOT s65 156 frames in 849 s | SHOT s67 154 frames in 71 s | SHOT s70 170 frames in 720 s | SHOT s71 154 frames in 175 s | SHOT s72 168 frames in 147 s | SHOT s75 194 frames in 1046 s | SHOT s77 103 frames in 99 s | DONE

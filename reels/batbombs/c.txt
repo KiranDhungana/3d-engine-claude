@@ -1,0 +1,6 @@
+S16 t=34.00 luma 0.49 | person1 37% h90% head 100%
+S16 t=34.50 luma 0.49 | person1 34% h91% head 100%
+S16 t=35.00 luma 0.48 | person1 31% h93% head 99%
+S16 t=35.30 luma 0.49 | person1 29% h95% head 95%
+transitions: 4 in 42 s (S7 whip, S9 zoom, S12 glitch, S15 whip)
+4 frames checked, 0 problems

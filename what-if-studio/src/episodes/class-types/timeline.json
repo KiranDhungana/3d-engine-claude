@@ -1,0 +1,291 @@
+{
+ "slug": "class-types",
+ "title": "TYPES OF PEOPLE IN CLASS",
+ "fps": 30,
+ "total": 604,
+ "segments": [
+  {
+   "shot": "CH1",
+   "a": 0,
+   "b": 35,
+   "t0": 0,
+   "t1": 35,
+   "line": "The teacher hasn't even"
+  },
+  {
+   "shot": "A1",
+   "a": 35,
+   "b": 68,
+   "t0": 0,
+   "t1": 33,
+   "line": "finished the question."
+  },
+  {
+   "shot": "A2",
+   "a": 68,
+   "b": 110,
+   "t0": 0,
+   "t1": 42,
+   "line": "His hand is already up."
+  },
+  {
+   "shot": "A3",
+   "a": 110,
+   "b": 164,
+   "t0": 0,
+   "t1": 54,
+   "line": "Miss, you forgot to give us homework."
+  },
+  {
+   "shot": "A4",
+   "a": 164,
+   "b": 228,
+   "t0": 0,
+   "t1": 64,
+   "line": "Everyone turns around. Slowly."
+  },
+  {
+   "shot": "CH2",
+   "a": 228,
+   "b": 255,
+   "t0": 0,
+   "t1": 27,
+   "line": "He wakes up"
+  },
+  {
+   "shot": "B1",
+   "a": 255,
+   "b": 294,
+   "t0": 0,
+   "t1": 39,
+   "line": "for exactly two things."
+  },
+  {
+   "shot": "B1b",
+   "a": 294,
+   "b": 302,
+   "t0": 0,
+   "t1": 8,
+   "line": "Lunch."
+  },
+  {
+   "shot": "B2",
+   "a": 302,
+   "b": 338,
+   "t0": 0,
+   "t1": 36,
+   "line": "And the bell."
+  },
+  {
+   "shot": "B3",
+   "a": 338,
+   "b": 371,
+   "t0": 0,
+   "t1": 33,
+   "line": "Somehow, he still gets an A."
+  },
+  {
+   "shot": "B4",
+   "a": 371,
+   "b": 407,
+   "t0": 0,
+   "t1": 36,
+   "line": "Nobody knows how."
+  },
+  {
+   "shot": "CH3",
+   "a": 407,
+   "b": 448,
+   "t0": 0,
+   "t1": 41,
+   "line": "He sells pencils"
+  },
+  {
+   "shot": "C1",
+   "a": 448,
+   "b": 478,
+   "t0": 0,
+   "t1": 30,
+   "line": "for two dollars each."
+  },
+  {
+   "shot": "C2",
+   "a": 478,
+   "b": 515,
+   "t0": 0,
+   "t1": 37,
+   "line": "He bought them for twenty cents."
+  },
+  {
+   "shot": "C3",
+   "a": 515,
+   "b": 542,
+   "t0": 0,
+   "t1": 27,
+   "line": "Business is booming."
+  },
+  {
+   "shot": "C4",
+   "a": 542,
+   "b": 604,
+   "t0": 0,
+   "t1": 62,
+   "line": "So, which one are you?"
+  }
+ ],
+ "shots": [
+  {
+   "id": "CH1",
+   "size": "",
+   "key": 26,
+   "len": 35,
+   "first": 0,
+   "line": "The teacher hasn't even",
+   "note": ""
+  },
+  {
+   "id": "A1",
+   "size": "",
+   "key": 24,
+   "len": 33,
+   "first": 35,
+   "line": "finished the question.",
+   "note": ""
+  },
+  {
+   "id": "A2",
+   "size": "",
+   "key": 31,
+   "len": 42,
+   "first": 68,
+   "line": "His hand is already up.",
+   "note": ""
+  },
+  {
+   "id": "A3",
+   "size": "",
+   "key": 40,
+   "len": 54,
+   "first": 110,
+   "line": "Miss, you forgot to give us homework.",
+   "note": ""
+  },
+  {
+   "id": "A4",
+   "size": "",
+   "key": 48,
+   "len": 64,
+   "first": 164,
+   "line": "Everyone turns around. Slowly.",
+   "note": ""
+  },
+  {
+   "id": "CH2",
+   "size": "",
+   "key": 20,
+   "len": 27,
+   "first": 228,
+   "line": "He wakes up",
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "size": "",
+   "key": 29,
+   "len": 39,
+   "first": 255,
+   "line": "for exactly two things.",
+   "note": ""
+  },
+  {
+   "id": "B1b",
+   "size": "",
+   "key": 6,
+   "len": 8,
+   "first": 294,
+   "line": "Lunch.",
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "size": "",
+   "key": 27,
+   "len": 36,
+   "first": 302,
+   "line": "And the bell.",
+   "note": ""
+  },
+  {
+   "id": "B3",
+   "size": "",
+   "key": 24,
+   "len": 33,
+   "first": 338,
+   "line": "Somehow, he still gets an A.",
+   "note": ""
+  },
+  {
+   "id": "B4",
+   "size": "",
+   "key": 27,
+   "len": 36,
+   "first": 371,
+   "line": "Nobody knows how.",
+   "note": ""
+  },
+  {
+   "id": "CH3",
+   "size": "",
+   "key": 30,
+   "len": 41,
+   "first": 407,
+   "line": "He sells pencils",
+   "note": ""
+  },
+  {
+   "id": "C1",
+   "size": "",
+   "key": 22,
+   "len": 30,
+   "first": 448,
+   "line": "for two dollars each.",
+   "note": ""
+  },
+  {
+   "id": "C2",
+   "size": "",
+   "key": 27,
+   "len": 37,
+   "first": 478,
+   "line": "He bought them for twenty cents.",
+   "note": ""
+  },
+  {
+   "id": "C3",
+   "size": "",
+   "key": 20,
+   "len": 27,
+   "first": 515,
+   "line": "Business is booming.",
+   "note": ""
+  },
+  {
+   "id": "C4",
+   "size": "",
+   "key": 46,
+   "len": 62,
+   "first": 542,
+   "line": "So, which one are you?",
+   "note": ""
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "class-types/voice.wav",
+  "sfx": "class-types/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.3918,
+  "music": "class-types/music.wav",
+  "musicVol": 0.08
+ }
+}

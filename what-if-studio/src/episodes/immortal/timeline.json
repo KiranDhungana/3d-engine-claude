@@ -1,0 +1,298 @@
+{
+ "slug": "immortal",
+ "title": "WHAT IF YOU COULDN'T DIE?",
+ "fps": 30,
+ "total": 2054,
+ "segments": [
+  {
+   "shot": "A1",
+   "a": 0,
+   "b": 78,
+   "t0": 0,
+   "t1": 78,
+   "line": "Imagine you wake up tomorrow… and discover you"
+  },
+  {
+   "shot": "A2",
+   "a": 78,
+   "b": 128,
+   "t0": 0,
+   "t1": 50,
+   "line": "CAN'T DIE."
+  },
+  {
+   "shot": "A3",
+   "a": 128,
+   "b": 212,
+   "t0": 0,
+   "t1": 84,
+   "line": "Sounds like the ultimate superpower, right?"
+  },
+  {
+   "shot": "A4",
+   "a": 212,
+   "b": 264,
+   "t0": 0,
+   "t1": 52,
+   "line": "You jump off a skyscraper."
+  },
+  {
+   "shot": "A5",
+   "a": 264,
+   "b": 311,
+   "t0": 0,
+   "t1": 47,
+   "line": "Survive."
+  },
+  {
+   "shot": "A6",
+   "a": 311,
+   "b": 345,
+   "t0": 0,
+   "t1": 34,
+   "line": "Get hit by a truck."
+  },
+  {
+   "shot": "A7",
+   "a": 345,
+   "b": 393,
+   "t0": 0,
+   "t1": 48,
+   "line": "Survive."
+  },
+  {
+   "shot": "A8",
+   "a": 393,
+   "b": 443,
+   "t0": 0,
+   "t1": 50,
+   "line": "Eat gas station sushi."
+  },
+  {
+   "shot": "A9",
+   "a": 443,
+   "b": 497,
+   "t0": 0,
+   "t1": 54,
+   "line": "Somehow… survive."
+  },
+  {
+   "shot": "A10",
+   "a": 497,
+   "b": 538,
+   "t0": 0,
+   "t1": 41,
+   "line": "You're basically a superhero."
+  },
+  {
+   "shot": "A11",
+   "a": 538,
+   "b": 614,
+   "t0": 0,
+   "t1": 76,
+   "line": "Without the cool outfit."
+  },
+  {
+   "shot": "A12",
+   "a": 614,
+   "b": 679,
+   "t0": 0,
+   "t1": 65,
+   "line": "Your friends are gone."
+  },
+  {
+   "shot": "A13",
+   "a": 679,
+   "b": 745,
+   "t0": 0,
+   "t1": 66,
+   "line": "Your family is gone."
+  },
+  {
+   "shot": "A14",
+   "a": 745,
+   "b": 836,
+   "t0": 0,
+   "t1": 91,
+   "line": "But your Netflix subscription? STILL ACTIVE."
+  },
+  {
+   "shot": "A15",
+   "a": 836,
+   "b": 941,
+   "t0": 0,
+   "t1": 105,
+   "line": "And somehow, you're STILL paying taxes."
+  },
+  {
+   "shot": "A16",
+   "a": 941,
+   "b": 1011,
+   "t0": 0,
+   "t1": 70,
+   "line": "Humans are living on Mars."
+  },
+  {
+   "shot": "A17",
+   "a": 1011,
+   "b": 1085,
+   "t0": 0,
+   "t1": 74,
+   "line": "Flying cars are everywhere."
+  },
+  {
+   "shot": "A18",
+   "a": 1085,
+   "b": 1203,
+   "t0": 0,
+   "t1": 118,
+   "line": "And your great- great- great- grandchildren are asking you for money."
+  },
+  {
+   "shot": "A19",
+   "a": 1203,
+   "b": 1274,
+   "t0": 0,
+   "t1": 71,
+   "line": "Bro, I DON'T EVEN KNOW YOUR NAME!"
+  },
+  {
+   "shot": "A20",
+   "a": 1274,
+   "b": 1360,
+   "t0": 0,
+   "t1": 86,
+   "line": "Then, billions of years pass."
+  },
+  {
+   "shot": "A21",
+   "a": 1360,
+   "b": 1423,
+   "t0": 0,
+   "t1": 63,
+   "line": "The Sun dies."
+  },
+  {
+   "shot": "A22",
+   "a": 1423,
+   "b": 1479,
+   "t0": 0,
+   "t1": 56,
+   "line": "Earth disappears."
+  },
+  {
+   "shot": "A23",
+   "a": 1479,
+   "b": 1550,
+   "t0": 0,
+   "t1": 71,
+   "line": "The universe goes dark."
+  },
+  {
+   "shot": "A24",
+   "a": 1550,
+   "b": 1589,
+   "t0": 0,
+   "t1": 39,
+   "line": "But YOU?"
+  },
+  {
+   "shot": "A25",
+   "a": 1589,
+   "b": 1655,
+   "t0": 0,
+   "t1": 66,
+   "line": "You're still floating in space."
+  },
+  {
+   "shot": "A26",
+   "a": 1655,
+   "b": 1711,
+   "t0": 0,
+   "t1": 56,
+   "line": "Alone."
+  },
+  {
+   "shot": "A27",
+   "a": 1711,
+   "b": 1762,
+   "t0": 0,
+   "t1": 51,
+   "line": "Forever."
+  },
+  {
+   "shot": "A28",
+   "a": 1762,
+   "b": 1824,
+   "t0": 0,
+   "t1": 62,
+   "line": "Congratulations."
+  },
+  {
+   "shot": "A29",
+   "a": 1824,
+   "b": 1902,
+   "t0": 0,
+   "t1": 78,
+   "line": "You've officially completed life…"
+  },
+  {
+   "shot": "A30",
+   "a": 1902,
+   "b": 1967,
+   "t0": 0,
+   "t1": 65,
+   "line": "And there's NO EXIT BUTTON."
+  },
+  {
+   "shot": "A31",
+   "a": 1967,
+   "b": 2054,
+   "t0": 0,
+   "t1": 87,
+   "line": "So… would you still choose immortality?"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.1423,
+  "musicVol": 0.0471,
+  "voice": "immortal/voice.wav",
+  "sfx": "immortal/sfx.wav",
+  "music": "immortal/music.wav"
+ },
+ "shots": [
+  {"id": "A1", "size": "", "key": 58, "len": 78, "first": 0, "line": "Imagine you wake up tomorrow… and discover you", "note": ""},
+  {"id": "A2", "size": "", "key": 37, "len": 50, "first": 78, "line": "CAN'T DIE.", "note": ""},
+  {"id": "A3", "size": "", "key": 63, "len": 84, "first": 128, "line": "Sounds like the ultimate superpower, right?", "note": ""},
+  {"id": "A4", "size": "", "key": 39, "len": 52, "first": 212, "line": "You jump off a skyscraper.", "note": ""},
+  {"id": "A5", "size": "", "key": 35, "len": 47, "first": 264, "line": "Survive.", "note": ""},
+  {"id": "A6", "size": "", "key": 25, "len": 34, "first": 311, "line": "Get hit by a truck.", "note": ""},
+  {"id": "A7", "size": "", "key": 36, "len": 48, "first": 345, "line": "Survive.", "note": ""},
+  {"id": "A8", "size": "", "key": 37, "len": 50, "first": 393, "line": "Eat gas station sushi.", "note": ""},
+  {"id": "A9", "size": "", "key": 40, "len": 54, "first": 443, "line": "Somehow… survive.", "note": ""},
+  {"id": "A10", "size": "", "key": 30, "len": 41, "first": 497, "line": "You're basically a superhero.", "note": ""},
+  {"id": "A11", "size": "", "key": 57, "len": 76, "first": 538, "line": "Without the cool outfit.", "note": ""},
+  {"id": "A12", "size": "", "key": 48, "len": 65, "first": 614, "line": "Your friends are gone.", "note": ""},
+  {"id": "A13", "size": "", "key": 49, "len": 66, "first": 679, "line": "Your family is gone.", "note": ""},
+  {"id": "A14", "size": "", "key": 68, "len": 91, "first": 745, "line": "But your Netflix subscription? STILL ACTIVE.", "note": ""},
+  {"id": "A15", "size": "", "key": 78, "len": 105, "first": 836, "line": "And somehow, you're STILL paying taxes.", "note": ""},
+  {"id": "A16", "size": "", "key": 52, "len": 70, "first": 941, "line": "Humans are living on Mars.", "note": ""},
+  {"id": "A17", "size": "", "key": 55, "len": 74, "first": 1011, "line": "Flying cars are everywhere.", "note": ""},
+  {"id": "A18", "size": "", "key": 88, "len": 118, "first": 1085, "line": "And your great- great- great- grandchildren are asking you for money.", "note": ""},
+  {"id": "A19", "size": "", "key": 53, "len": 71, "first": 1203, "line": "Bro, I DON'T EVEN KNOW YOUR NAME!", "note": ""},
+  {"id": "A20", "size": "", "key": 64, "len": 86, "first": 1274, "line": "Then, billions of years pass.", "note": ""},
+  {"id": "A21", "size": "", "key": 47, "len": 63, "first": 1360, "line": "The Sun dies.", "note": ""},
+  {"id": "A22", "size": "", "key": 42, "len": 56, "first": 1423, "line": "Earth disappears.", "note": ""},
+  {"id": "A23", "size": "", "key": 53, "len": 71, "first": 1479, "line": "The universe goes dark.", "note": ""},
+  {"id": "A24", "size": "", "key": 29, "len": 39, "first": 1550, "line": "But YOU?", "note": ""},
+  {"id": "A25", "size": "", "key": 49, "len": 66, "first": 1589, "line": "You're still floating in space.", "note": ""},
+  {"id": "A26", "size": "", "key": 42, "len": 56, "first": 1655, "line": "Alone.", "note": ""},
+  {"id": "A27", "size": "", "key": 38, "len": 51, "first": 1711, "line": "Forever.", "note": ""},
+  {"id": "A28", "size": "", "key": 46, "len": 62, "first": 1762, "line": "Congratulations.", "note": ""},
+  {"id": "A29", "size": "", "key": 58, "len": 78, "first": 1824, "line": "You've officially completed life…", "note": ""},
+  {"id": "A30", "size": "", "key": 48, "len": 65, "first": 1902, "line": "And there's NO EXIT BUTTON.", "note": ""},
+  {"id": "A31", "size": "", "key": 65, "len": 87, "first": 1967, "line": "So… would you still choose immortality?", "note": ""}
+ ]
+}

@@ -1,0 +1,20 @@
+S1 t=0.20 luma 0.47 | person1 11% h100% head 44%
+  ! S1 t=0.20 person1 head cut by the frame edge (44% in)
+  ! S1 t=0.20 person1 mostly out of frame
+S1 t=2.00 luma 0.47 | person1 11% h100% head 43%
+  ! S1 t=2.00 person1 head cut by the frame edge (43% in)
+  ! S1 t=2.00 person1 mostly out of frame
+S1 t=3.80 luma 0.47 | person1 11% h100% head 45%
+  ! S1 t=3.80 person1 head cut by the frame edge (45% in)
+  ! S1 t=3.80 person1 mostly out of frame
+S2 t=4.20 luma 0.29 | person1 20% h100% head 100% light 0.45
+S2 t=6.00 luma 0.27 | person1 20% h100% head 100% light 0.48
+S2 t=7.80 luma 0.29 | person1 19% h100% head 100% light 0.46
+transitions: 0 in 8 s (all cuts)
+hook: 0 picture changes in the first 3 s, first change at 3 s, person h0%, action 0.03, biggest subject h100%
+  ! the first 3 s change picture only 0 times: re-frame the hook subject every ~0.9 s (moves.reframe) or cut sooner
+  ! the first picture change comes at 3 s: the top Shorts change by ~1.5 s (re-frame or cut sooner)
+  ! no person in the first frame (or too small, h0%): cold-open on the hero in the strangest moment of sentence 1 (doing or suffering it), face visible, not an empty object or a wide place
+  ! nothing moves by itself in the first second (action 0.03): the hook must already be happening at t=0 (falling, running, grabbing, reacting), not a still subject with a moving camera
+  note: no loop ending: end the last shot on the hook's subject and framing (the replay then feels seamless) and mark it loop: true
+6 frames checked, 10 problems

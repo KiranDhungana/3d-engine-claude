@@ -1,0 +1,80 @@
+S1 t=0.20 luma 0.45 | person1 7% h100% head 100% light 0.58 | person2 out
+S1 t=1.20 luma 0.57 | person1 11% h88% head 4% | person2 43% h72% head 100% light 0.58
+S1 t=2.20 luma 0.49 | person1 29% h71% head 64% light 0.57 | person2 68% h73% head 100% light 0.60
+S2 t=2.60 luma 0.59 | person1 40% h94% head 58% | person2 46% h53% head 100%
+S2 t=3.88 luma 0.56 | person1 32% h98% head 28% | person2 36% h56% head 100%
+S2 t=5.16 luma 0.56 | person1 22% h100% head 7% | person2 25% h58% head 100% light 0.70
+S3 t=5.56 luma 0.64 | person1 67% h53% head 100%
+S3 t=6.84 luma 0.62 | person1 56% h53% head 100%
+S3 t=8.12 luma 0.73 | person1 22% h23% head 59%
+S4 t=8.52 luma 0.24 | person1 38% h48% head 100% blocked 80% | person2 77% h58% head 100% light 0.41
+S4 t=9.40 luma 0.30 | person1 33% h52% head 100% blocked 80% | person2 70% h60% head 100% light 0.30
+S4 t=10.28 luma 0.29 | person1 29% h55% head 100% blocked 60% | person2 57% h64% head 100% light 0.29
+S5 t=10.68 luma 0.31 | person1 91% h61% head 92% light 0.30 | person2 63% h85% head 90% light 0.37
+S5 t=11.52 luma 0.30 | person1 91% h65% head 91% light 0.32 | person2 57% h87% head 85% light 0.35
+S5 t=12.36 luma 0.30 | person1 89% h66% (camera inside or behind it) head 90% light 0.32 | person2 54% h90% head 84% light 0.39
+S6 t=12.76 luma 0.21 | person1 out | person2 out
+S6 t=13.70 luma 0.32 | person1 68% h100% (camera inside or behind it) head 69% light 0.25 | person2 24% h97% head 63%
+S6 t=14.64 luma 0.32 | person1 63% h100% (camera inside or behind it) head 64% light 0.26 | person2 24% h100% head 58%
+S7 t=15.04 luma 0.36 | person1 42% h100% head 43%
+S7 t=16.17 luma 0.20 | person1 12% h100% head 74% light 0.43
+S7 t=17.30 luma 0.19 | person1 13% h100% head 71% light 0.39
+S8 t=17.70 luma 0.27 | person1 37% h71% head 100% light 0.40
+S8 t=19.11 luma 0.25 | person1 35% h74% head 79% light 0.41
+S8 t=20.52 luma 0.23 | person1 19% h69% head 30%
+S9 t=20.92 luma 0.43 | person1 32% h76% head 84% light 0.41 | person2 45% h53% head 100% light 0.81
+S9 t=21.68 luma 0.43 | person1 30% h78% head 87% light 0.39 | person2 43% h59% head 100% light 0.75
+S9 t=22.44 luma 0.45 | person1 26% h83% head 84% light 0.47 | person2 39% h54% head 100% light 0.82
+S10 t=22.84 luma 0.46 | person1 26% h100% head 76% light 0.49 | person2 44% h56% head 100% light 0.77
+S10 t=23.68 luma 0.43 | person1 26% h100% head 86% light 0.49 | person2 39% h57% head 100% light 0.73
+S10 t=24.52 luma 0.41 | person1 22% h100% head 95% | person2 34% h62% head 100% light 0.67
+S11 t=24.92 luma 0.09 | car1 29% h33% | person1 26% h14% head 0% | person2 out
+S11 t=26.06 luma 0.17 | car1 out | person1 100% h58% head 100% light 0.48 | person2 out
+S11 t=27.20 luma 0.19 | car1 out | person1 93% h56% head 100% light 0.61 | person2 out
+S12 t=27.60 luma 0.12 | car1 10% h22% | person1 50% h13% head 0% | person2 out
+S12 t=28.38 luma 0.35 | car1 out | person1 out | person2 6% h100% head 100% light 0.52
+S12 t=29.16 luma 0.36 | car1 out | person1 out | person2 14% h95% head 100% light 0.61
+S13 t=29.56 luma 0.30 | person1 61% h45% head 100%
+S13 t=30.63 luma 0.30 | person1 40% h44% head 80% light 0.45
+S13 t=31.70 luma 0.29 | person1 33% h43% head 63% light 0.41
+S14 t=32.10 luma 0.37 | person1 90% h25% head 100% light 0.45
+S14 t=33.25 luma 0.37 | person1 88% h28% head 100% light 0.41
+S14 t=34.40 luma 0.36 | person1 88% h31% head 100% light 0.47
+S15 t=34.80 luma 0.38 | person1 100% h28% head 100% light 0.43
+S15 t=35.34 luma 0.37 | person1 100% h28% head 100% light 0.42
+S15 t=35.88 luma 0.37 | person1 100% h26% head 100%
+S16 t=36.28 luma 0.44 | person1 25% h58% head 96% | person2 60% h75% head 100% light 0.54 blocked 80% | person3 96% h63% head 100% light 0.56 | person4 out
+S16 t=37.39 luma 0.45 | person1 23% h59% head 98% | person2 56% h76% head 100% light 0.54 blocked 80% | person3 91% h64% head 100% light 0.57 | person4 out
+S16 t=38.50 luma 0.44 | person1 20% h59% head 99% | person2 52% h77% head 95% light 0.53 blocked 60% | person3 87% h64% head 100% light 0.57 | person4 out
+S17 t=38.90 luma 0.39 | person1 50% h60% head 100% light 0.62 | person2 out | person3 out | person4 out
+S17 t=39.99 luma 0.38 | person1 38% h63% head 100% light 0.65 | person2 out | person3 out | person4 out
+S17 t=41.08 luma 0.38 | person1 16% h70% head 100% light 0.64 | person2 out | person3 out | person4 out
+S18 t=41.48 luma 0.22 | person1 65% h69% head 100% light 0.47 | person2 8% h13% head 0%
+S18 t=42.54 luma 0.23 | person1 67% h70% head 100% light 0.48 | person2 8% h12% head 0%
+S18 t=43.60 luma 0.21 | person1 66% h71% head 100% light 0.48 | person2 9% h13% head 0%
+S19 t=44.00 luma 0.29 | person1 38% h81% head 100% light 0.25 | person2 16% h37% head 100% | person3 out | person4 out | person5 out | person6 out
+S19 t=44.90 luma 0.29 | person1 33% h85% head 100% light 0.25 | person2 12% h36% head 89% | person3 out | person4 out | person5 out | person6 out
+S19 t=45.80 luma 0.30 | person1 29% h89% head 100% light 0.26 | person2 9% h38% head 75% | person3 out | person4 25% h15% head 26% | person5 100% h15% head 100% | person6 100% h13% head 100% blocked 60%
+S20 t=46.20 luma 0.58 | person1 100% h63% head 100% light 0.69 | person2 91% h41% head 100% light 0.65 | person3 100% h31% head 100% light 0.73
+S20 t=47.52 luma 0.56 | person1 29% h51% head 100% light 0.65 | person2 out | person3 out
+S20 t=48.84 luma 0.54 | person1 34% h48% head 100% light 0.63 | person2 out | person3 out
+S21 t=49.24 luma 0.53 | person1 46% h74% head 100%
+S21 t=49.72 luma 0.56 | person1 42% h68% head 100% light 0.60
+S21 t=50.20 luma 0.54 | person1 36% h70% head 100% light 0.59
+S22 t=50.60 luma 0.60 | person1 69% h44% head 100% light 0.65 | person2 60% h68% head 100% light 0.61
+S22 t=51.48 luma 0.61 | person1 59% h47% head 100% | person2 57% h68% head 100% light 0.61
+S22 t=52.36 luma 0.62 | person1 49% h48% head 100% light 0.56 | person2 52% h69% head 100% light 0.64
+S23 t=52.76 luma 0.57 | person1 49% h72% head 100% light 0.56
+S23 t=53.92 luma 0.59 | person1 51% h75% head 100% light 0.63
+S23 t=55.08 luma 0.63 | person1 30% h87% head 100% light 0.54
+S24 t=55.48 luma 0.54 | person1 9% h74% head 0% | person2 37% h71% head 100% light 0.59
+S24 t=56.55 luma 0.56 | person1 9% h77% head 0% | person2 31% h75% head 100% light 0.59
+S24 t=57.63 luma 0.45 | person1 7% h100% head 88% light 0.56 | person2 out
+transitions: 4 in 58 s (S2 whip, S4 whip, S9 whip, S20 glitch)
+  note: S11 whip plays as a cut (too soon after the last one)
+  note: S13 whip plays as a cut (whip limit reached)
+  note: S16 whip plays as a cut (whip limit reached)
+  note: S18 whip plays as a cut (whip limit reached)
+  note: S21 whip plays as a cut (too soon after the last one)
+hook: 3 picture changes in the first 3 s, first change at 0.87 s, person h100%, action 0.19, biggest subject h100% (marked hook shot), loops
+72 frames checked, 0 problems

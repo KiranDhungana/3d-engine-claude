@@ -1,0 +1,7 @@
+<!doctype html><html><body>
+<script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }</script>
+<script type="module">
+import { mapTex, noteTex, bondTex, bookTex } from './src/poyais.js';
+const out = {}; for (const [k, f] of Object.entries({ map: mapTex, note: noteTex, bond: bondTex, book: bookTex })) { const t = f(); out[k] = (t.image || t.source.data).toDataURL('image/png'); }
+window.TEX = out;
+</script></body></html>

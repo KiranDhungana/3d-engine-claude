@@ -1,0 +1,2035 @@
+{
+ "shots": {
+  "S1": {
+   "set": "place",
+   "opts": {
+    "kind": "living",
+    "seed": 5
+   },
+   "cam": "medium",
+   "move": "crash",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "cheer",
+     "at": 43,
+     "faces": [
+      [
+       0,
+       "shock"
+      ],
+      [
+       43,
+       "happy"
+      ]
+     ],
+     "glint": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "cash",
+     "pos": "left",
+     "n": 8,
+     "at": 86
+    }
+   ],
+   "ui": [
+    {
+     "kind": "label",
+     "text": "$1,000,000,000",
+     "pos": "top",
+     "at": 43,
+     "size": 70
+    }
+   ],
+   "moveAt": 43,
+   "on": 0,
+   "fx": [
+    {
+     "kind": "rain",
+     "what": "cash",
+     "at": 86
+    }
+   ]
+  },
+  "S2": {
+   "set": "bedroom",
+   "opts": {
+    "lamp": 1,
+    "clock": "9:41"
+   },
+   "cam": "medium",
+   "move": "pull",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "sad",
+     "at": 30
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "pos": "hand",
+     "on": 0,
+     "text": "BANK"
+    }
+   ],
+   "ui": [
+    {
+     "kind": "label",
+     "text": "$14",
+     "pos": "top",
+     "at": 33,
+     "size": 110,
+     "color": "#FF6A6A"
+    }
+   ]
+  },
+  "S3": {
+   "set": "rooftop",
+   "cam": "medium",
+   "move": "tilt-down",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "cool",
+     "at": 23
+    }
+   ],
+   "fx": [
+    {
+     "kind": "rain",
+     "what": "cash",
+     "at": 23
+    }
+   ]
+  },
+  "S4": {
+   "set": "rooftop",
+   "cam": "close",
+   "move": "push",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "shrug",
+     "at": 14,
+     "face": "oops"
+    }
+   ]
+  },
+  "S5": {
+   "set": "place",
+   "opts": {
+    "kind": "bank",
+    "seed": 7
+   },
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "left",
+     "act": "point",
+     "at": 22
+    },
+    {
+     "who": "suit",
+     "pos": "right",
+     "act": "idle"
+    }
+   ],
+   "props": [
+    {
+     "kind": "cash",
+     "pos": "center",
+     "n": 6,
+     "at": 27
+    }
+   ],
+   "move": "zoom-out"
+  },
+  "S6": {
+   "set": "schematic",
+   "move": "zoom-in",
+   "ui": [
+    {
+     "kind": "bars",
+     "items": [
+      [
+       "JACKPOT",
+       1000
+      ],
+      [
+       "LUMP SUM",
+       500
+      ]
+     ],
+     "unit": "$M",
+     "hi": 1,
+     "at": 19
+    }
+   ]
+  },
+  "S7": {
+   "set": "place",
+   "opts": {
+    "kind": "bank",
+    "seed": 7
+   },
+   "cam": "medium",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "left",
+     "act": "shock",
+     "at": 5
+    },
+    {
+     "who": "suit",
+     "pos": "right",
+     "act": "walk",
+     "at": 0,
+     "until": 5
+    }
+   ],
+   "props": [
+    {
+     "kind": "paper",
+     "pos": "hand",
+     "on": 1
+    }
+   ],
+   "ui": [
+    {
+     "kind": "label",
+     "text": "-37% TAX",
+     "pos": "bottom",
+     "at": 5,
+     "color": "#FF6A6A"
+    }
+   ],
+   "move": "push",
+   "fx": [
+    {
+     "kind": "rain",
+     "what": "bills",
+     "at": 5
+    }
+   ],
+   "rim": "red"
+  },
+  "S8": {
+   "set": "place",
+   "opts": {
+    "kind": "bank",
+    "seed": 7
+   },
+   "cam": "close",
+   "move": "crash",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "left",
+     "act": "talk",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "moveAt": 2,
+   "on": 0,
+   "rim": "red"
+  },
+  "S9": {
+   "set": "place",
+   "opts": {
+    "kind": "office",
+    "seed": 22
+   },
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "left",
+     "act": "cheer",
+     "at": 26
+    },
+    {
+     "who": "suit",
+     "pos": "right",
+     "act": "shock",
+     "at": 42
+    }
+   ],
+   "props": [
+    {
+     "kind": "papers",
+     "pos": "left",
+     "n": 5,
+     "at": 26
+    }
+   ],
+   "move": "zoom-out"
+  },
+  "S10": {
+   "set": "place",
+   "opts": {
+    "kind": "office",
+    "seed": 22
+   },
+   "cam": "medium",
+   "on": 1,
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "left",
+     "act": "cool",
+     "at": 0
+    },
+    {
+     "who": "suit",
+     "pos": "right",
+     "act": "look",
+     "face": "worried"
+    }
+   ]
+  },
+  "S11": {
+   "set": "place",
+   "opts": {
+    "kind": "office",
+    "seed": 22
+   },
+   "cam": "close",
+   "on": 1,
+   "move": "push",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "left",
+     "act": "idle"
+    },
+    {
+     "who": "suit",
+     "pos": "right",
+     "act": "talk",
+     "at": 0,
+     "face": "worried"
+    }
+   ]
+  },
+  "S12": {
+   "set": "place",
+   "opts": {
+    "kind": "office",
+    "seed": 22
+   },
+   "cam": "close",
+   "on": 0,
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "left",
+     "act": "shrug",
+     "at": 39,
+     "face": "cool"
+    },
+    {
+     "who": "suit",
+     "pos": "right",
+     "act": "idle"
+    }
+   ],
+   "move": "crash",
+   "moveAt": 39
+  },
+  "S13": {
+   "set": "place",
+   "opts": {
+    "kind": "office",
+    "seed": 22
+   },
+   "cam": "medium",
+   "move": "pull",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "left",
+     "act": "point",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "pip",
+     "pos": "right",
+     "act": "point",
+     "at": 9,
+     "face": "smug"
+    }
+   ],
+   "ui": [
+    {
+     "kind": "label",
+     "text": "x2",
+     "at": 9,
+     "pos": "top",
+     "size": 110
+    }
+   ]
+  },
+  "S14": {
+   "set": "place",
+   "opts": {
+    "kind": "living",
+    "seed": 5
+   },
+   "cam": "medium",
+   "move": "push",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "phone",
+     "at": 0,
+     "faces": [
+      [
+       29,
+       "shock"
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "heart",
+     "pos": "above",
+     "on": 0,
+     "at": 57
+    }
+   ],
+   "ui": [
+    {
+     "kind": "toast",
+     "text": "Hey stranger ❤️",
+     "pos": "top",
+     "at": 50
+    }
+   ]
+  },
+  "S15": {
+   "set": "place",
+   "opts": {
+    "kind": "living",
+    "seed": 5
+   },
+   "cam": "medium",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "left",
+     "act": "idle",
+     "face": "worried"
+    },
+    {
+     "who": "mo",
+     "pos": "right",
+     "act": "talk",
+     "at": 23
+    }
+   ],
+   "ui": [
+    {
+     "kind": "label",
+     "text": "$50,000",
+     "pos": "top",
+     "at": 30
+    }
+   ],
+   "move": "pan-r"
+  },
+  "S16": {
+   "set": "place",
+   "opts": {
+    "kind": "living",
+    "seed": 5
+   },
+   "cam": "medium",
+   "on": 1,
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "left",
+     "act": "idle",
+     "face": "tired"
+    },
+    {
+     "who": "suit",
+     "pos": "right",
+     "act": "point",
+     "at": 38,
+     "face": "smug"
+    }
+   ],
+   "props": [
+    {
+     "kind": "bulb",
+     "pos": "above",
+     "on": 1,
+     "at": 56
+    }
+   ]
+  },
+  "S17": {
+   "set": "place",
+   "opts": {
+    "kind": "restaurant",
+    "seed": 9,
+    "sign": "WATER ONLY"
+   },
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "suit",
+     "pos": "center-left",
+     "act": "cheer",
+     "at": 14
+    },
+    {
+     "who": "pip",
+     "pos": "right",
+     "act": "look"
+    }
+   ],
+   "props": [
+    {
+     "kind": "mug",
+     "pos": "left",
+     "at": 42
+    }
+   ],
+   "move": "zoom-out"
+  },
+  "S18": {
+   "set": "place",
+   "opts": {
+    "kind": "restaurant",
+    "seed": 9,
+    "sign": "WATER ONLY"
+   },
+   "cam": "close",
+   "on": 1,
+   "move": "crash",
+   "cast": [
+    {
+     "who": "suit",
+     "pos": "center-left",
+     "act": "idle"
+    },
+    {
+     "who": "pip",
+     "pos": "right",
+     "act": "facepalm",
+     "at": 0
+    }
+   ],
+   "moveAt": 2
+  },
+  "S19": {
+   "set": "scene",
+   "opts": {
+    "kind": "parking",
+    "seed": 3,
+    "time": "day",
+    "add": [
+     {
+      "k": "sportscar",
+      "u": 0.58,
+      "d": 0.5
+     }
+    ]
+   },
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "left",
+     "act": "cool",
+     "at": 14
+    }
+   ],
+   "move": "zoom-out",
+   "fx": [
+    {
+     "kind": "sparkles",
+     "at": 14,
+     "w": 420,
+     "h": 200,
+     "pos": [
+      820,
+      1290
+     ]
+    }
+   ]
+  },
+  "S20": {
+   "set": "scene",
+   "opts": {
+    "kind": "airfield",
+    "seed": 4,
+    "time": "day"
+   },
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center-left",
+     "act": "run",
+     "at": 0,
+     "from": "far-left",
+     "until": 22,
+     "face": "happy"
+    }
+   ],
+   "move": "track",
+   "on": 0
+  },
+  "S21": {
+   "set": "scene",
+   "opts": {
+    "kind": "estate",
+    "seed": 5,
+    "time": "day"
+   },
+   "cam": "wide",
+   "move": "zoom-out",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "cheer",
+     "at": 8
+    }
+   ]
+  },
+  "S22": {
+   "set": "place",
+   "opts": {
+    "kind": "living",
+    "seed": 40,
+    "crowd": 0,
+    "night": true
+   },
+   "cam": "wide",
+   "move": "pull",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "shrug",
+     "at": 20,
+     "face": "worried"
+    }
+   ]
+  },
+  "S23": {
+   "set": "place",
+   "opts": {
+    "kind": "living",
+    "seed": 5,
+    "night": true
+   },
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "sleep",
+     "at": 15
+    }
+   ],
+   "props": [
+    {
+     "kind": "pizzabox",
+     "pos": "left",
+     "at": 9
+    },
+    {
+     "kind": "pizzabox",
+     "pos": "right",
+     "at": 15
+    }
+   ]
+  },
+  "S24": {
+   "set": "place",
+   "opts": {
+    "kind": "living",
+    "seed": 5,
+    "night": true
+   },
+   "cam": "medium",
+   "move": "push",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "phone",
+     "at": 41
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "pos": "hand",
+     "on": 0,
+     "text": "ADVISOR",
+     "at": 41
+    }
+   ]
+  },
+  "S25": {
+   "set": "place",
+   "opts": {
+    "kind": "office",
+    "seed": 22,
+    "night": true
+   },
+   "cam": "close",
+   "on": 0,
+   "move": "push",
+   "cast": [
+    {
+     "who": "suit",
+     "pos": "center",
+     "act": "phone",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "ui": [
+    {
+     "kind": "label",
+     "text": "$80,000,000",
+     "pos": "top",
+     "at": 31,
+     "color": "#FF6A6A"
+    }
+   ]
+  },
+  "S26": {
+   "set": "place",
+   "opts": {
+    "kind": "living",
+    "seed": 5,
+    "night": true
+   },
+   "cam": "close",
+   "move": "crash",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "shock",
+     "at": 40
+    }
+   ],
+   "ui": [
+    {
+     "kind": "stars",
+     "on": 0,
+     "at": 48
+    }
+   ],
+   "moveAt": 40,
+   "on": 0
+  },
+  "S27": {
+   "set": "place",
+   "opts": {
+    "kind": "office",
+    "seed": 22,
+    "night": true
+   },
+   "cam": "close",
+   "on": 0,
+   "move": "still",
+   "cast": [
+    {
+     "who": "suit",
+     "pos": "center",
+     "act": "phone",
+     "at": 0,
+     "face": "tired"
+    }
+   ]
+  },
+  "S28": {
+   "set": "place",
+   "opts": {
+    "kind": "living",
+    "seed": 5,
+    "night": true
+   },
+   "cam": "wide",
+   "move": "zoom-out",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "facepalm",
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "kind": "pizzabox",
+     "pos": "far-left",
+     "at": 0
+    },
+    {
+     "kind": "pizzabox",
+     "pos": "left",
+     "at": 3
+    },
+    {
+     "kind": "box",
+     "pos": 0.6,
+     "at": 6
+    },
+    {
+     "kind": "pizzabox",
+     "pos": "far-right",
+     "at": 9
+    }
+   ]
+  },
+  "S29": {
+   "set": "scene",
+   "opts": {
+    "kind": "street",
+    "seed": 6,
+    "night": true
+   },
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "walk",
+     "at": 0,
+     "until": 32,
+     "face": "tired",
+     "from": "far-left"
+    }
+   ],
+   "move": "track",
+   "on": 0
+  },
+  "S30": {
+   "set": "place",
+   "opts": {
+    "kind": "shop",
+    "seed": 8,
+    "sign": "GAS STATION",
+    "night": true
+   },
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "idle",
+     "face": "tired"
+    }
+   ],
+   "move": "zoom-out"
+  },
+  "S31": {
+   "set": "place",
+   "opts": {
+    "kind": "shop",
+    "seed": 8,
+    "sign": "GAS STATION",
+    "night": true
+   },
+   "cam": "medium",
+   "move": "push",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "hold",
+     "at": 27,
+     "face": "smug"
+    }
+   ],
+   "props": [
+    {
+     "kind": "paper",
+     "pos": "hand",
+     "on": 0,
+     "text": "LOTTO",
+     "at": 53
+    }
+   ]
+  },
+  "S32": {
+   "set": "place",
+   "opts": {
+    "kind": "shop",
+    "seed": 8,
+    "sign": "GAS STATION",
+    "night": true
+   },
+   "cam": "close",
+   "move": "still",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "think",
+     "at": 0
+    }
+   ]
+  },
+  "S33": {
+   "set": "place",
+   "opts": {
+    "kind": "shop",
+    "seed": 8,
+    "sign": "GAS STATION",
+    "night": true
+   },
+   "cam": "close",
+   "move": "crash",
+   "cast": [
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "cool",
+     "at": 26,
+     "glint": 1
+    }
+   ],
+   "ui": [
+    {
+     "kind": "sparkle",
+     "on": 0,
+     "at": 47
+    }
+   ],
+   "moveAt": 26
+  },
+  "S34": {
+   "set": "stage",
+   "opts": {
+    "hue": "#3A2A5A"
+   },
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "mo",
+     "pos": "left",
+     "act": "shrug",
+     "at": 21
+    },
+    {
+     "who": "pip",
+     "pos": "center",
+     "act": "cool",
+     "at": 0
+    },
+    {
+     "who": "suit",
+     "pos": "right",
+     "act": "think",
+     "at": 30
+    }
+   ],
+   "ui": [
+    {
+     "kind": "title",
+     "line1": "WOULD YOU SURVIVE WINNING",
+     "line2": "THE POWERBALL? 💀",
+     "accent": "POWERBALL",
+     "size": 96,
+     "at": 0
+    }
+   ],
+   "move": "tilt-down"
+  }
+ },
+ "looks": {
+  "tax": {
+   "preset": "red"
+  }
+ },
+ "chapters": [],
+ "format": "portrait",
+ "captions": [
+  [
+   0,
+   24,
+   [
+    [
+     "POV:",
+     0
+    ]
+   ]
+  ],
+  [
+   24,
+   40,
+   [
+    [
+     "You",
+     24
+    ],
+    [
+     "just",
+     31
+    ],
+    [
+     "won",
+     35
+    ]
+   ]
+  ],
+  [
+   40,
+   61,
+   [
+    [
+     "the",
+     40
+    ],
+    [
+     "ONE",
+     43
+    ],
+    [
+     "BILLION",
+     51
+    ]
+   ]
+  ],
+  [
+   61,
+   109,
+   [
+    [
+     "DOLLAR",
+     61
+    ],
+    [
+     "Powerball",
+     61
+    ],
+    [
+     "jackpot.",
+     86
+    ]
+   ]
+  ],
+  [
+   109,
+   132,
+   [
+    [
+     "Yesterday,",
+     109
+    ]
+   ]
+  ],
+  [
+   132,
+   154,
+   [
+    [
+     "you",
+     132
+    ],
+    [
+     "had",
+     137
+    ],
+    [
+     "$14",
+     140
+    ]
+   ]
+  ],
+  [
+   154,
+   178,
+   [
+    [
+     "in",
+     154
+    ],
+    [
+     "your",
+     172
+    ],
+    [
+     "bank",
+     173
+    ]
+   ]
+  ],
+  [
+   178,
+   194,
+   [
+    [
+     "account.",
+     178
+    ]
+   ]
+  ],
+  [
+   194,
+   209,
+   [
+    [
+     "Today?",
+     194
+    ]
+   ]
+  ],
+  [
+   209,
+   232,
+   [
+    [
+     "You're",
+     209
+    ],
+    [
+     "a",
+     212
+    ],
+    [
+     "BILLIONAIRE.",
+     215
+    ]
+   ]
+  ],
+  [
+   232,
+   244,
+   [
+    [
+     "Well…",
+     232
+    ]
+   ]
+  ],
+  [
+   244,
+   263,
+   [
+    [
+     "almost.",
+     244
+    ]
+   ]
+  ],
+  [
+   263,
+   283,
+   [
+    [
+     "You",
+     263
+    ],
+    [
+     "choose",
+     271
+    ],
+    [
+     "the",
+     276
+    ]
+   ]
+  ],
+  [
+   283,
+   304,
+   [
+    [
+     "lump",
+     283
+    ],
+    [
+     "sum.",
+     288
+    ]
+   ]
+  ],
+  [
+   304,
+   321,
+   [
+    [
+     "Suddenly,",
+     304
+    ]
+   ]
+  ],
+  [
+   321,
+   341,
+   [
+    [
+     "half",
+     321
+    ],
+    [
+     "your",
+     324
+    ],
+    [
+     "jackpot",
+     329
+    ]
+   ]
+  ],
+  [
+   341,
+   358,
+   [
+    [
+     "disappears.",
+     341
+    ]
+   ]
+  ],
+  [
+   358,
+   389,
+   [
+    [
+     "Then",
+     358
+    ],
+    [
+     "taxes",
+     361
+    ],
+    [
+     "arrive.",
+     368
+    ]
+   ]
+  ],
+  [
+   389,
+   403,
+   [
+    [
+     "BRO,",
+     389
+    ]
+   ]
+  ],
+  [
+   403,
+   414,
+   [
+    [
+     "I",
+     403
+    ],
+    [
+     "HAVEN'T",
+     406
+    ],
+    [
+     "EVEN",
+     412
+    ]
+   ]
+  ],
+  [
+   414,
+   454,
+   [
+    [
+     "BOUGHT",
+     414
+    ],
+    [
+     "ANYTHING",
+     421
+    ],
+    [
+     "YET!",
+     427
+    ]
+   ]
+  ],
+  [
+   454,
+   489,
+   [
+    [
+     "You",
+     454
+    ],
+    [
+     "immediately",
+     468
+    ],
+    [
+     "quit",
+     478
+    ]
+   ]
+  ],
+  [
+   489,
+   512,
+   [
+    [
+     "your",
+     489
+    ],
+    [
+     "job.",
+     494
+    ]
+   ]
+  ],
+  [
+   512,
+   535,
+   [
+    [
+     "Your",
+     512
+    ],
+    [
+     "boss",
+     514
+    ],
+    [
+     "says,",
+     519
+    ]
+   ]
+  ],
+  [
+   535,
+   572,
+   [
+    [
+     "\"Who's",
+     535
+    ],
+    [
+     "gonna",
+     552
+    ],
+    [
+     "replace",
+     557
+    ]
+   ]
+  ],
+  [
+   572,
+   601,
+   [
+    [
+     "you?\"",
+     572
+    ]
+   ]
+  ],
+  [
+   601,
+   632,
+   [
+    [
+     "You",
+     601
+    ],
+    [
+     "say,",
+     619
+    ]
+   ]
+  ],
+  [
+   632,
+   641,
+   [
+    [
+     "\"I",
+     632
+    ],
+    [
+     "DON'T",
+     634
+    ],
+    [
+     "KNOW.",
+     638
+    ]
+   ]
+  ],
+  [
+   641,
+   658,
+   [
+    [
+     "BUY",
+     641
+    ],
+    [
+     "TWO",
+     648
+    ],
+    [
+     "OF",
+     654
+    ]
+   ]
+  ],
+  [
+   658,
+   676,
+   [
+    [
+     "ME!\"",
+     658
+    ]
+   ]
+  ],
+  [
+   676,
+   700,
+   [
+    [
+     "Suddenly,",
+     676
+    ]
+   ]
+  ],
+  [
+   700,
+   724,
+   [
+    [
+     "your",
+     700
+    ],
+    [
+     "ex",
+     703
+    ],
+    [
+     "texts,",
+     706
+    ]
+   ]
+  ],
+  [
+   724,
+   760,
+   [
+    [
+     "\"Hey",
+     724
+    ],
+    [
+     "stranger ❤️\"",
+     731
+    ],
+    [
+     "Your",
+     748
+    ]
+   ]
+  ],
+  [
+   760,
+   812,
+   [
+    [
+     "cousin",
+     760
+    ],
+    [
+     "needs",
+     769
+    ],
+    [
+     "$50,000.",
+     776
+    ]
+   ]
+  ],
+  [
+   812,
+   844,
+   [
+    [
+     "Your",
+     812
+    ],
+    [
+     "uncle",
+     830
+    ],
+    [
+     "has",
+     837
+    ]
+   ]
+  ],
+  [
+   844,
+   866,
+   [
+    [
+     "a",
+     844
+    ],
+    [
+     "genius",
+     848
+    ],
+    [
+     "business",
+     856
+    ]
+   ]
+  ],
+  [
+   866,
+   891,
+   [
+    [
+     "idea.",
+     866
+    ]
+   ]
+  ],
+  [
+   891,
+   910,
+   [
+    [
+     "It's",
+     891
+    ],
+    [
+     "a",
+     900
+    ],
+    [
+     "restaurant…",
+     903
+    ]
+   ]
+  ],
+  [
+   910,
+   940,
+   [
+    [
+     "that",
+     910
+    ],
+    [
+     "only",
+     926
+    ],
+    [
+     "sells",
+     931
+    ]
+   ]
+  ],
+  [
+   940,
+   963,
+   [
+    [
+     "WATER.",
+     940
+    ]
+   ]
+  ],
+  [
+   963,
+   975,
+   [
+    [
+     "You",
+     963
+    ],
+    [
+     "buy",
+     966
+    ],
+    [
+     "a",
+     970
+    ]
+   ]
+  ],
+  [
+   975,
+   1000,
+   [
+    [
+     "Lamborghini.",
+     975
+    ]
+   ]
+  ],
+  [
+   1000,
+   1038,
+   [
+    [
+     "A",
+     1000
+    ],
+    [
+     "private",
+     1014
+    ],
+    [
+     "jet.",
+     1020
+    ]
+   ]
+  ],
+  [
+   1038,
+   1063,
+   [
+    [
+     "A",
+     1038
+    ],
+    [
+     "mansion",
+     1044
+    ],
+    [
+     "with",
+     1053
+    ]
+   ]
+  ],
+  [
+   1063,
+   1098,
+   [
+    [
+     "27",
+     1063
+    ],
+    [
+     "bathrooms.",
+     1073
+    ]
+   ]
+  ],
+  [
+   1098,
+   1110,
+   [
+    [
+     "BRO,",
+     1098
+    ]
+   ]
+  ],
+  [
+   1110,
+   1138,
+   [
+    [
+     "YOU",
+     1110
+    ],
+    [
+     "LIVE",
+     1113
+    ],
+    [
+     "ALONE!",
+     1116
+    ]
+   ]
+  ],
+  [
+   1138,
+   1172,
+   [
+    [
+     "Three",
+     1138
+    ],
+    [
+     "months",
+     1145
+    ],
+    [
+     "later…",
+     1151
+    ]
+   ]
+  ],
+  [
+   1172,
+   1211,
+   [
+    [
+     "Your",
+     1172
+    ],
+    [
+     "financial",
+     1186
+    ],
+    [
+     "advisor",
+     1194
+    ]
+   ]
+  ],
+  [
+   1211,
+   1232,
+   [
+    [
+     "calls.",
+     1211
+    ]
+   ]
+  ],
+  [
+   1232,
+   1251,
+   [
+    [
+     "\"Sir,",
+     1232
+    ]
+   ]
+  ],
+  [
+   1251,
+   1277,
+   [
+    [
+     "you've",
+     1251
+    ],
+    [
+     "spent",
+     1253
+    ],
+    [
+     "$80",
+     1261
+    ]
+   ]
+  ],
+  [
+   1277,
+   1296,
+   [
+    [
+     "million.\"",
+     1277
+    ]
+   ]
+  ],
+  [
+   1296,
+   1334,
+   [
+    [
+     "You",
+     1296
+    ],
+    [
+     "say,",
+     1321
+    ]
+   ]
+  ],
+  [
+   1334,
+   1362,
+   [
+    [
+     "\"ON",
+     1334
+    ],
+    [
+     "WHAT?!\"",
+     1342
+    ]
+   ]
+  ],
+  [
+   1362,
+   1401,
+   [
+    [
+     "He",
+     1362
+    ],
+    [
+     "says,",
+     1388
+    ]
+   ]
+  ],
+  [
+   1401,
+   1446,
+   [
+    [
+     "\"Mostly",
+     1401
+    ],
+    [
+     "DOORDASH.\"",
+     1415
+    ]
+   ]
+  ],
+  [
+   1446,
+   1494,
+   [
+    [
+     "One",
+     1446
+    ],
+    [
+     "year",
+     1470
+    ],
+    [
+     "later…",
+     1476
+    ]
+   ]
+  ],
+  [
+   1494,
+   1533,
+   [
+    [
+     "You're",
+     1494
+    ],
+    [
+     "standing",
+     1516
+    ],
+    [
+     "at",
+     1524
+    ]
+   ]
+  ],
+  [
+   1533,
+   1562,
+   [
+    [
+     "a",
+     1533
+    ],
+    [
+     "gas",
+     1533
+    ],
+    [
+     "station.",
+     1538
+    ]
+   ]
+  ],
+  [
+   1562,
+   1613,
+   [
+    [
+     "Buying",
+     1562
+    ],
+    [
+     "another",
+     1587
+    ],
+    [
+     "Powerball",
+     1598
+    ]
+   ]
+  ],
+  [
+   1613,
+   1630,
+   [
+    [
+     "ticket.",
+     1613
+    ]
+   ]
+  ],
+  [
+   1630,
+   1674,
+   [
+    [
+     "Because",
+     1630
+    ],
+    [
+     "apparently…",
+     1651
+    ]
+   ]
+  ],
+  [
+   1674,
+   1719,
+   [
+    [
+     "ONE",
+     1674
+    ],
+    [
+     "BILLION",
+     1698
+    ],
+    [
+     "WASN'T",
+     1707
+    ]
+   ]
+  ],
+  [
+   1719,
+   1735,
+   [
+    [
+     "ENOUGH.",
+     1719
+    ]
+   ]
+  ],
+  [
+   1735,
+   1763,
+   [
+    [
+     "\"Would",
+     1735
+    ],
+    [
+     "YOU",
+     1750
+    ],
+    [
+     "survive",
+     1754
+    ]
+   ]
+  ],
+  [
+   1763,
+   1812,
+   [
+    [
+     "winning",
+     1763
+    ],
+    [
+     "the",
+     1776
+    ],
+    [
+     "Powerball? 💀\"",
+     1781
+    ]
+   ]
+  ]
+ ],
+ "transitions": {
+  "S2": {
+   "kind": "wipe",
+   "shape": "diagonal"
+  },
+  "S3": {
+   "kind": "whip"
+  },
+  "S5": {
+   "kind": "push"
+  },
+  "S6": {
+   "kind": "whip"
+  },
+  "S7": {
+   "kind": "push"
+  },
+  "S9": {
+   "kind": "wipe",
+   "shape": "circle"
+  },
+  "S14": {
+   "kind": "whip"
+  },
+  "S17": {
+   "kind": "zoom"
+  },
+  "S19": {
+   "kind": "whip"
+  },
+  "S20": {
+   "kind": "push"
+  },
+  "S21": {
+   "kind": "push"
+  },
+  "S22": {
+   "kind": "zoom"
+  },
+  "S23": {
+   "kind": "zoom"
+  },
+  "S25": {
+   "kind": "push",
+   "dir": "up"
+  },
+  "S29": {
+   "kind": "zoom"
+  },
+  "S30": {
+   "kind": "wipe",
+   "shape": "circle"
+  },
+  "S34": {
+   "kind": "wipe",
+   "shape": "star"
+  }
+ }
+}

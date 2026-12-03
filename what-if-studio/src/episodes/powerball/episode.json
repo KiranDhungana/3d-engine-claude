@@ -1,0 +1,234 @@
+{
+ "id": "Powerball",
+ "slug": "powerball",
+ "topic": "WHAT IF YOU WON THE POWERBALL?",
+ "title": [
+  "WHAT IF YOU WON",
+  "THE POWERBALL?"
+ ],
+ "verbatim": true,
+ "source": "user-script",
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "POV: You just won the ONE BILLION DOLLAR Powerball jackpot."
+  },
+  {
+   "beat": "line 2",
+   "text": "Yesterday, you had $14 in your bank account."
+  },
+  {
+   "beat": "line 3",
+   "text": "Today? You're a BILLIONAIRE."
+  },
+  {
+   "beat": "line 4",
+   "text": "Well… almost."
+  },
+  {
+   "beat": "line 5",
+   "text": "You choose the lump sum."
+  },
+  {
+   "beat": "line 6",
+   "text": "Suddenly, half your jackpot disappears."
+  },
+  {
+   "beat": "line 7",
+   "text": "Then taxes arrive."
+  },
+  {
+   "beat": "line 8",
+   "text": "BRO, I HAVEN'T EVEN BOUGHT ANYTHING YET!",
+   "who": "pip"
+  },
+  {
+   "beat": "line 9",
+   "text": "You immediately quit your job."
+  },
+  {
+   "beat": "line 10",
+   "text": "Your boss says,"
+  },
+  {
+   "beat": "line 11",
+   "text": "\"Who's gonna replace you?\"",
+   "who": "suit"
+  },
+  {
+   "beat": "line 12",
+   "text": "You say,"
+  },
+  {
+   "beat": "line 13",
+   "text": "\"I DON'T KNOW. BUY TWO OF ME!\"",
+   "who": "pip"
+  },
+  {
+   "beat": "line 14",
+   "text": "Suddenly, your ex texts, \"Hey stranger ❤️\""
+  },
+  {
+   "beat": "line 15",
+   "text": "Your cousin needs $50,000."
+  },
+  {
+   "beat": "line 16",
+   "text": "Your uncle has a genius business idea."
+  },
+  {
+   "beat": "line 17",
+   "text": "It's a restaurant… that only sells WATER."
+  },
+  {
+   "beat": "line 18",
+   "text": "You buy a Lamborghini."
+  },
+  {
+   "beat": "line 19",
+   "text": "A private jet."
+  },
+  {
+   "beat": "line 20",
+   "text": "A mansion with 27 bathrooms."
+  },
+  {
+   "beat": "line 21",
+   "text": "BRO, YOU LIVE ALONE!"
+  },
+  {
+   "beat": "line 22",
+   "text": "Three months later…"
+  },
+  {
+   "beat": "line 23",
+   "text": "Your financial advisor calls."
+  },
+  {
+   "beat": "line 24",
+   "text": "\"Sir, you've spent $80 million.\"",
+   "who": "suit"
+  },
+  {
+   "beat": "line 25",
+   "text": "You say,"
+  },
+  {
+   "beat": "line 26",
+   "text": "\"ON WHAT?!\"",
+   "who": "pip"
+  },
+  {
+   "beat": "line 27",
+   "text": "He says,"
+  },
+  {
+   "beat": "line 28",
+   "text": "\"Mostly DOORDASH.\"",
+   "who": "suit"
+  },
+  {
+   "beat": "line 29",
+   "text": "One year later…"
+  },
+  {
+   "beat": "line 30",
+   "text": "You're standing at a gas station."
+  },
+  {
+   "beat": "line 31",
+   "text": "Buying another Powerball ticket."
+  },
+  {
+   "beat": "line 32",
+   "text": "Because apparently…"
+  },
+  {
+   "beat": "line 33",
+   "text": "ONE BILLION WASN'T ENOUGH."
+  },
+  {
+   "beat": "line 34",
+   "text": "\"Would YOU survive winning the Powerball? 💀\""
+  }
+ ],
+ "science": [
+  {
+   "claim": "A one-billion-dollar Powerball jackpot",
+   "working": "Advertised jackpots are the annuity value; several have passed $1 billion (the record, $2.04 billion on 7 Nov 2022).",
+   "source": "powerball.com, past results; Wikipedia \"Powerball\" (largest jackpots)"
+  },
+  {
+   "claim": "Choosing the lump sum, half the jackpot disappears",
+   "working": "The cash option is the money in the prize pool, usually about 45-60% of the advertised annuity jackpot (the $2.04B jackpot paid $997.6M cash, 49%). The bar shows $1,000M -> $500M.",
+   "source": "powerball.com \"Prize chart / cash option\"; California Lottery, Nov 2022 press release"
+  },
+  {
+   "claim": "-37% TAX (on-screen label)",
+   "working": "Top US federal income tax rate is 37% (2018-2025 brackets); 24% is withheld at payout, the rest is owed at filing; state tax varies.",
+   "source": "IRS, Publication 17 / tax rate schedules; IRS Form W-2G instructions"
+  },
+  {
+   "claim": "Yesterday $14, cousin $50,000, 27 bathrooms, $80 million, mostly DoorDash",
+   "working": "Comedy beats of the story, not real-world claims.",
+   "source": "the person's script"
+  }
+ ],
+ "mode": "long",
+ "format": "portrait",
+ "looks": {
+  "tax": {
+   "preset": "red"
+  }
+ },
+ "tail": 1.2,
+ "voice": {
+  "speed": 1.1
+ },
+ "textIgnore": [
+  [
+   "S34",
+   "the title card: its two lines text boxes touch, the letters do not (checked on the still)"
+  ],
+  [
+   "S33",
+   "the shop sign sits just above the close-up: only the board edge shows, its lettering is out of frame (checked on frames 1674, 1690)"
+  ]
+ ],
+ "shots": [
+  {"id": "S1", "set": "place", "opts": {"kind": "living", "seed": 5}, "cam": "medium", "move": "crash", "cast": [{"who": "pip", "pos": "center", "act": "cheer", "at": "ONE", "faces": [[0, "shock"], ["ONE", "happy"]], "glint": 1}], "props": [{"kind": "cash", "pos": "left", "n": 8, "at": "jackpot"}], "ui": [{"kind": "label", "text": "$1,000,000,000", "pos": "top", "at": "ONE", "size": 70}], "moveAt": "ONE", "on": 0, "fx": [{"kind": "rain", "what": "cash", "at": "jackpot"}]},
+  {"id": "S2", "at": "Yesterday", "set": "bedroom", "opts": {"lamp": 1, "clock": "9:41"}, "cam": "medium", "move": "pull", "cast": [{"who": "pip", "pos": "center", "act": "sad", "at": "had"}], "props": [{"kind": "phone", "pos": "hand", "on": 0, "text": "BANK"}], "ui": [{"kind": "label", "text": "$14", "pos": "top", "at": "14", "size": 110, "color": "#FF6A6A"}], "trans": {"kind": "wipe", "shape": "diagonal"}},
+  {"id": "S3", "at": "Today", "set": "rooftop", "cam": "medium", "move": "tilt-down", "cast": [{"who": "pip", "pos": "center", "act": "cool", "at": "BILLIONAIRE"}], "trans": "whip", "fx": [{"kind": "rain", "what": "cash", "at": "BILLIONAIRE"}]},
+  {"id": "S4", "at": "Well", "set": "rooftop", "cam": "close", "move": "push", "cast": [{"who": "pip", "pos": "center", "act": "shrug", "at": "almost", "face": "oops"}]},
+  {"id": "S5", "at": "You", "set": "place", "opts": {"kind": "bank", "seed": 7}, "cam": "wide", "cast": [{"who": "pip", "pos": "left", "act": "point", "at": "lump"}, {"who": "suit", "pos": "right", "act": "idle"}], "props": [{"kind": "cash", "pos": "center", "n": 6, "at": "sum"}], "move": "zoom-out", "trans": "push"},
+  {"id": "S6", "at": "Suddenly", "set": "schematic", "move": "zoom-in", "ui": [{"kind": "bars", "items": [["JACKPOT", 1000], ["LUMP SUM", 500]], "unit": "$M", "hi": 1, "at": "half"}], "trans": "whip"},
+  {"id": "S7", "at": "Then", "set": "place", "opts": {"kind": "bank", "seed": 7}, "cam": "medium", "look": "tax", "cast": [{"who": "pip", "pos": "left", "act": "shock", "at": "taxes"}, {"who": "suit", "pos": "right", "act": "walk", "at": 0, "until": "taxes"}], "props": [{"kind": "paper", "pos": "hand", "on": 1}], "ui": [{"kind": "label", "text": "-37% TAX", "pos": "bottom", "at": "taxes", "color": "#FF6A6A"}], "move": "push", "trans": "push", "fx": [{"kind": "rain", "what": "bills", "at": "taxes"}]},
+  {"id": "S8", "at": "BRO", "set": "place", "opts": {"kind": "bank", "seed": 7}, "cam": "close", "move": "crash", "look": "tax", "cast": [{"who": "pip", "pos": "left", "act": "talk", "at": 0, "face": "shock"}], "moveAt": "BRO", "on": 0},
+  {"id": "S9", "at": "You", "set": "place", "opts": {"kind": "office", "seed": 22}, "cam": "wide", "cast": [{"who": "pip", "pos": "left", "act": "cheer", "at": "quit"}, {"who": "suit", "pos": "right", "act": "shock", "at": "job"}], "props": [{"kind": "papers", "pos": "left", "n": 5, "at": "quit"}], "move": "zoom-out", "trans": {"kind": "wipe", "shape": "circle"}},
+  {"id": "S10", "at": "Your#2", "set": "place", "opts": {"kind": "office", "seed": 22}, "cam": "medium", "on": 1, "cast": [{"who": "pip", "pos": "left", "act": "cool", "at": 0}, {"who": "suit", "pos": "right", "act": "look", "face": "worried"}]},
+  {"id": "S11", "at": "Who's", "set": "place", "opts": {"kind": "office", "seed": 22}, "cam": "close", "on": 1, "move": "push", "cast": [{"who": "pip", "pos": "left", "act": "idle"}, {"who": "suit", "pos": "right", "act": "talk", "at": 0, "face": "worried"}]},
+  {"id": "S12", "at": "You#2", "set": "place", "opts": {"kind": "office", "seed": 22}, "cam": "close", "on": 0, "cast": [{"who": "pip", "pos": "left", "act": "shrug", "at": "KNOW", "face": "cool"}, {"who": "suit", "pos": "right", "act": "idle"}], "move": "crash", "moveAt": "KNOW"},
+  {"id": "S13", "at": "BUY", "set": "place", "opts": {"kind": "office", "seed": 22}, "cam": "medium", "move": "pull", "cast": [{"who": "pip", "pos": "left", "act": "point", "at": 0, "face": "smug"}, {"who": "pip", "pos": "right", "act": "point", "at": "TWO", "face": "smug"}], "ui": [{"kind": "label", "text": "x2", "at": "TWO", "pos": "top", "size": 110}]},
+  {"id": "S14", "at": "Suddenly", "set": "place", "opts": {"kind": "living", "seed": 5}, "cam": "medium", "move": "push", "cast": [{"who": "pip", "pos": "center", "act": "phone", "at": 0, "faces": [["ex", "shock"]]}], "props": [{"kind": "heart", "pos": "above", "on": 0, "at": "stranger"}], "ui": [{"kind": "toast", "text": "Hey stranger ❤️", "pos": "top", "at": "Hey"}], "trans": "whip"},
+  {"id": "S15", "at": "Your#2", "set": "place", "opts": {"kind": "living", "seed": 5}, "cam": "medium", "cast": [{"who": "pip", "pos": "left", "act": "idle", "face": "worried"}, {"who": "mo", "pos": "right", "act": "talk", "at": "needs"}], "ui": [{"kind": "label", "text": "$50,000", "pos": "top", "at": "50"}], "move": "pan-r"},
+  {"id": "S16", "at": "Your", "set": "place", "opts": {"kind": "living", "seed": 5}, "cam": "medium", "on": 1, "cast": [{"who": "pip", "pos": "left", "act": "idle", "face": "tired"}, {"who": "suit", "pos": "right", "act": "point", "at": "genius", "face": "smug"}], "props": [{"kind": "bulb", "pos": "above", "on": 1, "at": "idea"}]},
+  {"id": "S17", "at": "It's", "set": "place", "opts": {"kind": "restaurant", "seed": 9, "sign": "WATER ONLY"}, "cam": "wide", "cast": [{"who": "suit", "pos": "center-left", "act": "cheer", "at": "restaurant"}, {"who": "pip", "pos": "right", "act": "look"}], "props": [{"kind": "mug", "pos": "left", "at": "sells"}], "move": "zoom-out", "trans": "zoom"},
+  {"id": "S18", "at": "WATER", "set": "place", "opts": {"kind": "restaurant", "seed": 9, "sign": "WATER ONLY"}, "cam": "close", "on": 1, "move": "crash", "cast": [{"who": "suit", "pos": "center-left", "act": "idle"}, {"who": "pip", "pos": "right", "act": "facepalm", "at": 0}], "moveAt": "WATER"},
+  {"id": "S19", "at": "You", "set": "scene", "opts": {"kind": "parking", "seed": 3, "time": "day", "add": [{"k": "sportscar", "u": 0.58, "d": 0.5}]}, "cam": "wide", "cast": [{"who": "pip", "pos": "left", "act": "cool", "at": "Lamborghini"}], "move": "zoom-out", "trans": "whip", "fx": [{"kind": "sparkles", "at": "Lamborghini", "w": 420, "h": 200, "pos": [820, 1290]}]},
+  {"id": "S20", "at": "A#2", "set": "scene", "opts": {"kind": "airfield", "seed": 4, "time": "day"}, "cam": "wide", "cast": [{"who": "pip", "pos": "center-left", "act": "run", "at": 0, "from": "far-left", "until": "jet", "face": "happy"}], "move": "track", "on": 0, "trans": "push"},
+  {"id": "S21", "at": "A", "set": "scene", "opts": {"kind": "estate", "seed": 5, "time": "day"}, "cam": "wide", "move": "zoom-out", "cast": [{"who": "pip", "pos": "center", "act": "cheer", "at": "mansion"}], "trans": "push"},
+  {"id": "S22", "at": "BRO", "set": "place", "opts": {"kind": "living", "seed": 40, "crowd": 0, "night": true}, "cam": "wide", "move": "pull", "cast": [{"who": "pip", "pos": "center", "act": "shrug", "at": "ALONE", "face": "worried"}], "trans": "zoom"},
+  {"id": "S23", "at": "Three", "set": "place", "opts": {"kind": "living", "seed": 5, "night": true}, "cam": "wide", "cast": [{"who": "pip", "pos": "center", "act": "sleep", "at": "later"}], "props": [{"kind": "pizzabox", "pos": "left", "at": "months"}, {"kind": "pizzabox", "pos": "right", "at": "later"}], "trans": "zoom"},
+  {"id": "S24", "at": "Your", "set": "place", "opts": {"kind": "living", "seed": 5, "night": true}, "cam": "medium", "move": "push", "cast": [{"who": "pip", "pos": "center", "act": "phone", "at": "calls"}], "props": [{"kind": "phone", "pos": "hand", "on": 0, "text": "ADVISOR", "at": "calls"}]},
+  {"id": "S25", "at": "Sir", "set": "place", "opts": {"kind": "office", "seed": 22, "night": true}, "cam": "close", "on": 0, "move": "push", "cast": [{"who": "suit", "pos": "center", "act": "phone", "at": 0, "face": "worried"}], "ui": [{"kind": "label", "text": "$80,000,000", "pos": "top", "at": "80", "color": "#FF6A6A"}], "trans": {"kind": "push", "dir": "up"}},
+  {"id": "S26", "at": "You", "set": "place", "opts": {"kind": "living", "seed": 5, "night": true}, "cam": "close", "move": "crash", "cast": [{"who": "pip", "pos": "center", "act": "shock", "at": "ON"}], "ui": [{"kind": "stars", "on": 0, "at": "WHAT"}], "moveAt": "ON", "on": 0},
+  {"id": "S27", "at": "He", "set": "place", "opts": {"kind": "office", "seed": 22, "night": true}, "cam": "close", "on": 0, "move": "still", "cast": [{"who": "suit", "pos": "center", "act": "phone", "at": 0, "face": "tired"}]},
+  {"id": "S28", "at": "DOORDASH", "set": "place", "opts": {"kind": "living", "seed": 5, "night": true}, "cam": "wide", "move": "zoom-out", "cast": [{"who": "pip", "pos": "center", "act": "facepalm", "at": 0}], "props": [{"kind": "pizzabox", "pos": "far-left", "at": 0}, {"kind": "pizzabox", "pos": "left", "at": 3}, {"kind": "box", "pos": 0.6, "at": 6}, {"kind": "pizzabox", "pos": "far-right", "at": 9}]},
+  {"id": "S29", "at": "One", "set": "scene", "opts": {"kind": "street", "seed": 6, "night": true}, "cam": "wide", "cast": [{"who": "pip", "pos": "center", "act": "walk", "at": 0, "until": "later", "face": "tired", "from": "far-left"}], "move": "track", "on": 0, "trans": "zoom"},
+  {"id": "S30", "at": "You're", "set": "place", "opts": {"kind": "shop", "seed": 8, "sign": "GAS STATION", "night": true}, "cam": "wide", "cast": [{"who": "pip", "pos": "center", "act": "idle", "face": "tired"}], "move": "zoom-out", "trans": {"kind": "wipe", "shape": "circle"}},
+  {"id": "S31", "at": "Buying", "set": "place", "opts": {"kind": "shop", "seed": 8, "sign": "GAS STATION", "night": true}, "cam": "medium", "move": "push", "cast": [{"who": "pip", "pos": "center", "act": "hold", "at": "another", "face": "smug"}], "props": [{"kind": "paper", "pos": "hand", "on": 0, "text": "LOTTO", "at": "ticket"}]},
+  {"id": "S32", "at": "Because", "set": "place", "opts": {"kind": "shop", "seed": 8, "sign": "GAS STATION", "night": true}, "cam": "close", "move": "still", "cast": [{"who": "pip", "pos": "center", "act": "think", "at": 0}]},
+  {"id": "S33", "at": "ONE", "set": "place", "opts": {"kind": "shop", "seed": 8, "sign": "GAS STATION", "night": true}, "cam": "close", "move": "crash", "cast": [{"who": "pip", "pos": "center", "act": "cool", "at": "BILLION", "glint": 1}], "ui": [{"kind": "sparkle", "on": 0, "at": "ENOUGH"}], "moveAt": "BILLION"},
+  {"id": "S34", "at": "Would", "set": "stage", "opts": {"hue": "#3A2A5A"}, "cam": "wide", "cast": [{"who": "mo", "pos": "left", "act": "shrug", "at": "survive"}, {"who": "pip", "pos": "center", "act": "cool", "at": 0}, {"who": "suit", "pos": "right", "act": "think", "at": "winning"}], "ui": [{"kind": "title", "line1": "WOULD YOU SURVIVE WINNING", "line2": "THE POWERBALL? 💀", "accent": "POWERBALL", "size": 96, "at": 0}], "move": "tilt-down", "trans": {"kind": "wipe", "shape": "star"}}
+ ]
+}

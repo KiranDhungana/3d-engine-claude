@@ -1,0 +1,46 @@
+S1 t=0.15 luma 0.37 | person1 21% h100% head 100% light 0.43 | person2 30% h86% head 83% light 0.54
+S1 t=0.50 luma 0.38 | person1 21% h100% head 100% light 0.41 | person2 31% h86% head 85% light 0.55
+S1 t=0.85 luma 0.37 | person1 21% h100% head 100% light 0.40 | person2 32% h86% head 86% light 0.55
+S2 t=1.15 luma 0.32 | person1 21% h100% head 100% light 0.41 | person2 30% h87% head 87% light 0.44
+S2 t=1.50 luma 0.32 | person1 21% h100% head 100% light 0.38 | person2 31% h87% head 89% light 0.44
+S2 t=1.85 luma 0.31 | person1 21% h100% head 100% light 0.38 | person2 31% h87% head 90% light 0.44
+S3 t=2.15 luma 0.12 | person1 24% h98% head 100% light 0.33 | person2 30% h86% head 82% light 0.38
+S3 t=2.50 luma 0.11 | person1 24% h97% head 100% light 0.30 | person2 31% h86% head 84% light 0.38
+S3 t=2.85 luma 0.12 | person1 25% h97% head 100% light 0.30 | person2 31% h86% head 86% light 0.39
+S4 t=3.15 luma 0.20 | person1 28% h95% head 100% light 0.23 | person2 33% h98% head 89% light 0.38
+S4 t=3.50 luma 0.21 | person1 27% h94% head 100% light 0.23 | person2 33% h98% head 91% light 0.38
+S4 t=3.85 luma 0.21 | person1 28% h94% head 100% light 0.22 | person2 34% h98% head 92% light 0.40
+S5 t=4.15 luma 0.23 | person1 28% h100% head 100% light 0.08 | person2 33% h98% head 89% light 0.44
+  ! S5 t=4.15 person1 face too dark (0.08): add a soft PointLight in front
+S5 t=4.50 luma 0.23 | person1 27% h100% head 100% light 0.08 | person2 33% h98% head 91% light 0.44
+  ! S5 t=4.50 person1 face too dark (0.08): add a soft PointLight in front
+S5 t=4.85 luma 0.23 | person1 28% h99% head 100% light 0.09 | person2 34% h98% head 92% light 0.45
+  ! S5 t=4.85 person1 face too dark (0.09): add a soft PointLight in front
+S6 t=5.15 luma 0.46 | person1 28% h95% head 100% light 0.57 | person2 31% h87% head 88% light 0.55
+S6 t=5.50 luma 0.45 | person1 27% h95% head 100% light 0.56 | person2 31% h87% head 90% light 0.55
+S6 t=5.85 luma 0.46 | person1 28% h95% head 100% light 0.56 | person2 32% h87% head 91% light 0.55
+S7 t=6.15 luma 0.61 | person1 21% h100% head 100% light 0.73 | person2 31% h89% head 82% light 0.28
+S7 t=6.50 luma 0.60 | person1 21% h100% head 100% light 0.72 | person2 32% h89% head 84% light 0.28
+S7 t=6.85 luma 0.60 | person1 21% h100% head 100% light 0.72 | person2 33% h89% head 86% light 0.28
+S8 t=7.15 luma 0.41 | person1 24% h98% head 100% light 0.49 | person2 30% h86% head 82% light 0.56
+S8 t=7.50 luma 0.40 | person1 24% h97% head 100% light 0.45 | person2 31% h86% head 84% light 0.56
+S8 t=7.85 luma 0.41 | person1 25% h97% head 100% light 0.46 | person2 31% h86% head 86% light 0.56
+S9 t=8.15 luma 0.44 | person1 28% h95% head 100% light 0.44 | person2 33% h98% head 89% light 0.52
+S9 t=8.50 luma 0.43 | person1 27% h94% head 100% light 0.42 | person2 33% h98% head 91% light 0.52
+S9 t=8.85 luma 0.43 | person1 28% h94% head 100% light 0.42 | person2 34% h98% head 92% light 0.52
+S10 t=9.15 luma 0.52 | person1 21% h100% head 100% light 0.63 | person2 30% h87% head 87% light 0.53
+S10 t=9.50 luma 0.51 | person1 21% h100% head 100% light 0.61 | person2 31% h87% head 89% light 0.53
+S10 t=9.85 luma 0.51 | person1 21% h100% head 100% light 0.61 | person2 31% h87% head 90% light 0.54
+S11 t=10.15 luma 0.41 | person1 28% h100% head 100% light 0.10 | person2 31% h85% head 84% light 0.49
+  ! S11 t=10.15 person1 face too dark (0.10): add a soft PointLight in front
+S11 t=10.50 luma 0.42 | person1 27% h100% head 100% light 0.09 | person2 31% h85% head 86% light 0.49
+  ! S11 t=10.50 person1 face too dark (0.09): add a soft PointLight in front
+S11 t=10.85 luma 0.41 | person1 28% h100% head 100% light 0.10 | person2 32% h85% head 88% light 0.50
+  ! S11 t=10.85 person1 face too dark (0.10): add a soft PointLight in front
+S12 t=11.15 luma 0.15 | person1 24% h97% head 100% light 0.27 | person2 33% h99% head 87% light 0.33
+S12 t=11.50 luma 0.14 | person1 24% h97% head 100% light 0.25 | person2 33% h99% head 89% light 0.33
+S12 t=11.85 luma 0.15 | person1 25% h96% head 100% light 0.25 | person2 34% h99% head 90% light 0.33
+transitions: 0 in 12 s (all cuts)
+hook: 2 picture changes in the first 3 s, first change at 1.03 s, person h100%, action 0.07, biggest subject h100%
+  note: no loop ending: end the last shot on the hook's subject and framing (the replay then feels seamless) and mark it loop: true
+36 frames checked, 6 problems

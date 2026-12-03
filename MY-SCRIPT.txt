@@ -1,0 +1,18 @@
+# PUT YOUR SCRIPT BELOW, then double-click MAKE-FROM-MY-SCRIPT.bat
+# Lines starting with # are ignored. Leave a blank line between beats (each beat = a few shots).
+# Your words are used EXACTLY as written, in the voice and on screen.
+# Tips for the What If style (advice only): short lines (3-8 words), talk to "you",
+# a "What if you could ...?" line for the title card, one real number in the twist, end on a question.
+# 40-65 words = about 15-25 seconds. Longer works too; it gets built in parts.
+
+You hit snooze. Skip. It's Friday.
+
+Boring lecture? Skip. Graduation.
+
+Long queue? Skip. Front of the line.
+
+What if you could skip any moment you don't like?
+
+One catch: the skipped time still happens. You're just not there for it. Skip a year and you miss 365 days with your family.
+
+So what are you skipping right now?

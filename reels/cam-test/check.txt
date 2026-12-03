@@ -1,0 +1,24 @@
+S1 t=0.20 luma 0.26 | person1 92% h79% head 100%
+S1 t=1.60 luma 0.27 | person1 92% h80% head 100%
+S1 t=3.00 luma 0.27 | person1 92% h81% head 100%
+S2 t=3.40 luma 0.27 | person1 92% h80% head 100%
+S2 t=4.80 luma 0.27 | person1 92% h80% head 100%
+S2 t=6.20 luma 0.27 | person1 92% h81% head 100%
+S3 t=6.60 luma 0.26 | person1 82% h81% head 100%
+S3 t=8.00 luma 0.26 | person1 82% h81% head 100%
+S3 t=9.40 luma 0.27 | person1 82% h81% head 100%
+S4 t=9.80 luma 0.26 | person1 75% h81% head 78%
+S4 t=11.20 luma 0.27 | person1 77% h82% head 87%
+S4 t=12.60 luma 0.27 | person1 82% h81% head 100%
+S5 t=13.00 luma 0.23 | person1 98% h83% head 100% light 0.36
+S5 t=14.40 luma 0.18 | person1 42% h81% head 100% light 0.49
+S5 t=15.80 luma 0.19 | person1 26% h81% head 100% light 0.47
+S6 t=16.20 luma 0.23 | person1 98% h83% head 100% light 0.36
+S6 t=17.60 luma 0.20 | person1 61% h78% head 100% light 0.49
+S6 t=19.00 luma 0.20 | person1 26% h81% head 100% light 0.47
+transitions: 0 in 19 s (all cuts)
+hook: 0 picture changes in the first 3 s, first change at 3 s, person h80%, action 0.78, biggest subject h80%
+  ! the first 3 s change picture only 0 times: re-frame the hook subject every ~0.9 s (moves.reframe) or cut sooner
+  ! the first picture change comes at 3 s: the top Shorts change by ~1.5 s (re-frame or cut sooner)
+  note: no loop ending: end the last shot on the hook's subject and framing (the replay then feels seamless) and mark it loop: true
+18 frames checked, 2 problems
